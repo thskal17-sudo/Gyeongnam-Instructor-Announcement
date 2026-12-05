@@ -1088,7 +1088,82 @@ sources:
     notes: >-
       평생학습관 공지사항(2026-10-08 러너 덤프, 김해시청과 같은 CMS). '찾아가는 배달강좌 강사 모집',
       '찾아가는 장애인 학습드림 강사 모집'처럼 평생학습 강사 모집이 시청 채용 게시판과 별도로 올라온다.
-  - { id: gn_lifelong_centers, name: 시군 평생학습관·여성회관·청소년수련관 (묶음), org_type: local_public, tier: 3, enabled: false, homepage: TODO, adapter: { type: html_list, list_url: TODO }, notes: "사이트가 있는 곳만 개별 분리(cw_lll, gh_lll, gn_youth_notice). 2026-10-08 러너 확인: 김해시여성센터(ghwomencenter.or.kr) 연결 시간초과, 김해시 청소년센터는 김해시청 하위 메뉴뿐(게시판 없음), cwyouth.or.kr 은 응답이 깨져 확인 못 함" }
+  # --- 청소년수련관·청소년문화의집 (2026-12-05, 부산·울산판 비교 뒤 18개 시군청 누리집에서 찾음) ---
+  # 시군청·시설공단 게시판에 같이 올라오지 않는 외부강사 모집이 자기 게시판에만 뜨는 곳만 넣는다
+  - id: jj_youth
+    name: 진주시청소년수련관 공지사항
+    org_type: local_public
+    tier: 3
+    homepage: https://www.jinju.go.kr/youth.web
+    verified: true
+    adapter:
+      type: html_list
+      list_url: https://www.jinju.go.kr/05786/05803.web?gcode=4103&cpage={page}
+      # 진주시청 누리집 하위 사이트(jinju 와 같은 틀 ul.lst1 > li.li1)
+      row_selector: ul.lst1 > li.li1
+      title_selector: strong.t1
+      link_selector: a.a1
+      date_selector: "span.t3:nth-of-type(1)"   # 이 게시판은 날짜가 첫 칸(작성 부서·조회수 앞)
+      keywords: [강사, 강사진, 외부강사, 지도자, 지도사, 인력풀, 튜터, 코치, 멘토]
+      paging: { max_pages: 1 }
+      detail: { fetch: true, body_selector: div.bbs1view1, attachment_selector: a.filename }
+    notes: 국내 중계로 열린다(2026-12-05 probe). 진주시청 누리집 robots 를 따른다(jinju 와 같은 호스트)
+  - id: gc_youth
+    name: 거창군청소년수련관 공지사항
+    org_type: local_public
+    tier: 3
+    homepage: https://www.geochang.go.kr/01208/01269.web
+    verified: true
+    adapter:
+      type: html_list
+      list_url: https://www.geochang.go.kr/01207/01252.web?gcode=1200&cpage={page}
+      row_selector: ul.lst1 > li.li1
+      title_selector: strong.t1
+      link_selector: a.a1
+      date_selector: span.t3:nth-of-type(1)
+      keywords: [강사, 강사진, 외부강사, 지도자, 지도사, 인력풀, 튜터, 코치, 멘토]
+      paging: { max_pages: 1 }
+      detail:
+        fetch: true
+        body_selector: div.bbs1view1 div.substance
+        attachment_selector: a.filename[href*="/board/download.do"]
+    notes: 거창군청 누리집 하위 사이트(geochang 과 같은 틀). '강사풀 등록'(01202/01213)은 강사가 올리는 신청이라 넣지 않는다
+  - id: ty_youth
+    name: 통영시청소년수련원 공지사항
+    org_type: local_public
+    tier: 3
+    homepage: http://tyyouth.or.kr/
+    verified: true
+    adapter:
+      type: html_list
+      list_url: http://tyyouth.or.kr/bbs/board.php?bo_table=sub04_notice&page={page}
+      row_selector: form#fboardlist tbody tr
+      title_selector: td.td_subject a
+      date_selector: td.td_date
+      date_year_optional: true     # 그누보드 'MM-DD'
+      keywords: [강사, 강사진, 외부강사, 지도자, 지도사, 인력풀, 튜터, 코치, 멘토]
+      paging: { max_pages: 1 }
+      detail: { fetch: true, body_selector: "div#bo_v_con", attachment_selector: a.view_file_download }
+    notes: 그누보드. robots.txt 없음(404). 국내 중계로 열린다(2026-12-05). 'sub0401_notice' 는 빈 게시판
+  - id: ty_yc
+    name: 통영시청소년문화의집 공지사항
+    org_type: local_public
+    tier: 3
+    homepage: https://www.tyyc.or.kr/
+    verified: true
+    adapter:
+      type: html_list
+      list_url: https://www.tyyc.or.kr/bbs/board.php?bo_table=notice&page={page}
+      row_selector: form#fboardlist tbody tr
+      title_selector: td.td_subject div.bo_tit a
+      date_selector: td.td_datetime
+      date_year_optional: true     # 그누보드 'MM-DD'
+      keywords: [강사, 강사진, 외부강사, 지도자, 지도사, 인력풀, 튜터, 코치, 멘토]
+      paging: { max_pages: 1 }
+      detail: { fetch: true, body_selector: "div#bo_v_con", attachment_selector: a.view_file_download }
+    notes: >-
+      그누보드. robots.txt 없음(404). '청소년방과후아카데미 청소년프로그램 외부강사모집'(2026-12-04)이 여기에만 올라왔다
+  - { id: gn_lifelong_centers, name: 시군 평생학습관·여성회관·청소년수련관 (묶음), org_type: local_public, tier: 3, enabled: false, homepage: TODO, adapter: { type: html_list, list_url: TODO }, notes: "사이트가 있는 곳만 개별 분리(cw_lll, gh_lll, gn_youth_notice). 2026-10-08 러너 확인: 김해시여성센터(ghwomencenter.or.kr) 연결 시간초과, 김해시 청소년센터는 김해시청 하위 메뉴뿐(게시판 없음), cwyouth.or.kr 은 응답이 깨져 확인 못 함. 2026-12-05 국내 중계로 18개 시군청 누리집을 훑어 진주·거창 청소년수련관, 통영 청소년수련원·청소년문화의집을 jj_youth·gc_youth·ty_youth·ty_yc 로 넣었다. 의령청소년문화의집(yuc.or.kr)은 robots.txt 가 /community/ 를 막고, 하동군청소년수련원(hadongyouth.or.kr)은 접속 안 됨(500), 고성군청소년센터 온(gsyon.or.kr)은 강좌·수강생 공지뿐이라 넣지 않는다" }
 
 # ---------------------------------------------------------------------------
 # Tier 3-B. 중앙정부 산하 공공기관 (경남 소재 본사·지사·캠퍼스)  — Phase 2~3
