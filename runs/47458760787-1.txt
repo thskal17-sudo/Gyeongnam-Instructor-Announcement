@@ -1,0 +1,483 @@
+====================================================================================================
+URL: https://www.jinju.go.kr/youth.web
+status=200 final=https://www.jinju.go.kr/youth.web encoding=UTF-8 bytes=50419
+title: 청소년수련관
+[DATES] sample: []
+
+[RETRY without noise filter]
+
+[LIST] div.cont > div.d1 > ul  items=5
+   li: li.m1 -> 수련관소개 수련관소개 수련관소개 시설안내 오시는길
+      a href=/05782.web onclick= :: own='' all='수련관소개'
+      span.t1 :: own='수련관소개' all='수련관소개'
+      div.d2 :: own='' all='수련관소개 수련관소개 시설안내 오시는길'
+      div.hg1 :: own='1차제목, 부제목 추가' all='수련관소개'
+      strong.h1 :: own='수련관소개' all='수련관소개'
+      ul :: own='' all='수련관소개 시설안내 오시는길'
+      li.m1 :: own='' all='수련관소개'
+      a href=/05782/05789.web onclick= :: own='' all='수련관소개'
+      span.t1 :: own='수련관소개' all='수련관소개'
+      li.m2 :: own='' all='시설안내'
+      a href=/05782/05790.web onclick= :: own='' all='시설안내'
+      span.t1 :: own='시설안내' all='시설안내'
+      li.m3 :: own='' all='오시는길'
+      a href=/05782/05791.web onclick= :: own='' all='오시는길'
+
+[LIST] li.m3 > div.d2 > ul  items=5
+   li: li.m1 -> 자치활동 청소년운영위원회 동아리 인증식 동아리 역량강화 화합한마당 동아리 성과발표회 동아리 활동지원사업 청소년활동 지도자 교육 동아리 구성현황
+      a href=/05784/05795.web onclick= :: own='' all='자치활동'
+      span.t1 :: own='자치활동' all='자치활동'
+      div.d3 :: own='' all='청소년운영위원회 동아리 인증식 동아리 역량강화 화합한마당 동아리 성과발표회 동아리 활동지원'
+      ul :: own='' all='청소년운영위원회 동아리 인증식 동아리 역량강화 화합한마당 동아리 성과발표회 동아리 활동지원'
+      li.1 :: own='' all='청소년운영위원회'
+      a href=/05784/05795/05820.web onclick= :: own='청소년운영위원회' all='청소년운영위원회'
+      li.2 :: own='' all='동아리 인증식'
+      a href=/05784/05795/05821.web onclick= :: own='동아리 인증식' all='동아리 인증식'
+      li.3 :: own='' all='동아리 역량강화 화합한마당'
+      a href=/05784/05795/05822.web onclick= :: own='동아리 역량강화 화합한마당' all='동아리 역량강화 화합한마당'
+      li.4 :: own='' all='동아리 성과발표회'
+      a href=/05784/05795/05823.web onclick= :: own='동아리 성과발표회' all='동아리 성과발표회'
+      li.5 :: own='' all='동아리 활동지원사업'
+      a href=/05784/05795/05824.web onclick= :: own='동아리 활동지원사업' all='동아리 활동지원사업'
+
+[LIST] div.cont > div.d1 > ul  items=5
+   li: li.m1 -> 수련관소개 수련관소개 시설안내 오시는길
+      a href=/05782.web onclick= :: own='' all='수련관소개'
+      span.t1 :: own='수련관소개' all='수련관소개'
+      div.d2 :: own='' all='수련관소개 시설안내 오시는길'
+      ul :: own='' all='수련관소개 시설안내 오시는길'
+      li.m1 :: own='' all='수련관소개'
+      a href=/05782/05789.web onclick= :: own='' all='수련관소개'
+      span.t1 :: own='수련관소개' all='수련관소개'
+      li.m2 :: own='' all='시설안내'
+      a href=/05782/05790.web onclick= :: own='' all='시설안내'
+      span.t1 :: own='시설안내' all='시설안내'
+      li.m3 :: own='' all='오시는길'
+      a href=/05782/05791.web onclick= :: own='' all='오시는길'
+      span.t1 :: own='오시는길' all='오시는길'
+[DATES] sample: []
+
+[ANCHORS] most common link paths
+   x2 div.wrap1 > ul > li.m1 > a.a1  href=/05785/05800.web  text='청소년 방과후 아카데미란?'
+      row? li.m1 :: '청소년 방과후 아카데미란?'
+   x1 div.wrap1 > ul > li.m2 > a.a1  href=/05785/05802.web  text='청소년 방과후 앨범'
+      row? li.m2 :: '청소년 방과후 앨범'
+
+[LINKS] board candidates (2)
+   '공지사항' -> https://www.jinju.go.kr/05786/05803.web
+   '활동소식' -> https://www.jinju.go.kr/05786/05805.web
+====================================================================================================
+URL: http://tyyouth.or.kr/
+status=200 final=http://tyyouth.or.kr/ encoding=utf-8 bytes=61508
+title: 통영시청소년수련원
+
+[LIST] div.widget-box > div.basic-post-list > ul.post-list  items=7
+   li: li.ellipsis -> 26-12-01 통영크크! 겨울캠프 프로그램 모집 안내
+      a href=http://tyyouth.or.kr/bbs/board.php?bo_table=sub04_notice&wr_id=216 onclick= :: own='' all='26-12-01 통영크크! 겨울캠프 프로그램 모집 안내'
+      span.pull-right.gray.font-12 :: own='26-12-01' all='26-12-01'
+      b :: own='통영크크! 겨울캠프 프로그램 모집 안내' all='통영크크! 겨울캠프 프로그램 모집 안내'
+[DATES] sample: []
+
+[ANCHORS] most common link paths
+   x7 div.basic-post-list > ul.post-list > li.ellipsis > a  href=http://tyyouth.or.kr/bbs/board.php?bo_table=sub04_notice&wr_id=216  text='26-12-01 통영크크! 겨울캠프 프로그램 모집 안내'
+      row? li.ellipsis :: '26-12-01 통영크크! 겨울캠프 프로그램 모집 안내'
+   x4 div.post-list > div.post-content > div.post-subject > a  href=http://tyyouth.or.kr/bbs/board.php?bo_table=sub04_gallery&wr_id=321  text='개별신청팀 [통영특화형프로그램] 통영의 섬을 걷고, 바다를 배우고, 지역'
+      row? div.post-subject :: '개별신청팀 [통영특화형프로그램] 통영의 섬을 걷고, 바다를 배우고, 지역을 기억하다!'
+   x1 div.sidebar-login > ul.sidebar-list.list-links > li > a.win_password_lost  href=http://tyyouth.or.kr/bbs/password_lost.php  text='아이디/비밀번호 찾기'
+      row? li :: '아이디/비밀번호 찾기'
+   x1 div#sidebar-user.sidebar-item > ul.sidebar-list.list-links > li > a  href=http://tyyouth.or.kr/bbs/faq.php  text='자주하시는 질문(FAQ)'
+      row? li :: '자주하시는 질문(FAQ)'
+
+[LINKS] board candidates (10)
+   '통제영 공지사항' -> http://tyyouth.or.kr/bbs/board.php?bo_table=sub0401_notice
+   '가슴을 열어라' -> http://tyyouth.or.kr/bbs/board.php?bo_table=sub04_notice
+   '게시판' -> http://tyyouth.or.kr/bbs/board.php?bo_table=sub04_data
+   '26-12-01 통영크크! 겨울캠프 프로그램 모집 안내' -> http://tyyouth.or.kr/bbs/board.php?bo_table=sub04_notice&wr_id=216
+   '26-12-01 NEW FRAME 고3 수험생 대상 사' -> http://tyyouth.or.kr/bbs/board.php?bo_table=sub04_notice&wr_id=215
+   '26-10-07 통영시 청소년 수련원, 청소년 참여 프' -> http://tyyouth.or.kr/bbs/board.php?bo_table=sub04_notice&wr_id=209
+   '26-10-01 2026청소년 어울림한마당' -> http://tyyouth.or.kr/bbs/board.php?bo_table=sub04_notice&wr_id=208
+   '26-09-28 2026 통영-여수 청소년 교류활동 참' -> http://tyyouth.or.kr/bbs/board.php?bo_table=sub04_notice&wr_id=207
+   '26-09-08 전국 청소년 동아리 경연대회  제3회 ' -> http://tyyouth.or.kr/bbs/board.php?bo_table=sub04_notice&wr_id=206
+   '26-07-16 2026 통영시청소년수련원 여름캠프 (' -> http://tyyouth.or.kr/bbs/board.php?bo_table=sub04_notice&wr_id=205
+====================================================================================================
+URL: https://www.tyyc.or.kr/
+status=200 final=https://www.tyyc.or.kr/ encoding=utf-8 bytes=34580
+title: 통영시청소년문화의집
+
+[TABLE] div#container2.font_sel > div.notice > table  rows=9
+   row: tr -> td.aaa:공지 청소년방과후아카데미 청소년프로그램 외부강사 | td.bbb:2026-12-04
+   row: tr -> td.aaa:모집 2027년 백운서재 청소년방과후아카데미 신 | td.bbb:2026-11-24
+      td.aaa :: own='' all='모집 2027년 백운서재 청소년방과후아카데미 신입생…'
+      span.notice_cate_link3 :: own='모집' all='모집'
+      a href=https://www.tyyc.or.kr/bbs/board.php?bo_table=notice&wr_id=439 onclick= :: own='2027년 백운서재 청소년방과후아카데미 신입생…' all='2027년 백운서재 청소년방과후아카데미 신입생…'
+      td.bbb :: own='' all='2026-11-24'
+      span.lt_date :: own='2026-11-24' all='2026-11-24'
+[DATES] sample: ['2026-12-04', '2026-11-24', '2026-09-29', '2026-09-14', '2026-09-08']
+
+[ANCHORS] most common link paths
+   x9 tbody > tr > td.aaa > a  href=https://www.tyyc.or.kr/bbs/board.php?bo_table=notice&wr_id=440  text='청소년방과후아카데미 청소년프로그램 외부강사모집'
+      row? tr :: '공지 청소년방과후아카데미 청소년프로그램 외부강사모집 2026-12-04'
+   x2 div#ft_info > ul > div#ft_box > a  href=https://www.tyyc.or.kr/bbs/content.php?co_id=info03  text='이메일 무단수집거부'
+      row? div#ft_box :: '이메일 무단수집거부'
+   x1 div.mainImages.mainImages_ > ul > li > a  href=https://www.tyyc.or.kr/bbs/board.php?bo_table=notice&wr_id=399  text='2026 통영시청소년문화의집 청소년 동아리 …'
+      row? li :: '2026 통영시청소년문화의집 청소년 동아리 …'
+   x1 div#container_wr > div#container3 > div.pic_lt > a.lt_more  href=https://www.tyyc.or.kr/bbs/board.php?bo_table=sub0502  text='프로그램참여 더보기'
+
+[LINKS] board candidates (11)
+   '' -> https://www.tyyc.or.kr/bbs/board.php?bo_table=notice&wr_id=439
+   '' -> https://www.tyyc.or.kr/bbs/board.php?bo_table=notice
+   '2026 통영시청소년문화의집 청소년 동아리 …' -> https://www.tyyc.or.kr/bbs/board.php?bo_table=notice&wr_id=399
+   '청소년방과후아카데미 청소년프로그램 외부강사모집' -> https://www.tyyc.or.kr/bbs/board.php?bo_table=notice&wr_id=440
+   '통영시청소년문화의집 신규직원(기간제 근로자)합…' -> https://www.tyyc.or.kr/bbs/board.php?bo_table=notice&wr_id=436
+   '2026 함께하는K-청소년 달달한 한가위 바람…' -> https://www.tyyc.or.kr/bbs/board.php?bo_table=notice&wr_id=435
+   '통영시청소년문화의집 신규직원(기간제 근로자) …' -> https://www.tyyc.or.kr/bbs/board.php?bo_table=notice&wr_id=434
+   '통영시청소년문화의집 신규직원(정규직)합격자 공…' -> https://www.tyyc.or.kr/bbs/board.php?bo_table=notice&wr_id=433
+   '제3회 통영시청소년상담문화축제' -> https://www.tyyc.or.kr/bbs/board.php?bo_table=notice&wr_id=432
+   '통영시청소년문화의집 신규 직원(정규직) 채용' -> https://www.tyyc.or.kr/bbs/board.php?bo_table=notice&wr_id=431
+   '8월 휴관 안내드립니다.' -> https://www.tyyc.or.kr/bbs/board.php?bo_table=notice&wr_id=430
+====================================================================================================
+URL: https://www.sacheon.go.kr/life/00321/00429.web
+status=200 final=https://www.sacheon.go.kr/life/00321/00429.web encoding=UTF-8 bytes=179037
+title: 사천시 : 대한민국 우주항공 수도
+
+[TABLE] div#forPrint > div#body_content.body_content > table.t3.tttac  rows=3
+   row: tr -> th:시설명 | th:소재지 | th:시설규모(㎡) | th:비고
+   row: tr -> th:부지면적 | th:건물면적
+      th :: own='부지면적' all='부지면적'
+      th :: own='건물면적' all='건물면적'
+
+[TABLE] div#forPrint > div#body_content.body_content > table.t2.tttac  rows=5
+   row: tr -> th:다목적강당 | td:4층 | td:예절당, 창작교실, 꿈다락, 세미나실
+   row: tr -> th:상담실, 심리치료실, 국장실, 재단운영실, 청소 | td:3층 | td:작은도서관, 자치활동실
+      th :: own='상담실, 심리치료실, 국장실, 재단운영실,' all='상담실, 심리치료실, 국장실, 재단운영실, 청소년상담복지센터'
+      u :: own='청소년상담복지센터' all='청소년상담복지센터'
+      td :: own='3층' all='3층'
+      td :: own='작은도서관, 자치활동실' all='작은도서관, 자치활동실'
+
+[TABLE] div#forPrint > div#body_content.body_content > table.t3.tttac  rows=3
+   row: tr -> th:시설명 | th:소재지 | th:시설규모(㎡) | th:비고
+   row: tr -> th:부지면적 | th:건물면적
+      th :: own='부지면적' all='부지면적'
+      th :: own='건물면적' all='건물면적'
+
+[TABLE] div#forPrint > div#body_content.body_content > table.t2.tttac  rows=2
+   row: tr -> th:2층 | td:다목적강당, 음악활동실, 댄스활동실, 창작활동실
+   row: tr -> th:1층 | td:청소년휴카페, 오래방, 보드카페, DVD감상실,
+      th :: own='1층' all='1층'
+      td :: own='청소년휴카페, 오래방, 보드카페, DVD감상실, 멀티인터넷실, 사무실' all='청소년휴카페, 오래방, 보드카페, DVD감상실, 멀티인터넷실, 사무실'
+
+[TABLE] div.scroll1wrap > div.scroll1cont > table.t3.tttac  rows=10
+   row: tr -> th:공부방명 | th:남양공부방
+   row: tr -> th:소 재 지 | td:사천시 임내길 36 (삼천포종합사회복지관)
+      th :: own='소 재 지' all='소 재 지'
+      td :: own='사천시 임내길 36 (삼천포종합사회복지관)' all='사천시 임내길 36 (삼천포종합사회복지관)'
+
+[LIST] div#snb1.snb1 > div.d3 > ul  items=9
+   li: li.m1 -> 국민기초생활보장제도 국민기초생활보장제도 안내 기초생활보장 수급자 지원 자활근로사업 지원 의료급여 의료비 지원안내
+      a href=00334.web onclick= :: own='국민기초생활보장제도' all='국민기초생활보장제도'
+      div.d4 :: own='' all='국민기초생활보장제도 안내 기초생활보장 수급자 지원 자활근로사업 지원 의료급여 의료비 지원안'
+      ul :: own='' all='국민기초생활보장제도 안내 기초생활보장 수급자 지원 자활근로사업 지원 의료급여 의료비 지원안'
+      li.m1 :: own='' all='국민기초생활보장제도 안내'
+      a href=/life/00321/00334.web onclick= :: own='국민기초생활보장제도 안내' all='국민기초생활보장제도 안내'
+      li.m2 :: own='' all='기초생활보장 수급자 지원'
+      a href=/life/00321/00335.web onclick= :: own='기초생활보장 수급자 지원' all='기초생활보장 수급자 지원'
+      li.m3 :: own='' all='자활근로사업 지원'
+      a href=/life/00321/00337.web onclick= :: own='자활근로사업 지원' all='자활근로사업 지원'
+      li.m4 :: own='' all='의료급여 의료비 지원안내'
+      a href=/life/00321/00338.web onclick= :: own='의료급여 의료비 지원안내' all='의료급여 의료비 지원안내'
+
+[LIST] li.m5.on > div.d4 > ul  items=12
+   li: li.m1 -> 보육료 양육수당 안내
+      a href=/life/00321/03270.web onclick= :: own='보육료 양육수당 안내' all='보육료 양육수당 안내'
+
+[PAGING] https://www.scfmc.or.kr/fmcs/www/2?page=1&lecture_type=R&center=SCFMC02&event=1000000000&class=1000010000&subject=
+[DATES] sample: ['2008.1.1', '2025-07-04']
+
+[ANCHORS] most common link paths
+   x2 div.d4 > ul > li.m1 > a  href=/life/00321/00334.web  text='국민기초생활보장제도 안내'
+      row? li.m1 :: '국민기초생활보장제도 안내'
+   x1 div.d3 > ul > li.m1 > a  href=00334.web  text='국민기초생활보장제도'
+      row? li.m1 :: '국민기초생활보장제도 국민기초생활보장제도 안내 기초생활보장 수급자 지원 자활근로사업 지원 의료급여 의료비 지원안내'
+   x1 div.d4 > ul > li.m2 > a  href=/life/00321/00335.web  text='기초생활보장 수급자 지원'
+      row? li.m2 :: '기초생활보장 수급자 지원'
+   x1 div.d4 > ul > li.m4 > a  href=/life/00321/00338.web  text='의료급여 의료비 지원안내'
+      row? li.m4 :: '의료급여 의료비 지원안내'
+
+[LINKS] board candidates (35)
+   '알림마당' -> https://www.sacheon.go.kr/01605.web
+   '과학관소식' -> https://www.sacheon.go.kr/aerospace/00399/01605.web
+   '소식마당' -> https://www.sacheon.go.kr/01084.web
+   '계약 관련 공지 및 서식' -> https://www.sacheon.go.kr/minwon/00086/03426.web
+   '자유게시판' -> https://www.sacheon.go.kr/minwon/00229/00253.web
+   '시민알림' -> https://www.sacheon.go.kr/minwon/00229/03975.web
+   '대중교통 불편신고 및 기사 칭찬 게시판' -> https://www.sacheon.go.kr/minwon/00229/04881.web
+   '공지사항' -> https://www.sacheon.go.kr/minwon/02900/02925.web
+   '환경신문고 게시판' -> https://www.sacheon.go.kr/minwon/00237/00242.web
+   '시정소식' -> https://www.sacheon.go.kr/00010.web
+   '공지사항' -> https://www.sacheon.go.kr/news/00009/00010.web
+   '공고/고시/시험' -> https://www.sacheon.go.kr/news/00009/00014.web
+   '타기관 공고/고시' -> https://www.sacheon.go.kr/news/00009/04130.web
+   '타기관 소식' -> https://www.sacheon.go.kr/news/00009/00011.web
+   '사천소식지(사천N)' -> https://www.sacheon.go.kr/news/00013/00015.web
+   '사천소식지 구독신청' -> https://www.sacheon.go.kr/news/00013/04551.web
+   '구인게시판' -> https://www.sacheon.go.kr/economy/00279/00281.web
+   '구직게시판' -> https://www.sacheon.go.kr/economy/00279/00282.web
+   '공지사항' -> https://www.sacheon.go.kr/economy/04371/04461.web
+   '자원봉사자모집안내' -> https://www.sacheon.go.kr/life/00321/00435.web
+   '의견게시판' -> https://www.sacheon.go.kr/life/03795/03815.web
+   '의견게시판' -> https://www.sacheon.go.kr/life/04180/04183.web
+   '공지사항' -> https://www.sacheon.go.kr/life/00326/04616.web
+   '주정차단속 문자알림서비스 가입' -> https://pw.010car.kr/?areaCode=5514
+   '공지사항' -> https://www.sacheon.go.kr/life/00326/00554.web
+   '공지사항' -> https://www.sacheon.go.kr/life/03979/03989.web
+   '공지사항' -> https://www.sacheon.go.kr/life/00327/00661.web
+   '공지사항' -> https://www.sacheon.go.kr/life/04952/04959.web
+   '공지사항' -> https://www.sacheon.go.kr/life/05209/05215.web
+   '작품게시판' -> https://www.sacheon.go.kr/life/04063/04074.web
+   '알림마당' -> https://www.sacheon.go.kr/life/04063/04078.web
+   '소식/참여' -> https://www.sacheon.go.kr/01040.web
+   '공지사항' -> https://www.sacheon.go.kr/agriculture/01035/01040.web
+   '사천시정 소식' -> https://www.sacheon.go.kr/00003.web
+   '사천시가족센터' -> https://www.familynet.or.kr/web/lay1/program/S1T304C450/recruitReceipt/list.do
+====================================================================================================
+URL: http://www.yuc.or.kr/main/main.php
+status=200 final=http://www.yuc.or.kr/main/main.php encoding=utf-8 bytes=19012
+title: 의령청소년문화의집
+
+[LIST] div.inner > div.main-news > ul  items=5
+   li: li -> 2027학년도 의령군청소년방과후아카데미 .. 26.12.03
+      a href=../community/sub_01.php?bbsData=bm89MTYw||&mode=view onclick= :: own='2027학년도 의령군청소년방과후아카데미 ..' all='2027학년도 의령군청소년방과후아카데미 ..'
+      span.time :: own='26.12.03' all='26.12.03'
+
+[PAGING] https://www.yuc.or.kr/community/sub_01.php?code=uy_notice&page=1&bbsData=bm89MTQ5||&search=&searchstring=&gubunx=&mode=view
+[DATES] sample: []
+
+[ANCHORS] most common link paths
+   x5 div.main-news > ul > li > a  href=../community/sub_01.php?bbsData=bm89MTYw||&mode=view  text='2027학년도 의령군청소년방과후아카데미 ..'
+      row? li :: '2027학년도 의령군청소년방과후아카데미 .. 26.12.03'
+   x2 div.main_photo > ul.photo > li > a  href=../community/sub_05.php?bbsData=bm89Mzg=||&mode=view  text='무더위를 날려라! 『신나는 물총놀이마..'
+      row? li :: '무더위를 날려라! 『신나는 물총놀이마..'
+
+[LINKS] board candidates (5)
+   '공지사항' -> http://www.yuc.or.kr/community/sub_01.php
+   '자유게시판' -> http://www.yuc.or.kr/community/sub_02.php
+   '구인구직' -> http://www.yuc.or.kr/community/sub_06.php
+   '게시판' -> http://www.yuc.or.kr/afterSchool/sub_03.php
+   '' -> https://www.yuc.or.kr/community/sub_01.php?code=uy_notice&page=1&bbsData=bm89MTQ5||&search=&searchstring=&gubunx=&mode=v
+====================================================================================================
+URL: http://www.gsyon.or.kr/
+status=200 final=https://www.gsyon.or.kr/main/main.php encoding=utf-8 bytes=501102
+title: 고성군청소년센터 온
+[DATES] sample: ['2026-12-11', '2026-12-18', '2026-12-19', '2026-12-19', '2026-11-13']
+
+[RETRY without noise filter]
+
+[LIST] div.gnb_wrap > div.gnbArea > ul#gnb.gnb  items=6
+   li: li.menu1 -> 센터소개 센터소개 소개 인사말 미션과 비전 시설안내 오시는 길
+      a href=https://www.gsyon.or.kr/intro/about.php onclick= :: own='센터소개' all='센터소개'
+      div.dep2_wrap :: own='' all='센터소개 소개 인사말 미션과 비전 시설안내 오시는 길'
+      div.dep2 :: own='' all='센터소개 소개 인사말 미션과 비전 시설안내 오시는 길'
+      div.dep2_img :: own='' all='센터소개'
+      p.tit :: own='센터소개' all='센터소개'
+      ul :: own='' all='소개 인사말 미션과 비전 시설안내 오시는 길'
+      li :: own='' all='소개'
+      a href=https://www.gsyon.or.kr/intro/about.php onclick= :: own='소개' all='소개'
+      li :: own='' all='인사말'
+      a href=https://www.gsyon.or.kr/intro/greet.php onclick= :: own='인사말' all='인사말'
+      li :: own='' all='미션과 비전'
+      a href=https://www.gsyon.or.kr/intro/vision.php onclick= :: own='미션과 비전' all='미션과 비전'
+      li :: own='' all='시설안내'
+      a href=https://www.gsyon.or.kr/intro/facilities.php onclick= :: own='시설안내' all='시설안내'
+
+[LIST] div.dep2_wrap > div.dep2 > ul  items=7
+   li: li -> 고성군청소년센터“온” 소개 청소년정책사업 동아리지원사업 특성화사업 열린강좌 프로그램 특별 프로그램 진행 프로그램 공지사항 사진 갤러리
+      a href=https://www.gsyon.or.kr/biz/activity.php onclick= :: own='고성군청소년센터“온”' all='고성군청소년센터“온”'
+      ul.dep3 :: own='' all='소개 청소년정책사업 동아리지원사업 특성화사업 열린강좌 프로그램 특별 프로그램 진행 프로그램'
+      li :: own='' all='소개'
+      a href=https://www.gsyon.or.kr/biz/activity.php onclick= :: own='소개' all='소개'
+      li :: own='' all='청소년정책사업'
+      a href=https://www.gsyon.or.kr/biz/activity_06.php onclick= :: own='청소년정책사업' all='청소년정책사업'
+      li :: own='' all='동아리지원사업'
+      a href=https://www.gsyon.or.kr/biz/activity_02.php onclick= :: own='동아리지원사업' all='동아리지원사업'
+      li :: own='' all='특성화사업'
+      a href=https://www.gsyon.or.kr/biz/activity_03.php onclick= :: own='특성화사업' all='특성화사업'
+      li :: own='' all='열린강좌 프로그램'
+      a href=https://www.gsyon.or.kr/biz/activity_04.php onclick= :: own='열린강좌 프로그램' all='열린강좌 프로그램'
+      li :: own='' all='특별 프로그램'
+      a href=https://www.gsyon.or.kr/biz/activity_05.php onclick= :: own='특별 프로그램' all='특별 프로그램'
+
+[LIST] li.menu2 > div.gnb_sub > ul.depth2  items=7
+   li: li.hasSub -> 고성군청소년센터“온” 소개 청소년정책사업 동아리지원사업 특성화사업 열린강좌 프로그램 특별 프로그램 진행 프로그램 공지사항 사진 갤러리
+      a href=javascript:void(0); onclick= :: own='고성군청소년센터“온”' all='고성군청소년센터“온”'
+      ul.depth3 :: own='' all='소개 청소년정책사업 동아리지원사업 특성화사업 열린강좌 프로그램 특별 프로그램 진행 프로그램'
+      li :: own='' all='소개'
+      a href=https://www.gsyon.or.kr/biz/activity.php onclick= :: own='소개' all='소개'
+      li :: own='' all='청소년정책사업'
+      a href=https://www.gsyon.or.kr/biz/activity_06.php onclick= :: own='청소년정책사업' all='청소년정책사업'
+      li :: own='' all='동아리지원사업'
+      a href=https://www.gsyon.or.kr/biz/activity_02.php onclick= :: own='동아리지원사업' all='동아리지원사업'
+      li :: own='' all='특성화사업'
+      a href=https://www.gsyon.or.kr/biz/activity_03.php onclick= :: own='특성화사업' all='특성화사업'
+      li :: own='' all='열린강좌 프로그램'
+      a href=https://www.gsyon.or.kr/biz/activity_04.php onclick= :: own='열린강좌 프로그램' all='열린강좌 프로그램'
+      li :: own='' all='특별 프로그램'
+      a href=https://www.gsyon.or.kr/biz/activity_05.php onclick= :: own='특별 프로그램' all='특별 프로그램'
+
+[LIST] div.edu_wrap > div.inner > ul.edu_slide  items=386
+   li: li -> 준비중 [문화.예술 프로그] '크리스마스 바이크' 접수기간 : 2026-12-11 09:00 ~ 2026-12-18 18:00 교육기간 : 2026-12-19 ~ 2026-12-1
+      div.item :: own='' all="준비중 [문화.예술 프로그] '크리스마스 바이크' 접수기간 : 2026-12-11 09:0"
+      div.tagArea :: own='' all='준비중'
+      span.tag.edu :: own='준비중' all='준비중'
+      div.cont :: own='' all="[문화.예술 프로그] '크리스마스 바이크' 접수기간 : 2026-12-11 09:00 ~ "
+      p.subject :: own="[문화.예술 프로그] '크리스마스 바이크'" all="[문화.예술 프로그] '크리스마스 바이크'"
+      ul.info :: own='' all='접수기간 : 2026-12-11 09:00 ~ 2026-12-18 18:00 교육기간 : '
+      li :: own='접수기간 : 2026-12-11 09:00 ~ 2026-12-18 18:' all='접수기간 : 2026-12-11 09:00 ~ 2026-12-18 18:00'
+      li :: own='교육기간 : 2026-12-19 ~ 2026-12-19' all='교육기간 : 2026-12-19 ~ 2026-12-19'
+
+[LIST] div.news_list > div.notice > ul.lst  items=3
+   li: li -> ♥고성군청소년센터“온”자치기구 3탄! 청소년동아리♥ 2026.12.03
+      a href=https://gsyon.or.kr/pbbs/bbs/board.php?bo_table=notice&wr_id=359 onclick= :: own='' all='♥고성군청소년센터“온”자치기구 3탄! 청소년동아리♥ 2026.12.03'
+      span.tit :: own='♥고성군청소년센터“온”자치기구 3탄! 청소년동아리♥' all='♥고성군청소년센터“온”자치기구 3탄! 청소년동아리♥'
+      span.date :: own='2026.12.03' all='2026.12.03'
+
+[LIST] div.inner > div.social_wrap > ul.socialList  items=4
+   li: li.fb -> 2020년 지인추천 이벤트!! 🙋‍♀️아.는.대.표🙋‍♂️
+                            누구나 쉽고 빠르게 법인을 설립할 수 있는 #온라인법인설립시스템 을 예
+      div.txtbox :: own='' all='2020년 지인추천 이벤트!! 🙋\u200d♀️아.는.대.표🙋\u200d♂️\n                 '
+      p.social_tit :: own='2020년 지인추천 이벤트!! 🙋\u200d♀️아.는.대.표🙋\u200d♂️\n       ' all='2020년 지인추천 이벤트!! 🙋\u200d♀️아.는.대.표🙋\u200d♂️\n                 '
+      p :: own='2020년 지인추천 이벤트!! 🙋\u200d♀️아.는.대.표🙋\u200d♂️\n       ' all='2020년 지인추천 이벤트!! 🙋\u200d♀️아.는.대.표🙋\u200d♂️\n                 '
+[DATES] sample: ['2026-12-11', '2026-12-18', '2026-12-19', '2026-12-19', '2026-11-13']
+
+[LINKS] board candidates (14)
+   '공지사항' -> https://www.gsyon.or.kr/pbbs/bbs/board.php?bo_table=teenager_notice
+   '공지사항' -> https://www.gsyon.or.kr/pbbs/bbs/board.php?bo_table=course_notice
+   '공지사항' -> https://www.gsyon.or.kr/pbbs/bbs/board.php?bo_table=culture_notice
+   '공지사항' -> https://www.gsyon.or.kr/pbbs/bbs/board.php?bo_table=hiyouth_notice
+   '공지사항' -> https://www.gsyon.or.kr/pbbs/bbs/board.php?bo_table=academy_notice
+   '공지사항' -> https://www.gsyon.or.kr/pbbs/bbs/board.php?bo_table=welfare_notice
+   '공지사항' -> https://www.gsyon.or.kr/pbbs/bbs/board.php?bo_table=dream_notice
+   '소통공간' -> https://www.gsyon.or.kr/pbbs/bbs/board.php?bo_table=notice
+   '자유게시판' -> https://www.gsyon.or.kr/pbbs/bbs/board.php?bo_table=free
+   '강사신청' -> https://www.gsyon.or.kr/pbbs/bbs/board.php?bo_table=teacher
+   '' -> https://gsyon.or.kr/pbbs/bbs/board.php?bo_table=notice&wr_id=360
+   '♥고성군청소년센터“온”자치기구 3탄! 청소년동아리♥ 2' -> https://gsyon.or.kr/pbbs/bbs/board.php?bo_table=notice&wr_id=359
+   '♥ 고성군청소년센터“온”자치기구 2탄! 청소년운영위원편' -> https://gsyon.or.kr/pbbs/bbs/board.php?bo_table=notice&wr_id=358
+   '♥ 고성군청소년센터“온”자치기구 1탄! 어린이 청소년 ' -> https://gsyon.or.kr/pbbs/bbs/board.php?bo_table=notice&wr_id=357
+====================================================================================================
+URL: http://www.hadongyouth.or.kr/
+status=500 final=http://www.hadongyouth.or.kr/ encoding=utf-8 bytes=372
+title: 500 Unable to connect
+body (short): <?xml version="1.0" encoding="UTF-8" ?> <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.1//EN" "http://www.w3.org/TR/xhtml11/DTD/xhtml11.dtd"> <html> <head><title>500 Unable to connect</title></head> <body> <h1>Unable to connect</h1> <p>Tinyproxy was unable to connect to the remote web server.</p> <hr /> <p><em>Generated by tinyproxy version 1.11.1.</em></p> </body> </html> 
+====================================================================================================
+URL: https://www.geochang.go.kr/01208/01269.web
+status=200 final=https://www.geochang.go.kr/01208/01269.web encoding=UTF-8 bytes=46301
+title: 청소년수련관 > 수련관소개> 인사말
+[DATES] sample: ['2024-12-26']
+
+[RETRY without noise filter]
+
+[LIST] div#gn1 > div#gn1c > ul  items=7
+   li: li -> 대표누리집
+      a href=/main.web onclick= :: own='대표누리집' all='대표누리집'
+
+[LIST] li#site1.site1 > div#site1c > ul  items=22
+   li: li -> 귀농귀촌지원센터
+      a href=/refarm.web onclick= :: own='귀농귀촌지원센터' all='귀농귀촌지원센터'
+
+[LIST] div#site2.gn1c1 > div#site2c1.gn1c2 > ul  items=22
+   li: li -> 귀농귀촌지원센터
+      a href=/refarm.web onclick= :: own='귀농귀촌지원센터' all='귀농귀촌지원센터'
+
+[LIST] div.cont > div.d1 > ul  items=7
+   li: li.m1 -> 청소년 프로그램 청소년 프로그램 함께 여는 새로운 창조 거창 이용안내 프로그램 전체 청소년수련관 청소년상담복지센터 수강신청 전체 청소년수련관 청소년상담복지센터 프로그램 설문조사 참
+      a href=/01202.web onclick= :: own='' all='청소년 프로그램'
+      span.t1 :: own='청소년 프로그램' all='청소년 프로그램'
+      div.d2 :: own='' all='청소년 프로그램 함께 여는 새로운 창조 거창 이용안내 프로그램 전체 청소년수련관 청소년상담'
+      div.hg1 :: own='' all='청소년 프로그램 함께 여는 새로운 창조 거창'
+      strong.h1 :: own='청소년 프로그램' all='청소년 프로그램'
+      p.t1 :: own='함께 여는 새로운 창조 거창' all='함께 여는 새로운 창조 거창'
+      ul :: own='' all='이용안내 프로그램 전체 청소년수련관 청소년상담복지센터 수강신청 전체 청소년수련관 청소년상담'
+      li.m1 :: own='' all='이용안내'
+      a href=/01202/01209.web onclick= :: own='' all='이용안내'
+      span.t1 :: own='이용안내' all='이용안내'
+      li.m2 :: own='' all='프로그램 전체 청소년수련관 청소년상담복지센터'
+      a href=/01202/01210.web onclick= :: own='' all='프로그램'
+      span.t1 :: own='프로그램' all='프로그램'
+      div.d3 :: own='' all='전체 청소년수련관 청소년상담복지센터'
+
+[LIST] li.m3 > div.d2 > ul  items=6
+   li: li.m1 -> 청소년운영위원회 청소년운영위원회 구성 및 조직 활동 및 모집
+      a href=/01204/01235.web onclick= :: own='' all='청소년운영위원회'
+      span.t1 :: own='청소년운영위원회' all='청소년운영위원회'
+      div.d3 :: own='' all='청소년운영위원회 구성 및 조직 활동 및 모집'
+      ul :: own='' all='청소년운영위원회 구성 및 조직 활동 및 모집'
+      li.m1 :: own='' all='청소년운영위원회'
+      a href=/01204/01235/01241.web onclick= :: own='청소년운영위원회' all='청소년운영위원회'
+      li.m2 :: own='' all='구성 및 조직'
+      a href=/01204/01235/01242.web onclick= :: own='구성 및 조직' all='구성 및 조직'
+      li.m3 :: own='' all='활동 및 모집'
+      a href=/01204/01235/01243.web onclick= :: own='활동 및 모집' all='활동 및 모집'
+
+[LIST] div#familysite1 > div.wrap1 > ul  items=23
+   li: li -> 기획예산담당관
+      a href=/00315/01758/01775.web onclick= attrs={'target': '_blank', 'rel': "['noopener']"} :: own='기획예산담당관' all='기획예산담당관'
+
+[LIST] div#familysite5 > div.wrap1 > ul  items=18
+   li: li -> 재정경제부
+      a href=https://mofe.go.kr/ onclick= attrs={'target': '_blank', 'rel': "['noopener']"} :: own='재정경제부' all='재정경제부'
+[DATES] sample: ['2024-12-26']
+
+[LINKS] board candidates (3)
+   '강사풀 등록' -> https://www.geochang.go.kr/01202/01213.web
+   '활동 및 모집' -> https://www.geochang.go.kr/01204/01235/01243.web
+   '공지사항' -> https://www.geochang.go.kr/01207/01252.web
+====================================================================================================
+URL: https://www.gimhae.go.kr/yes/05562/05727/05710.web
+status=200 final=https://www.gimhae.go.kr/yes/05562/05727/05710.web encoding=UTF-8 bytes=113706
+title: 청소년수련관 | 김해시 공공예약포털
+
+[TABLE] div#tabs1cont.tabs1cont > div#tabs1pane2.tabs1pane > table.t3.tttac.ttvam  rows=9
+   row: tr -> th:구 분 | th:면적(㎡) | th:용 도
+   row: tr -> th:청소년수련관 | td:지하1층 | td:523㎡ | td:기계실, 보일러실
+      th :: own='청소년수련관' all='청소년수련관'
+      td :: own='지하1층' all='지하1층'
+      td :: own='523㎡' all='523㎡'
+      td :: own='기계실, 보일러실' all='기계실, 보일러실'
+
+[TABLE] div#tabs1cont.tabs1cont > div#tabs1pane2.tabs1pane > table.t3.tttac.ttvam  rows=9
+   row: tr -> th:구분 | th:항목 | th:기준 | th:금액
+   row: tr -> th:시설물 대관 | td:대관료 | td:강 당 | td:2시간 이내 | td:30,000
+      th :: own='시설물 대관' all='시설물 대관'
+      td :: own='대관료' all='대관료'
+      td :: own='강 당' all='강 당'
+      td :: own='2시간 이내' all='2시간 이내'
+      td :: own='30,000' all='30,000'
+
+[LIST] div#snb1.snb1 > div.d2 > ul  items=4
+   li: li.m1 -> 예식장 비즈컨벤션(Biz컨벤션_예식장)
+      a href=/yes/05562/05620.web onclick= :: own='예식장' all='예식장'
+      div.d3 :: own='' all='비즈컨벤션(Biz컨벤션_예식장)'
+      ul :: own='' all='비즈컨벤션(Biz컨벤션_예식장)'
+      li.m1 :: own='' all='비즈컨벤션(Biz컨벤션_예식장)'
+      a href=/yes/05562/05620/05794.web onclick= :: own='비즈컨벤션(Biz컨벤션_예식장)' all='비즈컨벤션(Biz컨벤션_예식장)'
+
+[PAGING] https://www.gimhae.go.kr/population/00004/00107/00018.web?&cpage=1
+[DATES] sample: []
+
+[ANCHORS] most common link paths
+   x1 div.d3 > ul > li.m1 > a  href=/yes/05562/05620/05794.web  text='비즈컨벤션(Biz컨벤션_예식장)'
+      row? li.m1 :: '비즈컨벤션(Biz컨벤션_예식장)'
+   x1 div.d3 > ul > li.m7 > a  href=/yes/05562/05727/05965.web  text='화정생활문화센터 어울림'
+      row? li.m7 :: '화정생활문화센터 어울림'
+   x1 div.d3 > ul > li.m2 > a  href=/yes/05562/05625/05627.web  text='(재)김해시복지재단'
+      row? li.m2 :: '(재)김해시복지재단'
+   x1 div#tabs1cont.tabs1cont > div#tabs1pane4.tabs1pane > p > a  href=tel:055-346-2100 {'title': '전화걸기'} text='055-346-2100'
+      row? div#tabs1pane4.tabs1pane :: '예약 절차 공공예약서비스를 통해 대관 예약 신청완료 대관 담당자 유선통화 후 이용대금 확정 입금 계좌 문자발송 계좌입금 처리 대관 사용 기타 필요 행정서류 발송 예약 변경 절차 예약 절차를 진행하던 중 이용인원 및 '
+
+[LINKS] board candidates (6)
+   '일자리포털' -> http://www.gimhae.go.kr/job/
+   '정기강좌 모집' -> https://blog.naver.com/PostList.nhn?blogId=da-eoullim&from=postList&categoryNo=10&parentCategoryNo=10
+   '소식·참여' -> https://www.gimhae.go.kr/yes/05565/05600.web
+   '공지사항' -> https://www.gimhae.go.kr/yes/05565/05600/05601.web
+   '24 김해시 일자리지원센터' -> http://www.gimhae.go.kr/job
+   '35 주정차 단속알림 서비스' -> http://parkingsms.gimhae.go.kr/
