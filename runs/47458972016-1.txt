@@ -1,0 +1,308 @@
+====================================================================================================
+URL: https://www.gsyon.or.kr/robots.txt
+status=200 final=https://www.gsyon.or.kr/robots.txt encoding=UTF-8 bytes=4266
+title: 
+
+[GREP] Disallow|User-agent
+   ... # 네이버 검색/광고 크롤러 전체 대소문자 예외 처리 추가 SetEnvIfNoCase User-Agent "Yeti" !bad_bot SetEnvIfNoCase User-Agent "Naver" !bad_bot # ============================================= # [치명적] 무단 수집 및 트래픽 유발 봇 명시적 차단 # ============================================= User-agent: Amazonbot Disallow: / User-agent: Baiduspider Disallow: / User-agent: Yandex Disallow: / User-agent: SemrushBot Disallow: / User-agent: AhrefsBot Disallow: / User-agent: DotBot Disallow: / User
+   ... # 네이버 검색/광고 크롤러 전체 대소문자 예외 처리 추가 SetEnvIfNoCase User-Agent "Yeti" !bad_bot SetEnvIfNoCase User-Agent "Naver" !bad_bot # ============================================= # [치명적] 무단 수집 및 트래픽 유발 봇 명시적 차단 # ============================================= User-agent: Amazonbot Disallow: / User-agent: Baiduspider Disallow: / User-agent: Yandex Disallow: / User-agent: SemrushBot Disallow: / User-agent: AhrefsBot Disallow: / User-agent: DotBot Disallow: / User-agent: Rogerbot Disallow: / User-agent: 
+   ...  User-Agent "Yeti" !bad_bot SetEnvIfNoCase User-Agent "Naver" !bad_bot # ============================================= # [치명적] 무단 수집 및 트래픽 유발 봇 명시적 차단 # ============================================= User-agent: Amazonbot Disallow: / User-agent: Baiduspider Disallow: / User-agent: Yandex Disallow: / User-agent: SemrushBot Disallow: / User-agent: AhrefsBot Disallow: / User-agent: DotBot Disallow: / User-agent: Rogerbot Disallow: / User-agent: MJ12bot Disallow: / User-agent: GPTBot Disallow: / User-agent: ClaudeBot Disallow: / User-agent: Applebot Disallow: / # =================================
+   ... d_bot SetEnvIfNoCase User-Agent "Naver" !bad_bot # ============================================= # [치명적] 무단 수집 및 트래픽 유발 봇 명시적 차단 # ============================================= User-agent: Amazonbot Disallow: / User-agent: Baiduspider Disallow: / User-agent: Yandex Disallow: / User-agent: SemrushBot Disallow: / User-agent: AhrefsBot Disallow: / User-agent: DotBot Disallow: / User-agent: Rogerbot Disallow: / User-agent: MJ12bot Disallow: / User-agent: GPTBot Disallow: / User-agent: ClaudeBot Disallow: / User-agent: Applebot Disallow: / # ============================================= # 모든 봇 
+   ... fNoCase User-Agent "Naver" !bad_bot # ============================================= # [치명적] 무단 수집 및 트래픽 유발 봇 명시적 차단 # ============================================= User-agent: Amazonbot Disallow: / User-agent: Baiduspider Disallow: / User-agent: Yandex Disallow: / User-agent: SemrushBot Disallow: / User-agent: AhrefsBot Disallow: / User-agent: DotBot Disallow: / User-agent: Rogerbot Disallow: / User-agent: MJ12bot Disallow: / User-agent: GPTBot Disallow: / User-agent: ClaudeBot Disallow: / User-agent: Applebot Disallow: / # ============================================= # 모든 봇 기본 차단 (기타 잡다한 스
+   ... r" !bad_bot # ============================================= # [치명적] 무단 수집 및 트래픽 유발 봇 명시적 차단 # ============================================= User-agent: Amazonbot Disallow: / User-agent: Baiduspider Disallow: / User-agent: Yandex Disallow: / User-agent: SemrushBot Disallow: / User-agent: AhrefsBot Disallow: / User-agent: DotBot Disallow: / User-agent: Rogerbot Disallow: / User-agent: MJ12bot Disallow: / User-agent: GPTBot Disallow: / User-agent: ClaudeBot Disallow: / User-agent: Applebot Disallow: / # ============================================= # 모든 봇 기본 차단 (기타 잡다한 스크랩 봇 방어) # ===========
+   [SCRIPT src] []
+[DATES] sample: []
+
+[RETRY without noise filter]
+[DATES] sample: []
+====================================================================================================
+URL: http://tyyouth.or.kr/bbs/board.php?bo_table=sub04_notice
+status=200 final=http://tyyouth.or.kr/bbs/board.php?bo_table=sub04_notice encoding=utf-8 bytes=70467
+title: 공지사항 1 페이지 > 통영시청소년수련원
+
+[GREP] Disallow|User-agent
+   (없음)
+   [SCRIPT src] ['http://tyyouth.or.kr/js/jquery-1.11.3.min.js', 'http://tyyouth.or.kr/js/jquery-migrate-1.2.1.min.js', 'http://tyyouth.or.kr/lang/korean/lang.js?ver=171013', 'http://tyyouth.or.kr/js/common.js?ver=171013', 'http://tyyouth.or.kr/js/wrest.js?ver=171013', 'http://tyyouth.or.kr/js/apms.js?ver=171013', 'http://tyyouth.or.kr/plugin/apms/js/jquery.mobile.swipe.min.js', 'http://tyyouth.or.kr/thema/Basic/assets/bs3/js/bootstrap.min.js', 'http://tyyouth.or.kr/thema/Basic/assets/js/sly.min.js', 'http://tyyouth.or.kr/thema/Basic/assets/js/custom.js', 'http://tyyouth.or.kr/thema/Basic/widget/basic-sidebar/sidebar.js']
+
+[TABLE] form#fboardlist > div.tbl_head01.tbl_wrap > table  rows=29
+   row: tr -> th:번호 | th:제목 | th:글쓴이 | th:날짜 | th:조회
+   row: tr.bo_notice -> td.td_num:공지 | td.td_subject:2026청소년 어울림한마당 | td.td_name.sv_use:수련원 | td.td_date:10-01 | td.td_num:140
+      td.td_num :: own='' all='공지'
+      strong :: own='공지' all='공지'
+      td.td_subject :: own='' all='2026청소년 어울림한마당'
+      a href=http://tyyouth.or.kr/bbs/board.php?bo_table=sub04_notice&wr_id=208 onclick= :: own='2026청소년 어울림한마당' all='2026청소년 어울림한마당'
+      td.td_name.sv_use :: own='' all='수련원'
+      span.sv_member :: own='수련원' all='수련원'
+      td.td_date :: own='10-01' all='10-01'
+      td.td_num :: own='140' all='140'
+
+[PAGING] /bbs/board.php?bo_table=sub04_notice&sop=and&sst=wr_datetime&sod=desc&sfl=&stx=&sca=&page=1
+[DATES] sample: []
+
+[ANCHORS] most common link paths
+   x15 tbody > tr > td.td_subject > a  href=http://tyyouth.or.kr/bbs/board.php?bo_table=sub04_notice&wr_id=216  text='통영크크! 겨울캠프 프로그램 모집 안내'
+      row? tr :: '98 통영크크! 겨울캠프 프로그램 모집 안내 청소년수련원 12-01 16'
+   x13 tbody > tr.bo_notice > td.td_subject > a  href=http://tyyouth.or.kr/bbs/board.php?bo_table=sub04_notice&wr_id=208  text='2026청소년 어울림한마당'
+      row? tr.bo_notice :: '공지 2026청소년 어울림한마당 수련원 10-01 140'
+   x1 div.sidebar-login > ul.sidebar-list.list-links > li > a.win_password_lost  href=http://tyyouth.or.kr/bbs/password_lost.php  text='아이디/비밀번호 찾기'
+      row? li :: '아이디/비밀번호 찾기'
+   x1 div#sidebar-user.sidebar-item > ul.sidebar-list.list-links > li > a  href=http://tyyouth.or.kr/bbs/faq.php  text='자주하시는 질문(FAQ)'
+      row? li :: '자주하시는 질문(FAQ)'
+
+[LINKS] board candidates (34)
+   '로그인' -> http://tyyouth.or.kr/bbs/login.php?url=%2Fbbs%2Fboard.php%3Fbo_table%3Dsub04_notice
+   '통제영 공지사항' -> http://tyyouth.or.kr/bbs/board.php?bo_table=sub0401_notice
+   '가슴을 열어라' -> http://tyyouth.or.kr/bbs/board.php?bo_table=sub04_notice
+   '게시판' -> http://tyyouth.or.kr/bbs/board.php?bo_table=sub04_data
+   'RSS' -> http://tyyouth.or.kr/bbs/rss.php?bo_table=sub04_notice
+   '날짜' -> http://tyyouth.or.kr/bbs/board.php?bo_table=sub04_notice&sop=and&sst=wr_datetime&sod=desc&sfl=&stx=&sca=&page=1
+   '조회' -> http://tyyouth.or.kr/bbs/board.php?bo_table=sub04_notice&sop=and&sst=wr_hit&sod=desc&sfl=&stx=&sca=&page=1
+   '2026청소년 어울림한마당' -> http://tyyouth.or.kr/bbs/board.php?bo_table=sub04_notice&wr_id=208
+   '전국 청소년 동아리 경연대회  제3회 청소년 통통페스타' -> http://tyyouth.or.kr/bbs/board.php?bo_table=sub04_notice&wr_id=206
+   '청소년방과후아카데미 담임을 맡을 분을 채용하고자합니다.' -> http://tyyouth.or.kr/bbs/board.php?bo_table=sub04_notice&wr_id=203
+   '570바다기사단  [육지쓰레기의 습격] 프로그램 참여자' -> http://tyyouth.or.kr/bbs/board.php?bo_table=sub04_notice&wr_id=202
+   '어린이날 기념행사 및 바다축제 안내 -어린이 댄싱왕 선' -> http://tyyouth.or.kr/bbs/board.php?bo_table=sub04_notice&wr_id=201
+   '통영시청소년수련원 휴직 대체자(계약직) 채용' -> http://tyyouth.or.kr/bbs/board.php?bo_table=sub04_notice&wr_id=199
+   '통영시청소년수련원 계약직 직원 채용-교육,조리' -> http://tyyouth.or.kr/bbs/board.php?bo_table=sub04_notice&wr_id=198
+   '통영시청소년수련원 계약직 직원 채용 공고' -> http://tyyouth.or.kr/bbs/board.php?bo_table=sub04_notice&wr_id=195
+   '통영시청소년수련원 휴직 대체자(계약직) 채용 공고' -> http://tyyouth.or.kr/bbs/board.php?bo_table=sub04_notice&wr_id=194
+   '한국해양소년단경남남부연맹 직원 채용(교육홍보)' -> http://tyyouth.or.kr/bbs/board.php?bo_table=sub04_notice&wr_id=193
+   '방과후아카데미 프로그램 위탁강사를 모집안내' -> http://tyyouth.or.kr/bbs/board.php?bo_table=sub04_notice&wr_id=192
+   '통영시청소년수련원 [청소년방과후아카데미] 직원채용 공고' -> http://tyyouth.or.kr/bbs/board.php?bo_table=sub04_notice&wr_id=190
+   '통통튀는 끼를 가진 청소년들이여! 여기 다 모여라! 또' -> http://tyyouth.or.kr/bbs/board.php?bo_table=sub04_notice&wr_id=187
+   '통영크크! 겨울캠프 프로그램 모집 안내' -> http://tyyouth.or.kr/bbs/board.php?bo_table=sub04_notice&wr_id=216
+   'NEW FRAME 고3 수험생 대상 사진 촬영 특별 프' -> http://tyyouth.or.kr/bbs/board.php?bo_table=sub04_notice&wr_id=215
+   '통영시 청소년 수련원, 청소년 참여 프로그램 안내' -> http://tyyouth.or.kr/bbs/board.php?bo_table=sub04_notice&wr_id=209
+   '2026 통영-여수 청소년 교류활동 참가자 모집' -> http://tyyouth.or.kr/bbs/board.php?bo_table=sub04_notice&wr_id=207
+   '2026 통영시청소년수련원 여름캠프 (블루오션파크!)' -> http://tyyouth.or.kr/bbs/board.php?bo_table=sub04_notice&wr_id=205
+   '2026년 방학 중 급식지원(방학돌봄)시범사업 안내' -> http://tyyouth.or.kr/bbs/board.php?bo_table=sub04_notice&wr_id=204
+   '2026 국가보훈부 공모사업 선정 프로그램 "통영 사(' -> http://tyyouth.or.kr/bbs/board.php?bo_table=sub04_notice&wr_id=200
+   '통영시해양환경교육센터 직원 채용 재공고(계약직)' -> http://tyyouth.or.kr/bbs/board.php?bo_table=sub04_notice&wr_id=197
+   '2 페이지' -> http://tyyouth.or.kr/bbs/board.php?bo_table=sub04_notice&page=2
+   '3 페이지' -> http://tyyouth.or.kr/bbs/board.php?bo_table=sub04_notice&page=3
+   '4 페이지' -> http://tyyouth.or.kr/bbs/board.php?bo_table=sub04_notice&page=4
+   '5 페이지' -> http://tyyouth.or.kr/bbs/board.php?bo_table=sub04_notice&page=5
+   '6 페이지' -> http://tyyouth.or.kr/bbs/board.php?bo_table=sub04_notice&page=6
+   '7 페이지' -> http://tyyouth.or.kr/bbs/board.php?bo_table=sub04_notice&page=7
+====================================================================================================
+URL: https://www.gsyon.or.kr/pbbs/bbs/board.php?bo_table=course_notice
+status=200 final=https://www.gsyon.or.kr/pbbs/bbs/board.php?bo_table=course_notice encoding=utf-8 bytes=83663
+title: 고성군청소년센터 온
+
+[GREP] Disallow|User-agent
+   (없음)
+   [SCRIPT src] ['https://www.gsyon.or.kr/js/jquery.min.js', 'https://www.gsyon.or.kr/js/slick.js', 'https://www.gsyon.or.kr/js/animation.js', 'https://www.gsyon.or.kr/js/jquery.easing.1.3.js', 'https://www.gsyon.or.kr/js/gnb.js', 'https://www.gsyon.or.kr/js/gnb_mobile.js', 'https://www.gsyon.or.kr/js/TweenMax.min.js', 'https://www.gsyon.or.kr/js/sub.js?ver=20260614001', 'https://www.gsyon.or.kr/js/common.js?ver=20260614001', 'https://www.gsyon.or.kr/pbbs/js/common.js?ver=20260614001']
+
+[PAGING] /pbbs/bbs/board.php?bo_table=course_notice&sop=and&sst=wr_datetime&sod=desc&sfl=&stx=&sca=&page=1
+[DATES] sample: ['2026-10-12', '2026-10-12', '2026-09-16', '2026-09-16', '2021-02-25']
+
+[RETRY without noise filter]
+
+[TABLE] form#fboardlist > div.table_wrap > table.table_board  rows=16
+   row: tr -> th.t_layout_tc.bl:번호 | th.bl:제목 | th.m_layout_tc.br:등록일 | th.b_layout_tc.br:조회수
+   row: tr.bo_notice -> td.t_layout_tc.bl: | td.bl.br.tl:[모집] 2026년 입시설명회(진학특강, 컨설팅 | td.m_layout_tc.br:2026-10-12 | td.b_layout_tc.br:125
+      td.bl.br.tl :: own='' all='[모집] 2026년 입시설명회(진학특강, 컨설팅) 참가자 모집 2026-10-12'
+      a href=https://www.gsyon.or.kr/pbbs/bbs/board.php?bo_table=course_notice&wr_id=39 onclick= :: own='' all='[모집] 2026년 입시설명회(진학특강, 컨설팅) 참가자 모집'
+      span.subject :: own='[모집] 2026년 입시설명회(진학특강, 컨설팅) 참가자 모집' all='[모집] 2026년 입시설명회(진학특강, 컨설팅) 참가자 모집'
+      p.m_con_b :: own='&nbsp;&nbsp;&nbsp;\n\t\t\t\t 2026-10-12' all='2026-10-12'
+      td.m_layout_tc.br :: own='2026-10-12' all='2026-10-12'
+      td.b_layout_tc.br :: own='125' all='125'
+
+[LIST] div.gnb_wrap > div.gnbArea > ul#gnb.gnb  items=6
+   li: li.menu1 -> 센터소개 센터소개 소개 인사말 미션과 비전 시설안내 오시는 길
+      a href=https://www.gsyon.or.kr/intro/about.php onclick= :: own='센터소개' all='센터소개'
+      div.dep2_wrap :: own='' all='센터소개 소개 인사말 미션과 비전 시설안내 오시는 길'
+      div.dep2 :: own='' all='센터소개 소개 인사말 미션과 비전 시설안내 오시는 길'
+      div.dep2_img :: own='' all='센터소개'
+      p.tit :: own='센터소개' all='센터소개'
+      ul :: own='' all='소개 인사말 미션과 비전 시설안내 오시는 길'
+      li :: own='' all='소개'
+      a href=https://www.gsyon.or.kr/intro/about.php onclick= :: own='소개' all='소개'
+      li :: own='' all='인사말'
+      a href=https://www.gsyon.or.kr/intro/greet.php onclick= :: own='인사말' all='인사말'
+      li :: own='' all='미션과 비전'
+      a href=https://www.gsyon.or.kr/intro/vision.php onclick= :: own='미션과 비전' all='미션과 비전'
+      li :: own='' all='시설안내'
+      a href=https://www.gsyon.or.kr/intro/facilities.php onclick= :: own='시설안내' all='시설안내'
+
+[LIST] div.dep2_wrap > div.dep2 > ul  items=7
+   li: li -> 고성군청소년센터“온” 소개 청소년정책사업 동아리지원사업 특성화사업 열린강좌 프로그램 특별 프로그램 진행 프로그램 공지사항 사진 갤러리
+      a href=https://www.gsyon.or.kr/biz/activity.php onclick= :: own='고성군청소년센터“온”' all='고성군청소년센터“온”'
+      ul.dep3 :: own='' all='소개 청소년정책사업 동아리지원사업 특성화사업 열린강좌 프로그램 특별 프로그램 진행 프로그램'
+      li :: own='' all='소개'
+      a href=https://www.gsyon.or.kr/biz/activity.php onclick= :: own='소개' all='소개'
+      li :: own='' all='청소년정책사업'
+      a href=https://www.gsyon.or.kr/biz/activity_06.php onclick= :: own='청소년정책사업' all='청소년정책사업'
+      li :: own='' all='동아리지원사업'
+      a href=https://www.gsyon.or.kr/biz/activity_02.php onclick= :: own='동아리지원사업' all='동아리지원사업'
+      li :: own='' all='특성화사업'
+      a href=https://www.gsyon.or.kr/biz/activity_03.php onclick= :: own='특성화사업' all='특성화사업'
+      li :: own='' all='열린강좌 프로그램'
+      a href=https://www.gsyon.or.kr/biz/activity_04.php onclick= :: own='열린강좌 프로그램' all='열린강좌 프로그램'
+      li :: own='' all='특별 프로그램'
+      a href=https://www.gsyon.or.kr/biz/activity_05.php onclick= :: own='특별 프로그램' all='특별 프로그램'
+
+[LIST] li.menu2 > div.gnb_sub > ul.depth2  items=7
+   li: li.hasSub -> 고성군청소년센터“온” 소개 청소년정책사업 동아리지원사업 특성화사업 열린강좌 프로그램 특별 프로그램 진행 프로그램 공지사항 사진 갤러리
+      a href=javascript:void(0); onclick= :: own='고성군청소년센터“온”' all='고성군청소년센터“온”'
+      ul.depth3 :: own='' all='소개 청소년정책사업 동아리지원사업 특성화사업 열린강좌 프로그램 특별 프로그램 진행 프로그램'
+      li :: own='' all='소개'
+      a href=https://www.gsyon.or.kr/biz/activity.php onclick= :: own='소개' all='소개'
+      li :: own='' all='청소년정책사업'
+      a href=https://www.gsyon.or.kr/biz/activity_06.php onclick= :: own='청소년정책사업' all='청소년정책사업'
+      li :: own='' all='동아리지원사업'
+      a href=https://www.gsyon.or.kr/biz/activity_02.php onclick= :: own='동아리지원사업' all='동아리지원사업'
+      li :: own='' all='특성화사업'
+      a href=https://www.gsyon.or.kr/biz/activity_03.php onclick= :: own='특성화사업' all='특성화사업'
+      li :: own='' all='열린강좌 프로그램'
+      a href=https://www.gsyon.or.kr/biz/activity_04.php onclick= :: own='열린강좌 프로그램' all='열린강좌 프로그램'
+      li :: own='' all='특별 프로그램'
+      a href=https://www.gsyon.or.kr/biz/activity_05.php onclick= :: own='특별 프로그램' all='특별 프로그램'
+
+[LIST] div.location_wrap > div.locationArea > ul.location  items=4
+   li: li.home -> Home
+      a href=https://www.gsyon.or.kr onclick= :: own='Home' all='Home'
+
+[PAGING] /pbbs/bbs/board.php?bo_table=course_notice&sop=and&sst=wr_datetime&sod=desc&sfl=&stx=&sca=&page=1
+[DATES] sample: ['2026-10-12', '2026-10-12', '2026-09-16', '2026-09-16', '2021-02-25']
+
+[LINKS] board candidates (29)
+   '공지사항' -> https://www.gsyon.or.kr/pbbs/bbs/board.php?bo_table=teenager_notice
+   '공지사항' -> https://www.gsyon.or.kr/pbbs/bbs/board.php?bo_table=course_notice
+   '공지사항' -> https://www.gsyon.or.kr/pbbs/bbs/board.php?bo_table=culture_notice
+   '공지사항' -> https://www.gsyon.or.kr/pbbs/bbs/board.php?bo_table=hiyouth_notice
+   '공지사항' -> https://www.gsyon.or.kr/pbbs/bbs/board.php?bo_table=academy_notice
+   '공지사항' -> https://www.gsyon.or.kr/pbbs/bbs/board.php?bo_table=welfare_notice
+   '공지사항' -> https://www.gsyon.or.kr/pbbs/bbs/board.php?bo_table=dream_notice
+   '소통공간' -> https://www.gsyon.or.kr/pbbs/bbs/board.php?bo_table=notice
+   '자유게시판' -> https://www.gsyon.or.kr/pbbs/bbs/board.php?bo_table=free
+   '강사신청' -> https://www.gsyon.or.kr/pbbs/bbs/board.php?bo_table=teacher
+   '등록일' -> https://www.gsyon.or.kr/pbbs/bbs/board.php?bo_table=course_notice&sop=and&sst=wr_datetime&sod=desc&sfl=&stx=&sca=&page=1
+   '조회수' -> https://www.gsyon.or.kr/pbbs/bbs/board.php?bo_table=course_notice&sop=and&sst=wr_hit&sod=desc&sfl=&stx=&sca=&page=1
+   '[모집] 2026년 입시설명회(진학특강, 컨설팅) 참가' -> https://www.gsyon.or.kr/pbbs/bbs/board.php?bo_table=course_notice&wr_id=39
+   '2026년 고성진로교육지원센터 진로체험처 안내 책자' -> https://www.gsyon.or.kr/pbbs/bbs/board.php?bo_table=course_notice&wr_id=34
+   '고성진로교육지원센터 홍보 영상' -> https://www.gsyon.or.kr/pbbs/bbs/board.php?bo_table=course_notice&wr_id=1
+   '[프로그램 안내] 8월 특성화 "유스아트케이션"' -> https://www.gsyon.or.kr/pbbs/bbs/board.php?bo_table=course_notice&wr_id=38
+   '풍요롭고 행복한 한가위 보내세요!' -> https://www.gsyon.or.kr/pbbs/bbs/board.php?bo_table=course_notice&wr_id=37
+   '[프로그램안내] 26년 7월, 대학탐방 완료! 즐거움도' -> https://www.gsyon.or.kr/pbbs/bbs/board.php?bo_table=course_notice&wr_id=36
+   '[프로그램안내] 26년 7월, 꿈을 향한 다양한 진로활' -> https://www.gsyon.or.kr/pbbs/bbs/board.php?bo_table=course_notice&wr_id=35
+   '고성진로교육지원센터 청소년 운영위원회 [진로원정대] 모' -> https://www.gsyon.or.kr/pbbs/bbs/board.php?bo_table=course_notice&wr_id=20
+   '[진로설계 정보]인재개발(HRD) 정책포럼 「한국의 진' -> https://www.gsyon.or.kr/pbbs/bbs/board.php?bo_table=course_notice&wr_id=19
+   '2021년 제1차 교육기부 진로체험 인증기관 선정 결과' -> https://www.gsyon.or.kr/pbbs/bbs/board.php?bo_table=course_notice&wr_id=18
+   '[진로체험 정보]경남 진로체험한마당 개최' -> https://www.gsyon.or.kr/pbbs/bbs/board.php?bo_table=course_notice&wr_id=17
+   '제11회 아이좋아 대학 진학 박람회 일정 및 신청 안내' -> https://www.gsyon.or.kr/pbbs/bbs/board.php?bo_table=course_notice&wr_id=16
+   '경남대입정보센터 프로그램 안내' -> https://www.gsyon.or.kr/pbbs/bbs/board.php?bo_table=course_notice&wr_id=15
+   '[학부모 연수]경남교육청 학부모 온라인연수 신청 안내' -> https://www.gsyon.or.kr/pbbs/bbs/board.php?bo_table=course_notice&wr_id=11
+   '[진로체험 정보]JOB스런 지구생태계' -> https://www.gsyon.or.kr/pbbs/bbs/board.php?bo_table=course_notice&wr_id=10
+   '글쓰기' -> https://www.gsyon.or.kr/pbbs/bbs/write.php?bo_table=course_notice
+   '2' -> https://www.gsyon.or.kr/pbbs/bbs/board.php?bo_table=course_notice&page=2
+====================================================================================================
+URL: https://www.gsyon.or.kr/pbbs/bbs/board.php?bo_table=academy_notice
+status=200 final=https://www.gsyon.or.kr/pbbs/bbs/board.php?bo_table=academy_notice encoding=utf-8 bytes=69193
+title: 고성군청소년센터 온
+
+[GREP] Disallow|User-agent
+   (없음)
+   [SCRIPT src] ['https://www.gsyon.or.kr/js/jquery.min.js', 'https://www.gsyon.or.kr/js/slick.js', 'https://www.gsyon.or.kr/js/animation.js', 'https://www.gsyon.or.kr/js/jquery.easing.1.3.js', 'https://www.gsyon.or.kr/js/gnb.js', 'https://www.gsyon.or.kr/js/gnb_mobile.js', 'https://www.gsyon.or.kr/js/TweenMax.min.js', 'https://www.gsyon.or.kr/js/sub.js?ver=20260614001', 'https://www.gsyon.or.kr/js/common.js?ver=20260614001', 'https://www.gsyon.or.kr/pbbs/js/common.js?ver=20260614001']
+
+[PAGING] /pbbs/bbs/board.php?bo_table=academy_notice&sop=and&sst=wr_datetime&sod=desc&sfl=&stx=&sca=&page=1
+[DATES] sample: []
+
+[RETRY without noise filter]
+
+[TABLE] form#fboardlist > div.table_wrap > table.table_board  rows=2
+   row: tr -> th.t_layout_tc.bl:번호 | th.bl:제목 | th.m_layout_tc.br:등록일 | th.b_layout_tc.br:조회수
+   row: tr -> td.empty_table.bl.br:게시물이 없습니다.
+      td.empty_table.bl.br :: own='게시물이 없습니다.' all='게시물이 없습니다.'
+
+[LIST] div.gnb_wrap > div.gnbArea > ul#gnb.gnb  items=6
+   li: li.menu1 -> 센터소개 센터소개 소개 인사말 미션과 비전 시설안내 오시는 길
+      a href=https://www.gsyon.or.kr/intro/about.php onclick= :: own='센터소개' all='센터소개'
+      div.dep2_wrap :: own='' all='센터소개 소개 인사말 미션과 비전 시설안내 오시는 길'
+      div.dep2 :: own='' all='센터소개 소개 인사말 미션과 비전 시설안내 오시는 길'
+      div.dep2_img :: own='' all='센터소개'
+      p.tit :: own='센터소개' all='센터소개'
+      ul :: own='' all='소개 인사말 미션과 비전 시설안내 오시는 길'
+      li :: own='' all='소개'
+      a href=https://www.gsyon.or.kr/intro/about.php onclick= :: own='소개' all='소개'
+      li :: own='' all='인사말'
+      a href=https://www.gsyon.or.kr/intro/greet.php onclick= :: own='인사말' all='인사말'
+      li :: own='' all='미션과 비전'
+      a href=https://www.gsyon.or.kr/intro/vision.php onclick= :: own='미션과 비전' all='미션과 비전'
+      li :: own='' all='시설안내'
+      a href=https://www.gsyon.or.kr/intro/facilities.php onclick= :: own='시설안내' all='시설안내'
+
+[LIST] div.dep2_wrap > div.dep2 > ul  items=7
+   li: li -> 고성군청소년센터“온” 소개 청소년정책사업 동아리지원사업 특성화사업 열린강좌 프로그램 특별 프로그램 진행 프로그램 공지사항 사진 갤러리
+      a href=https://www.gsyon.or.kr/biz/activity.php onclick= :: own='고성군청소년센터“온”' all='고성군청소년센터“온”'
+      ul.dep3 :: own='' all='소개 청소년정책사업 동아리지원사업 특성화사업 열린강좌 프로그램 특별 프로그램 진행 프로그램'
+      li :: own='' all='소개'
+      a href=https://www.gsyon.or.kr/biz/activity.php onclick= :: own='소개' all='소개'
+      li :: own='' all='청소년정책사업'
+      a href=https://www.gsyon.or.kr/biz/activity_06.php onclick= :: own='청소년정책사업' all='청소년정책사업'
+      li :: own='' all='동아리지원사업'
+      a href=https://www.gsyon.or.kr/biz/activity_02.php onclick= :: own='동아리지원사업' all='동아리지원사업'
+      li :: own='' all='특성화사업'
+      a href=https://www.gsyon.or.kr/biz/activity_03.php onclick= :: own='특성화사업' all='특성화사업'
+      li :: own='' all='열린강좌 프로그램'
+      a href=https://www.gsyon.or.kr/biz/activity_04.php onclick= :: own='열린강좌 프로그램' all='열린강좌 프로그램'
+      li :: own='' all='특별 프로그램'
+      a href=https://www.gsyon.or.kr/biz/activity_05.php onclick= :: own='특별 프로그램' all='특별 프로그램'
+
+[LIST] li.menu2 > div.gnb_sub > ul.depth2  items=7
+   li: li.hasSub -> 고성군청소년센터“온” 소개 청소년정책사업 동아리지원사업 특성화사업 열린강좌 프로그램 특별 프로그램 진행 프로그램 공지사항 사진 갤러리
+      a href=javascript:void(0); onclick= :: own='고성군청소년센터“온”' all='고성군청소년센터“온”'
+      ul.depth3 :: own='' all='소개 청소년정책사업 동아리지원사업 특성화사업 열린강좌 프로그램 특별 프로그램 진행 프로그램'
+      li :: own='' all='소개'
+      a href=https://www.gsyon.or.kr/biz/activity.php onclick= :: own='소개' all='소개'
+      li :: own='' all='청소년정책사업'
+      a href=https://www.gsyon.or.kr/biz/activity_06.php onclick= :: own='청소년정책사업' all='청소년정책사업'
+      li :: own='' all='동아리지원사업'
+      a href=https://www.gsyon.or.kr/biz/activity_02.php onclick= :: own='동아리지원사업' all='동아리지원사업'
+      li :: own='' all='특성화사업'
+      a href=https://www.gsyon.or.kr/biz/activity_03.php onclick= :: own='특성화사업' all='특성화사업'
+      li :: own='' all='열린강좌 프로그램'
+      a href=https://www.gsyon.or.kr/biz/activity_04.php onclick= :: own='열린강좌 프로그램' all='열린강좌 프로그램'
+      li :: own='' all='특별 프로그램'
+      a href=https://www.gsyon.or.kr/biz/activity_05.php onclick= :: own='특별 프로그램' all='특별 프로그램'
+
+[LIST] div.location_wrap > div.locationArea > ul.location  items=4
+   li: li.home -> Home
+      a href=https://www.gsyon.or.kr onclick= :: own='Home' all='Home'
+
+[PAGING] /pbbs/bbs/board.php?bo_table=academy_notice&sop=and&sst=wr_datetime&sod=desc&sfl=&stx=&sca=&page=1
+[DATES] sample: []
+
+[LINKS] board candidates (13)
+   '공지사항' -> https://www.gsyon.or.kr/pbbs/bbs/board.php?bo_table=teenager_notice
+   '공지사항' -> https://www.gsyon.or.kr/pbbs/bbs/board.php?bo_table=course_notice
+   '공지사항' -> https://www.gsyon.or.kr/pbbs/bbs/board.php?bo_table=culture_notice
+   '공지사항' -> https://www.gsyon.or.kr/pbbs/bbs/board.php?bo_table=hiyouth_notice
+   '공지사항' -> https://www.gsyon.or.kr/pbbs/bbs/board.php?bo_table=academy_notice
+   '공지사항' -> https://www.gsyon.or.kr/pbbs/bbs/board.php?bo_table=welfare_notice
+   '공지사항' -> https://www.gsyon.or.kr/pbbs/bbs/board.php?bo_table=dream_notice
+   '소통공간' -> https://www.gsyon.or.kr/pbbs/bbs/board.php?bo_table=notice
+   '자유게시판' -> https://www.gsyon.or.kr/pbbs/bbs/board.php?bo_table=free
+   '강사신청' -> https://www.gsyon.or.kr/pbbs/bbs/board.php?bo_table=teacher
+   '등록일' -> https://www.gsyon.or.kr/pbbs/bbs/board.php?bo_table=academy_notice&sop=and&sst=wr_datetime&sod=desc&sfl=&stx=&sca=&page=
+   '조회수' -> https://www.gsyon.or.kr/pbbs/bbs/board.php?bo_table=academy_notice&sop=and&sst=wr_hit&sod=desc&sfl=&stx=&sca=&page=1
+   '글쓰기' -> https://www.gsyon.or.kr/pbbs/bbs/write.php?bo_table=academy_notice
+====================================================================================================
+URL: https://www.tyyc.or.kr/bbs/board.php?bo_table=notice&wr_id=440
+status=200 final=https://www.tyyc.or.kr/bbs/board.php?bo_table=notice&wr_id=440 encoding=utf-8 bytes=37282
+title: 청소년방과후아카데미 청소년프로그램 외부강사모집 > 공지사항 | 통영시청소년문화의집
+
+[GREP] Disallow|User-agent
+   (없음)
+   [SCRIPT src] ['https://www.tyyc.or.kr/js/jquery-1.12.4.min.js?ver=210618', 'https://www.tyyc.or.kr/js/jquery-migrate-1.4.1.min.js?ver=210618', 'https://www.tyyc.or.kr/js/jquery.menu.js?ver=210618', 'https://www.tyyc.or.kr/js/common.js?ver=210618', 'https://www.tyyc.or.kr/js/wrest.js?ver=210618', 'https://www.tyyc.or.kr/js/placeholders.min.js?ver=210618', 'https://www.tyyc.or.kr/js/viewimageresize.js', 'https://www.tyyc.or.kr/plugin/kcaptcha/kcaptcha.js', 'https://www.tyyc.or.kr/js/md5.js']
+
+[BODY candidates]
+   article#bo_v.font_sel > section#bo_v_atc > div#bo_v_con  textlen=426 :: '안녕하세요, 백운서재 방과후아카데미에서 청소년들에게 가치 있는 경험을 제공해주실 열정적인 강사님을 상시 모집합니다! [모집개요] ☆ 모집분야 :'
+   div#wrapper > div#container_wr > article#bo_v.font_sel  textlen=724 :: '공지 청소년방과후아카데미 청소년프로그램 외부강사모집 페이지 정보 작성자 통청문 댓글 0건 조회 11회 작성일 26-12-04 15:08 목록 본'
+   div#ft_wr > div#ft_link.ft_cnt1.font_sel > div#ft_info  textlen=193 :: '이용약관 개인정보처리방침 이메일 무단수집거부 책임의 한계와 법적고지 모바일버전 주소 : (우.53017) 경남 통영시 광도면 죽림해안로 187 '
+   div#ft_info > ul > div#ft_box1  textlen=149 :: '주소 : (우.53017) 경남 통영시 광도면 죽림해안로 187 전화 : 055)648-8001~2\xa0 \xa0팩스 : 055)648-8010\xa0 \xa0E-'
+   div#wrapper > div#container_wr  textlen=741 :: '커뮤니티 > 공지사항 공지사항 공지 청소년방과후아카데미 청소년프로그램 외부강사모집 페이지 정보 작성자 통청문 댓글 0건 조회 11회 작성일 26'
+
+[ATTACH candidates]
+   ul > li > a.view_file_download href=https://www.tyyc.or.kr/bbs/download.php?bo_table=notice&wr_id=440&no=0 onclick= text='강사 지원신청서 및 연간 운영계획안.hwp (80.0K)'
+[DATES] sample: ['2026-12-04']
