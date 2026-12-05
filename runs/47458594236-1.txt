@@ -1,0 +1,1518 @@
+====================================================================================================
+URL: https://www.changwon.go.kr/
+status=200 final=https://www.changwon.go.kr/cwportal/main.web encoding=UTF-8 bytes=192397
+title: 창원특례시
+
+[GREP] 청소년[^<]{0,12}(수련|센터|문화의집|수련원)
+   (없음)
+   [SCRIPT src] ['/cwportal/_res/cwportal/share/js/hammer.min.js', '/cwportal/_res/cwportal/share/js/iscroll-min.js', '/cwportal/_res/cwportal/share/js/jquery-3.4.1.min.js', '/cwportal/_res/cwportal/share/js/jquery.easing.1.3.js', '/cwportal/_res/cwportal/share/js/script_base.js?v=1.2', '/cwportal/_res/cwportal/share/js/script_scroll1section1.js', '/cwportal/_res/cwportal/share/slick/slick.min.js', '/cwportal/_res/cwportal/share/vendor/jquery.mCustomScrollbar.concat.min.js', '/cwportal/_res/cwportal/share/js/script.js', '/cwportal/scms-static/includejs/moment.min.js', '/cwportal/scms-static/js/moment/moment-timezone-with-data-1970-2030.min.js', '/cwportal/scms-static/includejs/sns_share_trackback.js']
+
+[LIST] div#mainbody3 > div#menu3 > ul  items=8
+   li: li.plus -> 창원시 공식 SNS
+      a href=#? onclick= attrs={'rel': "['noopener']"} :: own='창원시 공식 SNS' all='창원시 공식 SNS'
+
+[LIST] div#mainbody4 > div#service1 > ul  items=12
+   li: li.n1 -> 창원사랑상품권(누비전)
+      a href=https://www.changwon.go.kr/cwportal/biz/11151/11268/11270.web onclick= attrs={'target': '_blank', 'rel': "['noopener']"} :: own='' all='창원사랑상품권(누비전)'
+      span.t1 :: own='창원사랑상품권(누비전)' all='창원사랑상품권(누비전)'
+
+[PAGING] https://changwon.go.kr/tour/index.do?page.pageNo=1&menuCode=001_004004002000&search.searchCategory=CGR
+[DATES] sample: []
+
+[ANCHORS] most common link paths
+   x1 div#mainbody1 > div#mayor1 > h2.h1 > a  href=/cwportal/mayor.web {'target': '_blank', 'title': '새창열림', 'rel': "['noopener']"} text='창원특례시장 강기윤 입니다'
+      row? div#mayor1 :: '창원특례시장 강기윤 입니다 취임사 한눈에보는 공약'
+   x1 div#mainbody1 > div#sotong1 > div.sotong_txt > a.more1  href=/cwportal/10311/13851/14358.web {'target': '_blank', 'title': '새창열림', 'rel': "['noopener']"} text='시민의 소리 바로가기'
+      row? div.sotong_txt :: '시민의 소리 언제나 시민의 소리에 귀기울이겠습니다. 시민의 소리 바로가기'
+   x1 div#mainbody2 > div#menu2 > div.menu1 > a.more1  href=/cwportal/10787.web  text='맞춤 알림톡 신청 바로가기'
+      row? div.menu1 :: '까-톡! 맞춤 알림톡 신청 맞춤 알림톡 신청 바로가기'
+   x1 div#mainbody2 > div#menu2 > div.menu2 > a.more1  href=/cwportal/10310/10429/10858.web  text='캘린더로 보는 소식 바로가기'
+      row? div.menu2 :: '언제? 캘린더로 보는 소식 캘린더로 보는 소식 바로가기'
+
+[LINKS] board candidates (28)
+   '개별공시지가 조회' -> https://www.realtyprice.kr/notice/main/mainBody.htm
+   '공동주택가격열람' -> https://www.realtyprice.kr/notice/town/searchPastYear.htm
+   '시정소식' -> https://www.changwon.go.kr/cwportal/10310.web
+   '알림마당' -> https://www.changwon.go.kr/cwportal/10310/10429.web
+   '새소식' -> https://www.changwon.go.kr/cwportal/10310/10429/10430.web
+   '시험/채용정보' -> https://www.changwon.go.kr/cwportal/10310/10429/10440.web
+   '지역소식' -> https://www.changwon.go.kr/cwportal/10310/10429/10434.web
+   '지도로 보는 소식' -> https://www.changwon.go.kr/cwportal/10310/10429/10857.web
+   '캘린더로 보는 소식' -> https://www.changwon.go.kr/cwportal/10310/10429/10858.web
+   '공무원 사칭 사례 알림' -> https://www.changwon.go.kr/cwportal/10310/10429/15485.web
+   '고시공고' -> https://www.changwon.go.kr/cwportal/10310/10438.web
+   '고시공고' -> https://www.changwon.go.kr/cwportal/10310/10438/10439.web
+   '분묘개장공고' -> https://www.changwon.go.kr/cwportal/10310/10438/10443.web
+   '타기관소식' -> https://www.changwon.go.kr/cwportal/10310/10438/10444.web
+   '창원소식지' -> https://www.changwon.go.kr/cwportal/10310/10445.web
+   '게시판(info)' -> https://www.changwon.go.kr/cwportal/10310/14890/14895.web
+   '공지사항' -> https://www.changwon.go.kr/cwportal/10311/13851/14410.web
+   '다량민원게시판' -> https://www.changwon.go.kr/cwportal/10311/13851/13855.web
+   '공지사항' -> https://www.changwon.go.kr/cwportal/10311/13851/13861.web
+   '모집신청접수' -> https://www.changwon.go.kr/cwportal/10311/10486/10487.web
+   '각종 알림문자 신청' -> https://www.changwon.go.kr/cwportal/10311/10486/10490.web
+   '입찰공고' -> https://www.changwon.go.kr/cwportal/10312/10547/10548.web
+   '입찰공고(조달)' -> https://www.g2b.go.kr/link/FIUA006_01/single/?untySrchSeCd=BK+BUK&rowCnt=&instCd=5670000&demaInstNm=&hghrkInstCd=&prcmBs
+   '공지사항' -> https://www.changwon.go.kr/cwportal/10312/10620/10669.web
+   '적극행정 알림·소식' -> https://www.changwon.go.kr/cwportal/10312/10650/10655.web
+   '시험/채용 전체보기' -> https://www.changwon.go.kr/cwportal/10310/10438/10440.web
+   '맞춤 알림톡 신청 바로가기' -> https://www.changwon.go.kr/cwportal/10787.web
+   '주·정차단속문자알림' -> https://parkingsms.changwon.go.kr/WizshotCarControl/member/index.php
+====================================================================================================
+URL: https://www.jinju.go.kr/
+status=200 final=https://www.jinju.go.kr/main.web encoding=UTF-8 bytes=283769
+title: 진주시청
+
+[GREP] 청소년[^<]{0,12}(수련|센터|문화의집|수련원)
+   ... et="_blank" title="새 창에서열림 | 진주시 지역사회보장협의체" rel="noopener" >진주시 지역사회보장협의체</a> </li> <li class="m15"><a href="/00134/00614/05088.web" >사회복지관</a> </li> <li class="m16"><a href="/00134/00614/06442.web" >청소년상담복지센터</a> <div class="d4"><div class="bg"></div> <ul> <li class="m1"><a href="/00134/00614/06444.web">센터소개</a></li> <li class="m2"><a href="/00134/00614/06445.web">연혁</a></li> <li class="m3"><a href="/00134/00614/06446.web">주요사업안내</a></li> <li class="m4"><a href="/00134/00614/06447.web">청소년동반자</a></li> <li class="m5"><a href="/00134/00614/06448.web">학교밖 청소년 꿈드림 운영</a></li> <li class="m6"><a href="/0013
+   ... <div class="bg"></div> <ul> <li class="m1"><a href="/00135/01111/01176.web">진주시청사</a></li> <li class="m2"><a href="/00135/01111/01177.web">시의회</a></li> <li class="m3"><a href="/00135/01111/07409.web">청소년수련관 (원도심 부서 이전)</a></li> </ul> </div> </li> <li class="m5"><a href="/00135/01111/01117.web" >찾아오시는 길</a> </li> </ul> </div> </li> <li class="m4"><a href="/00135/01112.web" ><i class="ic1"></i> <span class="t1">실과안내</span></a> <div class="d3"><div class="bg"></div> <ul> <li class="m1"><a href="/00135/01112/07187.web" >인구청년정책관</a> <div class="d4"><div class="bg"></div> <ul> <li class="m1"><a href="/00
+   ... k" rel="noopener" title="새 창">진주시립도서관</a></li> <li><a href="/health.web" target="_blank" rel="noopener" title="새 창">진주시보건소</a></li> <li><a href="/youth.web" target="_blank" rel="noopener" title="새 창">청소년수련관</a></li> <li><a href="http://www.jinju.go.kr/mokgong" target="_blank" rel="noopener" title="새 창">진주목공예전수관</a></li> <li><a href="/pdi.web" target="_blank" rel="noopener" title="새 창">진주시 여성새로일하기센터</a></li> <li><a href="/care.web" target="_blank" rel="noopener" title="새 창">진주시육아종합지원센터</a></li> <li><a href="/lifelong.web" target="_blank" rel="noopener" title="새 창">진주시평생학습관</a></li> <li><a href="http
+   [SCRIPT src] ['/_res/portal/share/js/hammer.min.js', '/_res/portal/share/js/iscroll-min.js', '/_res/portal/share/js/jquery-1.12.4.min.js', '/_res/portal/share/js/jquery.easing.1.3.js', '/_res/portal/share/js/script_base.js', '/_res/portal/share/js/script_gesture1.js', '/_res/portal/share/js/script_scroll1section1.js', '/_res/portal/share/js/script.js', '/_res/portal/share/js/es6-promise/es6-promise.min.js', '/_res/portal/share/js/es6-promise/es6-promise.auto.min.js', '//developers.kakao.com/sdk/js/kakao.min.js', '/scms-static/includejs/sns_share_trackback_jinju.js']
+
+[LIST] div#bbs1c1.cont > div.w1 > ul.lst1  items=6
+   li: li -> 바르게살기운동 진주시협의회장 초빙 공고 new 2026.12.01
+      a href=/00136.web?amode=view&idx=39624240&gcode=2144 onclick= :: own='' all='바르게살기운동 진주시협의회장 초빙 공고 new 2026.12.01'
+      span.t1 :: own='바르게살기운동 진주시협의회장 초빙 공고' all='바르게살기운동 진주시협의회장 초빙 공고'
+      i.new :: own='new' all='new'
+      span.time :: own='2026.12.01' all='2026.12.01'
+
+[LIST] div#bbs1c2.cont > div.w1 > ul.lst1  items=5
+   li: li -> (입찰대행)용역전자입찰공고- 2027년 정수 슬러지 대행처리 용역(긴급) 2026.12.04
+      a href=/00137.web?amode=view&not_ancmt_mgt_no=66478 onclick= :: own='' all='(입찰대행)용역전자입찰공고- 2027년 정수 슬러지 대행처리 용역(긴급) 2026.12.0'
+      span.t1 :: own='(입찰대행)용역전자입찰공고- 2027년 정수 슬러지 대행처리 용역(긴급)' all='(입찰대행)용역전자입찰공고- 2027년 정수 슬러지 대행처리 용역(긴급)'
+      span.time :: own='2026.12.04' all='2026.12.04'
+
+[LIST] div#bbs1c3.cont > div.w1 > ul.lst1  items=5
+   li: li -> 2027년 대평면 공중화장실 관리인 선발 공고 2026.12.04
+      a href=/00137.web?amode=view&not_ancmt_mgt_no=66468 onclick= :: own='' all='2027년 대평면 공중화장실 관리인 선발 공고 2026.12.04'
+      span.t1 :: own='2027년 대평면 공중화장실 관리인 선발 공고' all='2027년 대평면 공중화장실 관리인 선발 공고'
+      span.time :: own='2026.12.04' all='2026.12.04'
+
+[LIST] div#bbs1c4.cont > div.w1 > ul.lst1  items=6
+   li: li -> 진주시, ‘한국건축문화대상 2년 연속 수상’ 쾌거 new 2026.12.04
+      a href=/00138.web?amode=view&idx=39624509&gcode=1004 onclick= :: own='' all='진주시, ‘한국건축문화대상 2년 연속 수상’ 쾌거 new 2026.12.04'
+      span.t1 :: own='진주시, ‘한국건축문화대상 2년 연속 수상’ 쾌거' all='진주시, ‘한국건축문화대상 2년 연속 수상’ 쾌거'
+      i.new :: own='new' all='new'
+      span.time :: own='2026.12.04' all='2026.12.04'
+
+[LIST] div.wrap1 > div.mView > ul.mCont  items=8
+   li: li.mContC -> 마을농촌체험 꽃오름농촌교육농장
+      div.w1 :: own='' all='마을농촌체험 꽃오름농촌교육농장'
+      a.a1 href=/tour/move_detail.do?type=tourinfo&idx=1187 onclick= attrs={'target': '_blank', 'rel': "['noopener']"} :: own='' all='마을농촌체험 꽃오름농촌교육농장'
+      b.g1.s1 :: own='' all='마을농촌체험'
+      span.g1t1 :: own='마을농촌체험' all='마을농촌체험'
+      div.tg1 :: own='' all='꽃오름농촌교육농장'
+      span.t1 :: own='꽃오름농촌교육농장' all='꽃오름농촌교육농장'
+[DATES] sample: ['2026/12/05', '2026.12.05', '2026.12.01', '2026.12.04', '2026.12.04']
+
+[ANCHORS] most common link paths
+   x22 div.w1 > ul.lst1 > li > a  href=/00136.web?amode=view&idx=39624240&gcode=2144  text='바르게살기운동 진주시협의회장 초빙 공고 new 2026.12.01'
+      row? li :: '바르게살기운동 진주시협의회장 초빙 공고 new 2026.12.01'
+   x11 ul.mCont > li.mContC > div.w1 > a.a1  href=/tour/move_detail.do?type=tourinfo&idx=1187 {'target': '_blank', 'rel': "['noopener']", 'title': '새 창'} text='마을농촌체험 꽃오름농촌교육농장'
+      row? div.w1 :: '마을농촌체험 꽃오름농촌교육농장'
+   x2 div.w1 > ul.hot > li > a  href=/00137.web?amode=view&not_ancmt_mgt_no=66479  text='용역 전자입찰 공고 - 진주하모니움 통합운영관리시스템 구축 진주시 공고 '
+      row? li :: '용역 전자입찰 공고 - 진주하모니움 통합운영관리시스템 구축 진주시 공고 제2026-2952호 2026-12-04~2026-12-10'
+   x1 div#container > div#wrap > a.b1.sajeon.noprint  href=https://www.jinju.go.kr/00131/00169/05110.web {'target': '_blank', 'title': '새창열림'} text='사전심사 청구제 안내 자세히보기'
+
+[LINKS] board candidates (65)
+   '시정소식' -> https://www.jinju.go.kr/00130.web
+   '알림마당' -> https://www.jinju.go.kr/00130/02730.web
+   '새소식' -> https://www.jinju.go.kr/00130/02730/00136.web
+   '알림창' -> https://www.jinju.go.kr/00130/02730/06464.web
+   '고시/공고' -> https://www.jinju.go.kr/00130/02730/05586.web
+   '채용공고' -> https://www.jinju.go.kr/00130/02730/06660.web
+   '타기관소식' -> https://www.jinju.go.kr/00130/02730/00147.web
+   '캘린더로 보는 소식' -> https://www.jinju.go.kr/00130/02730/06993.web
+   '시정소식지(촉석루)' -> https://www.jinju.go.kr/00130/00148/00157.web
+   '시정소식지(촉석루)' -> https://www.jinju.go.kr/00130/00148/00158.web
+   '시정소식지(촉석루) 구독신청' -> https://www.jinju.go.kr/00130/00148/00159.web
+   '나의 관심분야 & 알림톡 설정' -> https://www.jinju.go.kr/06996.web?amode=update_favorite
+   '제안모집 안내' -> https://www.jinju.go.kr/00132/00381/00438.web
+   '공지사항' -> https://www.jinju.go.kr/00132/05089/05092.web
+   '분과회원(8기) 모집 신청' -> https://www.jinju.go.kr/00132/05089/06783.web
+   '자유게시판' -> https://www.jinju.go.kr/00132/02751/00383.web
+   '사진게시판' -> https://www.jinju.go.kr/00132/02751/00384.web
+   '알림/소식' -> https://www.jinju.go.kr/00132/05626/05632.web
+   '행정처분(불이익처분) 기준 설정 공고' -> https://www.jinju.go.kr/00133/00442/00483.web
+   '입찰공고' -> https://www.jinju.go.kr/04964.web
+   '입찰공고' -> https://www.jinju.go.kr/00133/04958/04964.web
+   '알림마당' -> https://www.jinju.go.kr/04987.web
+   '공지사항' -> https://www.jinju.go.kr/00133/04958/04987.web
+   '구인/구직' -> https://www.jinju.go.kr/00134/00610/00620.web
+   '구인신청절차' -> https://gyeongnam.work.go.kr/jinju/regionBoard/boardData/retrieveBoardContList.do?lwknetBoardNo=1814
+   '구인' -> https://gyeongnam.work.go.kr/jinju/regionBoard/boardData/retrieveBoardContList.do?lwknetBoardNo=1632
+   '잡코리아(경남)' -> http://055.jobkorea.co.kr/
+   '인크루트(경남)' -> http://job.incruit.com/jobdb_list/searchjob.asp?ct=3&ty=3&cd=2522
+   '분묘개장 공고' -> https://www.jinju.go.kr/00134/00614/00754.web
+   '새소식' -> https://www.jinju.go.kr/00134/00614/06453.web
+   '공지사항' -> https://www.jinju.go.kr/00134/00614/07171.web
+   '공지사항' -> https://www.jinju.go.kr/00134/00611/05414.web
+   '주정차 단속 알림서비스(휘슬)' -> https://www.jinju.go.kr/00134/00612/07135.web
+   '알림마당' -> https://www.jinju.go.kr/00134/00618/01026.web
+   '개별주택가격 열람' -> https://www.realtyprice.kr/notice/hpindividual/search.htm;jsessionid=367293672688FF8CDF011D65620ED0BB#menu02
+   '강사프로필' -> https://www.jinju.go.kr/00134/00616/00917.web
+   '공지사항' -> https://www.jinju.go.kr/00134/04991/05059.web
+   '벽보게시판' -> https://www.jinju.go.kr/00134/05705/06600.web
+   '공지사항' -> https://www.jinju.go.kr/00135/01112/07191.web
+   '공지사항' -> https://www.jinju.go.kr/00135/01112/01546.web
+====================================================================================================
+URL: https://www.tongyeong.go.kr/
+status=200 final=https://www.tongyeong.go.kr/main.web encoding=UTF-8 bytes=247164
+title: 통영시 | 통영시
+
+[GREP] 청소년[^<]{0,12}(수련|센터|문화의집|수련원)
+   ... ass="item"> <a href="/00859.web?amode=view&idx=664625&gcode=9078"> <span class="cate">보도자료</span> <strong class="h1"><em>통영시학교밖청소년지원센터, 경상남도 꿈드림 지도자 대회 2개 부분 수상 쾌거</em></strong> <span class="date">2026-12-04 </span> </a> </div> <div class="item"> <a href="/00859.web?amode=view&idx=664624&gcode=9078"> <span class="cate">보도자료</span> <strong class="h1"><em>통영시, 주거용 위반건축물 양성화
+   ... strong> <span class="date">2026-12-04</span> </a> </div> <div class="item"> <a href="/00859.web?amode=view&amp;idx=664625&amp;gcode=9078"> <span class="cate">보도자료</span> <strong class="h1"> <em>통영시학교밖청소년지원센터, 경상남도 꿈드림 지도자 대회 2개 부분 수상 쾌거</em> </strong> <span class="date">2026-12-04</span> </a> </div> <div class="item"> <a href="/00859.web?amode=view&amp;idx=664624&amp;gcode=9078"> <span class="cate">보도자료</span> <strong class="h1"> <em>통영시, 주거용 위반건축물 양성화 한시적 시행</em> </strong> <span class="date">2026-12-04</span> </a> </div> <div class="item"> <a href="/00859.web?amode=view&amp;idx=664623&amp;gcode=9078
+   ... le="새 창">통영시립박물관</a></li> <li><a href="http://www.tongyeong.go.kr/literature/literature.web" target="_blank" title="새 창">청마문학관</a></li> <li><a href="http://tyyouth.or.kr/" target="_blank" title="새 창">청소년수련원</a></li> <li><a href="http://www.ottchil.or.kr/" target="_blank" title="새 창">통영옻칠미술관</a></li> <li><a href="http://tongyeong.kgeu.org/" target="_blank" title="새 창">통영시공무원노동조합</a></li> <!--<li><a href="http://jinju.tongyeong.go.kr/" target="_blank" title="새 창">통영명품진주전시관</a></li>--> <li><a href="http://www.timf.org/kr/sub/business/edu_choir.asp" target="_blank" title="새 창">통영시립소년소녀합창단</a></li> <li>
+   ... blank" title="새 창">통영관광개발공사</a></li> <li><a href="http://www.tongyeong.go.kr/pkn.web" target="_blank" title="새 창">박경리기념관</a></li> <li><a href="http://www.tycoun.or.kr/" target="_blank" title="새 창">통영시청소년상담복지센터</a></li> <li><a href="/citizen.web" target="_blank" title="새 창">통영시민문화회관</a></li> <!-- <li><a href="http://music.tongyeong.go.kr/ " target="_blank" title="새 창">통영음악창의도시</a></li> --> <li><a href="https://tyhansancf.or.kr/" target="_blank" title="새 창">통영문화재단</a></li> <li><a href="http://www.timf.org/kr/" target="_blank" title="새 창">통영국제음악재단</a></li> <li><a href="http://www.rce.or.kr/" target="_blan
+   ... 이급식관리지원센터</a></li> <!-- <li><a href="https://tongyeong.go.kr/pet/main/main.php" target="_blank" title="새 창">통영시동물보호센터</a></li> --> <li><a href="https://www.tyyc.or.kr/" target="_blank" title="새 창">통영시청소년문화의집</a></li> <li><a href="https://www.tyrestart.com/" target="_blank" title="새 창">통영리스타트플랫폼</a></li> <li><a href="http://tysports.or.kr/" target="_blank" title="새 창">통영시체육회</a></li> <li><a href="http://www.tongyeong.go.kr/pet" target="_blank" title="새 창">통영시동물보호센터</a></li> </ul> </div><!-- /familysite1g1box --> <a href="#familysite1g4c" class="b1 close">패밀리 누리집 접기</a> </div> <!-- /familysite1g4c --> 
+   [SCRIPT src] ['/_res/portal/share/js/hammer.min.js', '/_res/portal/share/js/iscroll-min.js', '/_res/portal/share/js/jquery-3.4.1.min.js', '/_res/portal/share/js/jquery.easing.1.3.js', '/_res/portal/share/js/script_base_2026.js', '/_res/portal/share/js/script_scroll1section1_2026.js', '/_res/portal/share/js/script_2026.js', '/_res/portal/share/slick/slick.min.js', '//developers.kakao.com/sdk/js/kakao.min.js', '/scms-static/includejs/sns_share_trackback_tongyeong.js', '/scms-static/includejs/convertV3.js', 'https://www.googletagmanager.com/gtag/js?id=G-87QG9JJQE9']
+
+[LIST] div#mainbody1.container > div#sns1 > ul.lst  items=6
+   li: li.blog -> 통영시 네이버블로그 바로가기
+      a href=http://blog.naver.com/tongyeongsi onclick= attrs={'target': '_blank', 'rel': "['noopener']"} :: own='통영시 네이버블로그 바로가기' all='통영시 네이버블로그 바로가기'
+[DATES] sample: ['2026-12-05', '2026-12-04', '2026-12-04', '2026-12-04', '2026-12-04']
+
+[ANCHORS] most common link paths
+   x12 div#news1c1.cont > div.datalist > div.item > a  href=/00858.web?amode=view¬_ancmt_mgt_no=52178  text='채용정보 2027년 한산면 환경관리 기간제근로자 채용 공고 2026-12'
+      row? div.item :: '채용정보 2027년 한산면 환경관리 기간제근로자 채용 공고 2026-12-05'
+   x12 div#news1c2.cont > div.datalist > div.item > a  href=/00854.web?amode=view&idx=664513&gcode=9001  text='공지사항 2026년 도시숲등 관리지표 측정·평가 용역 결과 홈페이지 게시'
+      row? div.item :: '공지사항 2026년 도시숲등 관리지표 측정·평가 용역 결과 홈페이지 게시 2026-12-01'
+   x12 div#news1c3.cont > div.datalist > div.item > a  href=/00859.web?amode=view&idx=664629&gcode=9078  text='보도자료 [기획보도] 통영을 가장 통영답게 만나는 길, 전통 시장 3색 '
+      row? div.item :: '보도자료 [기획보도] 통영을 가장 통영답게 만나는 길, 전통 시장 3색 여행 2026-12-04'
+   x11 div#fcard1 > div.datalist > div.item > a  href=/00859.web?amode=view&idx=664627&gcode=9078  text='고도건설개발, 통영시에 이웃돕기 성금 200만원 기탁 - 고도건설개발, '
+      row? div.item :: '고도건설개발, 통영시에 이웃돕기 성금 200만원 기탁 - 고도건설개발, 지역사회와 함께하는 나눔 실천 \n \n 통영시 광도면에 소재한 건설업체 고도건설개발(대표 조양천)이 지난 2일 지역 내 어려운 이웃을 돕기 위해 '
+
+[LINKS] board candidates (70)
+   '주정차단속문자알림' -> https://parkingsms.tongyeong.go.kr
+   '공동주택가격열람' -> http://www.realtyprice.kr/notice/town/searchPastYear.htm
+   '우리동네소식' -> https://www.tongyeong.go.kr/00001/00286/00309.web
+   '우리동네소식' -> https://www.tongyeong.go.kr/00001/00286/00332.web
+   '우리동네소식' -> https://www.tongyeong.go.kr/00001/00286/00355.web
+   '우리동네소식' -> https://www.tongyeong.go.kr/00001/00286/00378.web
+   '우리동네소식' -> https://www.tongyeong.go.kr/00001/00286/00401.web
+   '우리동네소식' -> https://www.tongyeong.go.kr/00001/00286/00424.web
+   '우리동네소식' -> https://www.tongyeong.go.kr/00001/00286/00447.web
+   '우리동네소식' -> https://www.tongyeong.go.kr/00001/00286/00470.web
+   '우리동네소식' -> https://www.tongyeong.go.kr/00001/00286/00493.web
+   '우리동네소식' -> https://www.tongyeong.go.kr/00001/00286/00516.web
+   '우리동네소식' -> https://www.tongyeong.go.kr/00001/00286/00539.web
+   '우리동네소식' -> https://www.tongyeong.go.kr/00001/00286/00562.web
+   '우리동네소식' -> https://www.tongyeong.go.kr/00001/00286/00585.web
+   '우리동네소식' -> https://www.tongyeong.go.kr/00001/00286/00608.web
+   '우리동네소식' -> https://www.tongyeong.go.kr/00001/00286/00631.web
+   '주정차단속SMS알림서비스' -> https://parkingsms.tongyeong.go.kr/
+   '주민참여예산 공지사항' -> https://www.tongyeong.go.kr/00681/00682/04043.web
+   '통계소식' -> https://www.tongyeong.go.kr/00843.web
+   '공지사항' -> https://www.tongyeong.go.kr/00681/00827/00843.web
+   '알림마당' -> https://www.tongyeong.go.kr/00854.web
+   '공지사항' -> https://www.tongyeong.go.kr/00852/00853/00854.web
+   '고시/공고' -> https://www.tongyeong.go.kr/00858.web
+   '고시/공고' -> https://www.tongyeong.go.kr/00852/00853/00858.web
+   '자체/타기관 고시공고' -> https://www.tongyeong.go.kr/00852/00853/03180.web
+   '채용정보' -> https://www.tongyeong.go.kr/00852/00853/00860.web
+   '채용정보' -> https://www.tongyeong.go.kr/00852/00853/04437.web
+   '공무원 채용정보' -> https://www.tongyeong.go.kr/00852/00853/04438.web
+   '유튜브 소식' -> https://www.tongyeong.go.kr/00852/02347/05136.web
+   '블로그 소식' -> https://www.tongyeong.go.kr/00852/02347/02348.web
+   '통영소식지 블로그' -> https://www.tongyeong.go.kr/00852/02347/05455.web
+   '통영소식지' -> https://www.tongyeong.go.kr/01548.web
+   '통영소식지(E-BOOK)' -> https://www.tongyeong.go.kr/00852/00872/01548.web
+   '통영소식지 구독 신청/변경/해지' -> https://www.tongyeong.go.kr/00852/00872/04012.web
+   '적극행정·혁신 알림/소식' -> https://www.tongyeong.go.kr/00937/04161/04570.web
+   '소비자경제 공지사항' -> https://www.tongyeong.go.kr/00973/01077/05245.web
+   '구인/구직' -> https://www.tongyeong.go.kr/05647.web
+   '취업공지사항' -> https://www.tongyeong.go.kr/00973/00974/00975.web
+   '구인게시판' -> https://www.tongyeong.go.kr/00973/00974/00976.web
+====================================================================================================
+URL: https://www.sacheon.go.kr/
+status=200 final=https://www.sacheon.go.kr/main.web encoding=UTF-8 bytes=318279
+title: 사천시 : 대한민국 우주항공 수도 > 사천시
+
+[GREP] 청소년[^<]{0,12}(수련|센터|문화의집|수련원)
+   ... 0016287" target="_blank" title="새 창에서열림 | 소희의실">소희의실</a></li> </ul> </div> </li> <li class="m3"><a href="https://www.sacheon.go.kr/life/00321/00429.web" target="_blank" title="새 창에서열림 | 청소년수련관/청소년문화의집">청소년수련관/청소년문화의집</a> </li> <li class="m4"><a href="/reservation/04746/04749.web">사천시종합사회복지관</a> <div class="d4"><div class="bg"></div> <ul> <li class="m1"><a href="https://www.eshare.go.kr/UserPortal/Upv/UprResrcFacl/index.do?rsrc_no=BA10A0004022" target="_blank" title="새 창에서열림 | 대강당">대강당</a></li> <li class="m2"><a href="https://www.eshare.go.kr/UserPortal/Upv/UprResrcFacl/in
+   ... "_blank" title="새 창에서열림 | 소희의실">소희의실</a></li> </ul> </div> </li> <li class="m3"><a href="https://www.sacheon.go.kr/life/00321/00429.web" target="_blank" title="새 창에서열림 | 청소년수련관/청소년문화의집">청소년수련관/청소년문화의집</a> </li> <li class="m4"><a href="/reservation/04746/04749.web">사천시종합사회복지관</a> <div class="d4"><div class="bg"></div> <ul> <li class="m1"><a href="https://www.eshare.go.kr/UserPortal/Upv/UprResrcFacl/index.do?rsrc_no=BA10A0004022" target="_blank" title="새 창에서열림 | 대강당">대강당</a></li> <li class="m2"><a href="https://www.eshare.go.kr/UserPortal/Upv/UprResrcFacl/index.do?rsrc_no=B
+   ... "date1"> <em class="day">04일</em> <em class="ym">2026.12</em> </span> <span class="part">공보감사담당관</span> <p class="t1">사천시청소년상담복지센터, 청소년인권 및 인권경영 교육 - - 청소년 권리 존중과 인권 친화적 조직문화 조성에 앞장서- 사천시복지·청소년재단(대표이사 임호숙) 청소년상담복지센터에서는 12월 3일 센터 종사자 및 재단 임직원을 대상으로 「2026년 하반기 청소년지도자 역량강화 교육」을 실시했다. 이번 교육은 청소년인권에 대한 이해와 현장 실천 역량을 강화하고, 재단 임직원의 인권경영에 대한 인식을 높여 조직 내 인권존중 문화를 확산하기 위해 마련됐다. 교육은 인권 전문강사를 초빙해 3시간 동안 진행됐으며, ....<i class="ic1 new">새글</i></p> </a> </div> <div class="item"> <a hr
+   ... </em> </span> <span class="part">공보감사담당관</span> <p class="t1">사천시청소년상담복지센터, 청소년인권 및 인권경영 교육 - - 청소년 권리 존중과 인권 친화적 조직문화 조성에 앞장서- 사천시복지·청소년재단(대표이사 임호숙) 청소년상담복지센터에서는 12월 3일 센터 종사자 및 재단 임직원을 대상으로 「2026년 하반기 청소년지도자 역량강화 교육」을 실시했다. 이번 교육은 청소년인권에 대한 이해와 현장 실천 역량을 강화하고, 재단 임직원의 인권경영에 대한 인식을 높여 조직 내 인권존중 문화를 확산하기 위해 마련됐다. 교육은 인권 전문강사를 초빙해 3시간 동안 진행됐으며, ....<i class="ic1 new">새글</i></p> </a> </div> <div class="item"> <a href="/04236.web?gcode=2935&amp;idx=2111169&amp;amode=view"> <span class="dat
+   ... %BD%EC%98%81+%EA%B5%90%EC%9C%A1+%281%29.jpg" alt=""> </span></span> <div class="tg1"> <span class="part1" data-category="보도자료">보도자료</span> <strong class="h1">(12/4) 사천시청소년상담복지센터, 청소년 인권 및 인권경영 교육</strong> <span class="date1">2026-12-04</span> </div> </a> </div> <div class="item"> <a href="https://www.youtube.com/watch?v=ylmh8glUhAA" > <span class="f1"><span class="f1p1"> <img src="/ImagePrint.do?key=rss.youtube.img&name=ylmh8glUhAA.jpg" alt=""> </span><
+   ... %EC%83%81%EB%8B%B4%EB%B3%B5%EC%A7%80%EC%84%BC%ED%84%B0%2C%20%EC%B2%AD%EC%86%8C%EB%85%84%20%EC%9D%B8%EA%B6%8C%20%EB%B0%8F%20%EC%9D%B8%EA%B6%8C%EA%B2%BD%EC%98%81%20%EA%B5%90%EC%9C%A1%20(1).jpg" alt="사천시청소년상담복지센터, 청소년 인권 및 인권경영 교육" /></span></span> --> <span class="f1"><span class="f1p1"><img src="/board/image.do?gcode=2935&amp;name=%EC%82%AC%EC%B2%9C%EC%8B%9C%EC%B2%AD%EC%86%8C%EB%85%84%EC%83%81%EB%8B%B4%EB%B3%B5%EC%A7%80%EC%84%BC%ED%84%B0%2C%20%EC%B2%AD%EC%86%8C%EB%85%84%20%EC%9D%B8%EA%B6%8C%20%EB%B0%8F%20%EC%9D%B8%EA%B6%8C%EA%B2%BD%EC%98%81%20%EA%B5%90%EC%9C%A1%20(1).jpg" alt="사천시청소년상담
+   [SCRIPT src] ['/portal/share/js/iscroll-min.js', '/portal/share/js/jquery-1.11.1.min.js', '/portal/share/js/jquery.easing.1.3.js', '/portal/share/slick/slick.min.js', '/portal/share/js/jq.js', '/portal/share/js/jq.gesture1.js', '/scms-static/js/es6-promise/es6-promise.min.js', '/scms-static/js/es6-promise/es6-promise.auto.min.js', 'https://www.googletagmanager.com/gtag/js?id=G-BNBSKGMY3R', '/portal/share/js/main.js', '//wcs.naver.net/wcslog.js']
+
+[LIST] div#mainbody5 > div#sns1 > ul.lst  items=6
+   li: li.n1.youtube -> 사천시 유튜브 바로가기
+      a href=https://www.youtube.com/channel/UCVpIZO1dixqhecUsze51Zlg?view_as=public onclick= attrs={'target': '_blank', 'rel': "['noopener']"} :: own='' all='사천시 유튜브 바로가기'
+      span.blind :: own='사천시 유튜브 바로가기' all='사천시 유튜브 바로가기'
+
+[PAGING] https://www.scfmc.or.kr/fmcs/www/2?page=1&lecture_type=R&center=SCFMC02&event=1000000000&class=1000010000&subject=
+[DATES] sample: ['2026. 11. 20', '2026. 11. 23', '2026. 11. 27', '2026. 11. 2', '2026. 11. 5']
+
+[ANCHORS] most common link paths
+   x15 div#fcard1c1.cont > div.datalist > div.item > a  href=/00017.web?gcode=2848&idx=2111072&amode=view  text='시정뉴스 2026년 11월 2회 사천시정뉴스 2026-12-02'
+      row? div.item :: '시정뉴스 2026년 11월 2회 사천시정뉴스 2026-12-02'
+   x15 div#fcard1c2.cont > div.datalist > div.item > a  href=/04236.web?gcode=2935&idx=2111176&amode=view  text='보도자료 (12/4) 사천우주항공선, 제5차 국가철도망 구축계획안 반영 '
+      row? div.item :: '보도자료 (12/4) 사천우주항공선, 제5차 국가철도망 구축계획안 반영 2026-12-04'
+   x15 div#fcard1c3.cont > div.datalist > div.item > a  href=/00017.web?gcode=2848&idx=2111072&amode=view  text='시정뉴스 2026년 11월 2회 사천시정뉴스 2026-12-02'
+      row? div.item :: '시정뉴스 2026년 11월 2회 사천시정뉴스 2026-12-02'
+   x6 div#notice1c1.cont > div.datalist > div.item > a  href=/00010.web?gcode=2187&idx=2110916&amode=view  text='27일 2026.11 환경보호과 「석면안전관리법」 제28조제3항 및 같은'
+      row? div.item :: '27일 2026.11 환경보호과 「석면안전관리법」 제28조제3항 및 같은 법 시행규칙 제38조제3항에 따라 붙임과 같이 석면 해체·제거 사업장의 석면비산 측정결과를 공개합니다.  \n      \n 1. 공사명: 사남면'
+
+[LINKS] board candidates (53)
+   '알림마당' -> https://www.sacheon.go.kr/01605.web
+   '과학관소식' -> https://www.sacheon.go.kr/aerospace/00399/01605.web
+   '소식마당' -> https://www.sacheon.go.kr/01084.web
+   '계약 관련 공지 및 서식' -> https://www.sacheon.go.kr/minwon/00086/03426.web
+   '자유게시판' -> https://www.sacheon.go.kr/minwon/00229/00253.web
+   '시민알림' -> https://www.sacheon.go.kr/minwon/00229/03975.web
+   '대중교통 불편신고 및 기사 칭찬 게시판' -> https://www.sacheon.go.kr/minwon/00229/04881.web
+   '공지사항' -> https://www.sacheon.go.kr/minwon/02900/02925.web
+   '환경신문고 게시판' -> https://www.sacheon.go.kr/minwon/00237/00242.web
+   '시정소식' -> https://www.sacheon.go.kr/00010.web
+   '공지사항' -> https://www.sacheon.go.kr/news/00009/00010.web
+   '공고/고시/시험' -> https://www.sacheon.go.kr/news/00009/00014.web
+   '타기관 공고/고시' -> https://www.sacheon.go.kr/news/00009/04130.web
+   '타기관 소식' -> https://www.sacheon.go.kr/news/00009/00011.web
+   '사천소식지(사천N)' -> https://www.sacheon.go.kr/news/00013/00015.web
+   '사천소식지 구독신청' -> https://www.sacheon.go.kr/news/00013/04551.web
+   '구인게시판' -> https://www.sacheon.go.kr/economy/00279/00281.web
+   '구직게시판' -> https://www.sacheon.go.kr/economy/00279/00282.web
+   '공지사항' -> https://www.sacheon.go.kr/economy/04371/04461.web
+   '자원봉사자모집안내' -> https://www.sacheon.go.kr/life/00321/00435.web
+   '의견게시판' -> https://www.sacheon.go.kr/life/03795/03815.web
+   '의견게시판' -> https://www.sacheon.go.kr/life/04180/04183.web
+   '공지사항' -> https://www.sacheon.go.kr/life/00326/04616.web
+   '주정차단속 문자알림서비스 가입' -> https://pw.010car.kr/?areaCode=5514
+   '공지사항' -> https://www.sacheon.go.kr/life/00326/00554.web
+   '공지사항' -> https://www.sacheon.go.kr/life/03979/03989.web
+   '공지사항' -> https://www.sacheon.go.kr/life/00327/00661.web
+   '공지사항' -> https://www.sacheon.go.kr/life/04952/04959.web
+   '공지사항' -> https://www.sacheon.go.kr/life/05209/05215.web
+   '작품게시판' -> https://www.sacheon.go.kr/life/04063/04074.web
+   '알림마당' -> https://www.sacheon.go.kr/life/04063/04078.web
+   '소식/참여' -> https://www.sacheon.go.kr/01040.web
+   '공지사항' -> https://www.sacheon.go.kr/agriculture/01035/01040.web
+   '사천시정 소식' -> https://www.sacheon.go.kr/00003.web
+   '사천시가족센터' -> https://www.familynet.or.kr/web/lay1/program/S1T304C450/recruitReceipt/list.do
+   '04일 2026.12 녹지공원과 사천 케이블카 자연휴양' -> https://www.sacheon.go.kr/00014.web?gcode=2017&idx=2111194&amode=view
+   '04일 2026.12 농축산과 사천시 농어업·농어촌 지' -> https://www.sacheon.go.kr/00014.web?gcode=2017&idx=2111191&amode=view
+   '04일 2026.12 건설과 1. 공 고 명: 건설업 ' -> https://www.sacheon.go.kr/00014.web?gcode=2017&idx=2111190&amode=view
+   '04일 2026.12 기술지원과 2027년 기술지원과 ' -> https://www.sacheon.go.kr/00014.web?gcode=2017&idx=2111189&amode=view
+   '04일 2026.12 정동면 『주민등록법』제20조제6항' -> https://www.sacheon.go.kr/00014.web?gcode=2017&idx=2111187&amode=view
+====================================================================================================
+URL: https://www.gimhae.go.kr/
+status=200 final=https://www.gimhae.go.kr/main.web encoding=UTF-8 bytes=238825
+title: 김해시
+
+[GREP] 청소년[^<]{0,12}(수련|센터|문화의집|수련원)
+   ...  <div class="item"> <a href="/00031.web?amode=view&amp;not_ancmt_mgt_no=111894"> <span class="cate">채용공고</span> <p class="t1">김해시청소년상담복지센터 시간제 청소년동반자 채용 서류전형 합격자 발표 및 면접일정 공고</p> <p class="t2">김해시청소년상담복지센터 시간제 청소년동반자 채용 서류전형 합격자 발표 및 면접일정 공고</p> <span class="date">2026-12-04</span> <span class="depart">아동청소년과</span> </a> </div> <div class="item"> <a href="/00031.web?amode=view&amp;not_ancmt_mgt_no=111891"> 
+   ... ot_ancmt_mgt_no=111894"> <span class="cate">채용공고</span> <p class="t1">김해시청소년상담복지센터 시간제 청소년동반자 채용 서류전형 합격자 발표 및 면접일정 공고</p> <p class="t2">김해시청소년상담복지센터 시간제 청소년동반자 채용 서류전형 합격자 발표 및 면접일정 공고</p> <span class="date">2026-12-04</span> <span class="depart">아동청소년과</span> </a> </div> <div class="item"> <a href="/00031.web?amode=view&amp;not_ancmt_mgt_no=111891"> <span class="cate">채용공고</span> <p class="t1">20
+   [SCRIPT src] ['/_res/portal/share/js/hammer.min.js', '/_res/portal/share/js/iscroll-min.js', '/_res/portal/share/js/jquery-1.12.4.min.js', '/_res/portal/share/js/jquery.easing.1.3.js', '/_res/portal/share/js/script_base.2023.js', '/_res/portal/share/js/script_gesture1.js', '/_res/portal/share/js/script_scroll1section1.js', '/_res/portal/share/slick/slick.min.js', '/_res/portal/share/js/script.js', '//developers.kakao.com/sdk/js/kakao.min.js', '/scms-static/jspdf/bluebird.min.js', '/scms-static/jspdf/html2canvas.min.js']
+
+[PAGING] https://www.gimhae.go.kr/00954/01023/01141.web?gcode=1095&amode=list&wmode=&cpage=1&stype=title&sstring=%EA%B0%90%EC%82%AC+%EA%B2%B0%EA%B3%B
+[DATES] sample: ['2026.07.08', '2026-12-04', '2026-12-04', '2026-12-04', '2026-12-04']
+
+[RETRY without noise filter]
+
+[LIST] div.cont > div.d1 > ul  items=5
+   li: li.m1 -> 종합민원 종합민원 편리하고 정확한 민원처리를 위해 최선을 다하겠습니다. 민원안내 민원편람(민원서식) QR코드 민원서식(예시) 민원처리기간 민원처리공개 민원사무안내 가족관계등록 인터
+      a href=/00611.web onclick= :: own='' all='종합민원'
+      span.t1 :: own='종합민원' all='종합민원'
+      div.d2 :: own='' all='종합민원 편리하고 정확한 민원처리를 위해 최선을 다하겠습니다. 민원안내 민원편람(민원서식)'
+      div.hg1 :: own='1차제목, 부제목 추가' all='종합민원 편리하고 정확한 민원처리를 위해 최선을 다하겠습니다.'
+      strong.h1 :: own='종합민원' all='종합민원'
+      p.h2 :: own='편리하고 정확한 민원처리를 위해 최선을 다하겠습니다.  편리하고 정확한 ' all='편리하고 정확한 민원처리를 위해 최선을 다하겠습니다.'
+      ul :: own='' all='민원안내 민원편람(민원서식) QR코드 민원서식(예시) 민원처리기간 민원처리공개 민원사무안내'
+      li.m1 :: own='' all='민원안내 민원편람(민원서식) QR코드 민원서식(예시) 민원처리기간 민원처리공개 민원사무안내'
+      a href=/00612.web onclick= :: own='' all='민원안내'
+      span.t1 :: own='민원안내' all='민원안내'
+      div.d3 :: own='' all='민원편람(민원서식) QR코드 민원서식(예시) 민원처리기간 민원처리공개 민원사무안내 가족관계'
+      ul :: own='' all='민원편람(민원서식) QR코드 민원서식(예시) 민원처리기간 민원처리공개 민원사무안내 가족관계'
+      li.m1 :: own='' all='민원편람(민원서식)'
+      a href=/00610/00611/00612.web onclick= :: own='민원편람(민원서식)' all='민원편람(민원서식)'
+
+[LIST] li.m1 > div.d2 > ul  items=6
+   li: li.m1 -> 민원안내 민원편람(민원서식) QR코드 민원서식(예시) 민원처리기간 민원처리공개 민원사무안내 가족관계등록 인터넷지방세 지방세 미리계산하기 지방세 상담챗봇 상하수도요금 정부24 110
+      a href=/00612.web onclick= :: own='' all='민원안내'
+      span.t1 :: own='민원안내' all='민원안내'
+      div.d3 :: own='' all='민원편람(민원서식) QR코드 민원서식(예시) 민원처리기간 민원처리공개 민원사무안내 가족관계'
+      ul :: own='' all='민원편람(민원서식) QR코드 민원서식(예시) 민원처리기간 민원처리공개 민원사무안내 가족관계'
+      li.m1 :: own='' all='민원편람(민원서식)'
+      a href=/00610/00611/00612.web onclick= :: own='민원편람(민원서식)' all='민원편람(민원서식)'
+      li.m2 :: own='' all='QR코드 민원서식(예시)'
+      a href=/00610/00611/09499.web onclick= :: own='QR코드 민원서식(예시)' all='QR코드 민원서식(예시)'
+      li.m3 :: own='' all='민원처리기간'
+      a href=/00610/00611/06965.web onclick= :: own='민원처리기간' all='민원처리기간'
+      li.m4 :: own='' all='민원처리공개'
+      a href=https://eminwon.gimhae.go.kr/emwp/gov/mogaha/ntis/web/caf/mwwd/action/CafMwWdOpenAction.do onclick=window.open(this.href);return false; attrs={'target': '_blank', 'rel': "['noopener']"} :: own='민원처리공개' all='민원처리공개'
+      li.m5 :: own='' all='민원사무안내 가족관계등록 인터넷지방세 지방세 미리계산하기 지방세 상담챗봇 상하수도요금'
+      a href=/00615.web onclick= :: own='민원사무안내' all='민원사무안내'
+
+[LIST] li.m1 > div.d3 > ul  items=9
+   li: li.m1 -> 민원편람(민원서식)
+      a href=/00610/00611/00612.web onclick= :: own='민원편람(민원서식)' all='민원편람(민원서식)'
+
+[LIST] li.m3 > div.d3 > ul  items=11
+   li: li.m1 -> 사전심사청구제
+      a href=/00610/00624/00625.web onclick= :: own='사전심사청구제' all='사전심사청구제'
+
+[LIST] li.m5 > div.d3 > ul  items=12
+   li: li.m1 -> 자동차등록안내 신규 이전 변경 말소 임시운행 저당권설정 말소 등록원부 및 등록증발급 이륜차등록 민원수수료
+      a href=/00641.web onclick= :: own='자동차등록안내' all='자동차등록안내'
+      div.d4 :: own='' all='신규 이전 변경 말소 임시운행 저당권설정 말소 등록원부 및 등록증발급 이륜차등록 민원수수료'
+      ul :: own='' all='신규 이전 변경 말소 임시운행 저당권설정 말소 등록원부 및 등록증발급 이륜차등록 민원수수료'
+      li.m1 :: own='' all='신규'
+      a href=/00610/00639/00641.web onclick= :: own='신규' all='신규'
+      li.m2 :: own='' all='이전'
+      a href=/00643.web onclick= :: own='이전' all='이전'
+      li.m3 :: own='' all='변경'
+      a href=/00648.web onclick= :: own='변경' all='변경'
+      li.m4 :: own='' all='말소'
+      a href=/00610/00639/00655.web onclick= :: own='말소' all='말소'
+      li.m5 :: own='' all='임시운행'
+      a href=/00610/00639/00656.web onclick= :: own='임시운행' all='임시운행'
+      li.m6 :: own='' all='저당권설정 말소'
+
+[LIST] li.m6 > div.d3 > ul  items=10
+   li: li.m1 -> 인터넷지방세
+      a href=https://www.wetax.go.kr/main.do onclick=window.open(this.href);return false; attrs={'target': '_blank', 'rel': "['noopener']"} :: own='인터넷지방세' all='인터넷지방세'
+
+[LIST] li.m2 > div.d2 > ul  items=12
+   li: li.m1 -> 신고센터 헬프라인(익명신고) 공직자신고 공직자 부조리 신고 행정안전부 공직자 비리 익명신고 이해충돌 위반신고 공무원 불친절 신고 클린신고센터 공익신고 및 신고자 보호제도 국무조정실
+      a href=/00708/00710.web onclick= :: own='' all='신고센터'
+      span.t1 :: own='신고센터' all='신고센터'
+      div.d3 :: own='' all='헬프라인(익명신고) 공직자신고 공직자 부조리 신고 행정안전부 공직자 비리 익명신고 이해충돌'
+      ul :: own='' all='헬프라인(익명신고) 공직자신고 공직자 부조리 신고 행정안전부 공직자 비리 익명신고 이해충돌'
+      li.m1 :: own='' all='헬프라인(익명신고)'
+      a href=https://bit.ly/3E1NvAF onclick=window.open(this.href);return false; attrs={'target': '_blank', 'rel': "['noopener']"} :: own='헬프라인(익명신고)' all='헬프라인(익명신고)'
+      li.m2 :: own='' all='공직자신고 공직자 부조리 신고 행정안전부 공직자 비리 익명신고 이해충돌 위반신고 공무원 불'
+      a href=/02840.web onclick= :: own='공직자신고' all='공직자신고'
+      div.d4 :: own='' all='공직자 부조리 신고 행정안전부 공직자 비리 익명신고 이해충돌 위반신고 공무원 불친절 신고 '
+      ul :: own='' all='공직자 부조리 신고 행정안전부 공직자 비리 익명신고 이해충돌 위반신고 공무원 불친절 신고 '
+      li.m1 :: own='' all='공직자 부조리 신고'
+      a href=/02840.web onclick= :: own='공직자 부조리 신고' all='공직자 부조리 신고'
+      li.m2 :: own='' all='행정안전부 공직자 비리 익명신고'
+      a href=http://www.mois.go.kr/frt/sub/a03/corruptionDeclareInfo/screen.do onclick=window.open(this.href);return false; attrs={'target': '_blank', 'rel': "['noopener']"} :: own='행정안전부 공직자 비리 익명신고' all='행정안전부 공직자 비리 익명신고'
+
+[LIST] li.m1 > div.d3 > ul  items=12
+   li: li.m1 -> 헬프라인(익명신고)
+      a href=https://bit.ly/3E1NvAF onclick=window.open(this.href);return false; attrs={'target': '_blank', 'rel': "['noopener']"} :: own='헬프라인(익명신고)' all='헬프라인(익명신고)'
+
+[LIST] li.m3 > div.d2 > ul  items=9
+   li: li.m1 -> 시민시장실 정영두입니다 공약·매니페스토 생생현장 소통·주권 시민도시
+      a href=/mayor.web onclick=window.open(this.href);return false; attrs={'target': '_blank', 'rel': "['noopener']"} :: own='' all='시민시장실'
+      span.t1 :: own='시민시장실' all='시민시장실'
+      div.d3 :: own='' all='정영두입니다 공약·매니페스토 생생현장 소통·주권 시민도시'
+      ul :: own='' all='정영두입니다 공약·매니페스토 생생현장 소통·주권 시민도시'
+      li.m1 :: own='' all='정영두입니다'
+      a href=/09523.web onclick=window.open(this.href);return false; attrs={'target': '_blank', 'rel': "['noopener']"} :: own='정영두입니다' all='정영두입니다'
+      li.m2 :: own='' all='공약·매니페스토'
+      a href=/09533.web onclick=window.open(this.href);return false; attrs={'target': '_blank', 'rel': "['noopener']"} :: own='공약·매니페스토' all='공약·매니페스토'
+      li.m3 :: own='' all='생생현장'
+      a href=/09526.web onclick=window.open(this.href);return false; attrs={'target': '_blank', 'rel': "['noopener']"} :: own='생생현장' all='생생현장'
+      li.m4 :: own='' all='소통·주권 시민도시'
+      a href=/09529.web onclick=window.open(this.href);return false; attrs={'target': '_blank', 'rel': "['noopener']"} :: own='소통·주권 시민도시' all='소통·주권 시민도시'
+
+[LIST] li.m2 > div.d3 > ul  items=14
+   li: li.m1 -> 공지사항
+      a href=/03360/00023/00024.web onclick= :: own='공지사항' all='공지사항'
+
+[LIST] li.m4 > div.d2 > ul  items=8
+   li: li.m1 -> 예산정보공개 예산서공개 중기지방 재정계획 지방재정투자심사 기금운용계획서 사회단체보조금 지방재정건전성 관리 계획 재정공시 최근년도 재정공시 이전년도 재정공시 재정운용현황 세입현황 세
+      a href=/00746.web onclick= :: own='' all='예산정보공개'
+      span.t1 :: own='예산정보공개' all='예산정보공개'
+      div.d3 :: own='' all='예산서공개 중기지방 재정계획 지방재정투자심사 기금운용계획서 사회단체보조금 지방재정건전성 관'
+      ul :: own='' all='예산서공개 중기지방 재정계획 지방재정투자심사 기금운용계획서 사회단체보조금 지방재정건전성 관'
+      li.m1 :: own='' all='예산서공개'
+      a href=/00761/00745/00746.web onclick= :: own='예산서공개' all='예산서공개'
+      li.m2 :: own='' all='중기지방 재정계획'
+      a href=/00761/00745/00747.web onclick= :: own='중기지방 재정계획' all='중기지방 재정계획'
+      li.m3 :: own='' all='지방재정투자심사'
+      a href=/00761/00745/00748.web onclick= :: own='지방재정투자심사' all='지방재정투자심사'
+      li.m4 :: own='' all='기금운용계획서'
+      a href=/00761/00745/00749.web onclick= :: own='기금운용계획서' all='기금운용계획서'
+      li.m5 :: own='' all='사회단체보조금'
+      a href=/00761/00745/00750.web onclick= :: own='사회단체보조금' all='사회단체보조금'
+
+[LIST] li.m1 > div.d3 > ul  items=9
+   li: li.m1 -> 예산서공개
+      a href=/00761/00745/00746.web onclick= :: own='예산서공개' all='예산서공개'
+
+[LIST] li.m9 > div.d4 > ul  items=15
+   li: li.m1 -> 2025년 결산
+      a href=/00761/00745/09581.web onclick= :: own='2025년 결산' all='2025년 결산'
+
+[LIST] li.m2 > div.d3 > ul  items=9
+   li: li.m1 -> 발주계획
+      a href=/00761/00762/00763.web onclick= :: own='발주계획' all='발주계획'
+
+[LIST] li.m3 > div.d3 > ul  items=7
+   li: li.m1 -> 정보공개제도 안내 정보공개제도란 정보공개업무 처리절차 정보목록 공개-비공개 대상정보 정보공개방법 불복구제절차 수수료안내 정보공개담당자 정보공개관련 법령 및 서식 정보공개 신청 및 
+      a href=/00792.web onclick= :: own='정보공개제도 안내' all='정보공개제도 안내'
+      div.d4 :: own='' all='정보공개제도란 정보공개업무 처리절차 정보목록 공개-비공개 대상정보 정보공개방법 불복구제절차'
+      ul :: own='' all='정보공개제도란 정보공개업무 처리절차 정보목록 공개-비공개 대상정보 정보공개방법 불복구제절차'
+      li.m1 :: own='' all='정보공개제도란'
+      a href=/00761/00787/00792.web onclick= :: own='정보공개제도란' all='정보공개제도란'
+      li.m2 :: own='' all='정보공개업무 처리절차'
+      a href=/00761/00787/00793.web onclick= :: own='정보공개업무 처리절차' all='정보공개업무 처리절차'
+      li.m3 :: own='' all='정보목록'
+      a href=/00761/00787/06461.web onclick= :: own='정보목록' all='정보목록'
+      li.m4 :: own='' all='공개-비공개 대상정보'
+      a href=/00761/00787/00794.web onclick= :: own='공개-비공개 대상정보' all='공개-비공개 대상정보'
+      li.m5 :: own='' all='정보공개방법'
+      a href=/00761/00787/00796.web onclick= :: own='정보공개방법' all='정보공개방법'
+      li.m6 :: own='' all='불복구제절차'
+
+[LIST] li.m1 > div.d4 > ul  items=10
+   li: li.m1 -> 정보공개제도란
+      a href=/00761/00787/00792.web onclick= :: own='정보공개제도란' all='정보공개제도란'
+
+[LIST] li.m5 > div.d2 > ul  items=8
+   li: li.m1 -> 김해개요 시민헌장 김해의상징 도시슬로건 심벌마크 캐릭터 자연상징물 인구정책 브랜드 김해가야체 상징물 사용승인신청 안내 김해시가
+      a href=/01018.web onclick= :: own='' all='김해개요'
+      span.t1 :: own='김해개요' all='김해개요'
+      div.d3 :: own='' all='시민헌장 김해의상징 도시슬로건 심벌마크 캐릭터 자연상징물 인구정책 브랜드 김해가야체 상징물'
+      ul :: own='' all='시민헌장 김해의상징 도시슬로건 심벌마크 캐릭터 자연상징물 인구정책 브랜드 김해가야체 상징물'
+      li.m1 :: own='' all='시민헌장'
+      a href=/00954/01017/01018.web onclick= :: own='시민헌장' all='시민헌장'
+      li.m2 :: own='' all='김해의상징 도시슬로건 심벌마크 캐릭터 자연상징물 인구정책 브랜드 김해가야체 상징물 사용승인'
+      a href=/01025.web onclick= :: own='김해의상징' all='김해의상징'
+      div.d4 :: own='' all='도시슬로건 심벌마크 캐릭터 자연상징물 인구정책 브랜드 김해가야체 상징물 사용승인신청 안내'
+      ul :: own='' all='도시슬로건 심벌마크 캐릭터 자연상징물 인구정책 브랜드 김해가야체 상징물 사용승인신청 안내'
+      li.m1 :: own='' all='도시슬로건'
+      a href=/00954/01017/01025.web onclick= :: own='도시슬로건' all='도시슬로건'
+      li.m2 :: own='' all='심벌마크'
+      a href=/01029.web onclick= :: own='심벌마크' all='심벌마크'
+
+[LIST] li.m5 > div.d3 > ul  items=7
+   li: li.m1 -> 청사안내도 본관 동관(행복민원청사) 북관(사업소동) 서관(구지관) 의회 제2청사
+      a href=/01089.web onclick= :: own='청사안내도' all='청사안내도'
+      div.d4 :: own='' all='본관 동관(행복민원청사) 북관(사업소동) 서관(구지관) 의회 제2청사'
+      ul :: own='' all='본관 동관(행복민원청사) 북관(사업소동) 서관(구지관) 의회 제2청사'
+      li.m1 :: own='' all='본관'
+      a href=/03520.web onclick= :: own='본관' all='본관'
+      li.m2 :: own='' all='동관(행복민원청사)'
+      a href=/03524.web onclick= :: own='동관(행복민원청사)' all='동관(행복민원청사)'
+      li.m3 :: own='' all='북관(사업소동)'
+      a href=/03531.web onclick= :: own='북관(사업소동)' all='북관(사업소동)'
+      li.m4 :: own='' all='서관(구지관)'
+      a href=/03540.web onclick= :: own='서관(구지관)' all='서관(구지관)'
+      li.m5 :: own='' all='의회'
+      a href=/03545.web onclick= :: own='의회' all='의회'
+      li.m6 :: own='' all='제2청사'
+
+[LIST] li.m6 > div.d3 > ul  items=8
+   li: li.m1 -> 소장인사말
+      a href=/00954/01022/01097.web onclick= :: own='소장인사말' all='소장인사말'
+
+[LIST] li.m7 > div.d3 > ul  items=19
+   li: li.m1 -> 소통공보관 부서업무안내 담당업무안내 자료실
+      a href=/00954/01023/01134.web onclick= :: own='소통공보관' all='소통공보관'
+      div.d4 :: own='' all='부서업무안내 담당업무안내 자료실'
+      ul :: own='' all='부서업무안내 담당업무안내 자료실'
+      li.m1 :: own='' all='부서업무안내'
+      a href=/00954/01023/01135.web onclick= :: own='부서업무안내' all='부서업무안내'
+      li.m2 :: own='' all='담당업무안내'
+      a href=/00954/01023/01136.web onclick= :: own='담당업무안내' all='담당업무안내'
+      li.m3 :: own='' all='자료실'
+      a href=/00954/01023/01137.web onclick= :: own='자료실' all='자료실'
+
+[LIST] li.m8 > div.d3 > ul  items=19
+   li: li.m1 -> 진영읍 진영읍 소개 행정복지센터 안내 주민자치회 안내 관련 단체 및 시설 열린마당
+      a href=/01374.web onclick= :: own='진영읍' all='진영읍'
+      div.d4 :: own='' all='진영읍 소개 행정복지센터 안내 주민자치회 안내 관련 단체 및 시설 열린마당'
+      ul :: own='' all='진영읍 소개 행정복지센터 안내 주민자치회 안내 관련 단체 및 시설 열린마당'
+      li.m1 :: own='' all='진영읍 소개'
+      a href=/01376.web onclick= :: own='진영읍 소개' all='진영읍 소개'
+      li.m2 :: own='' all='행정복지센터 안내'
+      a href=/01380.web onclick= :: own='행정복지센터 안내' all='행정복지센터 안내'
+      li.m3 :: own='' all='주민자치회 안내'
+      a href=/08189.web onclick=window.open(this.href);return false; attrs={'target': '_blank', 'rel': "['noopener']"} :: own='주민자치회 안내' all='주민자치회 안내'
+      li.m4 :: own='' all='관련 단체 및 시설'
+      a href=/01382.web onclick= :: own='관련 단체 및 시설' all='관련 단체 및 시설'
+      li.m5 :: own='' all='열린마당'
+      a href=/04181.web onclick= :: own='열린마당' all='열린마당'
+
+[LIST] div#banner1 > div.mView > ul.mCont  items=39
+   li: li.mContC -> 국립국어원 표준국어대사전
+      a href=/modules/pnb/banner/link.do?sno=426 onclick= attrs={'target': '_blank'} :: own='' all='국립국어원 표준국어대사전'
+      span.t1 :: own='국립국어원 표준국어대사전' all='국립국어원 표준국어대사전'
+
+[LIST] div#familysite1g3c.familysite1g1c > div.familysite1g1box > ul  items=19
+   li: li -> 김해중부경찰서
+      a href=http://www.gnpolice.go.kr/ghjb/ onclick= attrs={'target': '_blank'} :: own='김해중부경찰서' all='김해중부경찰서'
+
+[LIST] div.column > div.wrap1 > ul.bo2  items=25
+   li: li -> 1 평생학습관
+      a href=https://www.gimhae.go.kr/edu.web onclick= attrs={'target': '_blank'} :: own='1 평생학습관' all='1 평생학습관'
+
+[LIST] div.column > div.wrap1 > ul.bo2  items=24
+   li: li -> 3 국립김해박물관
+      a href=http://gimhae.museum.go.kr/ onclick= attrs={'target': '_blank'} :: own='3 국립김해박물관' all='3 국립김해박물관'
+
+[PAGING] https://www.gimhae.go.kr/00954/01023/01141.web?gcode=1095&amode=list&wmode=&cpage=1&stype=title&sstring=%EA%B0%90%EC%82%AC+%EA%B2%B0%EA%B3%B
+[DATES] sample: ['2026.07.08', '2026-12-04', '2026-12-04', '2026-12-04', '2026-12-04']
+
+[ANCHORS] most common link paths
+   x10 div#notice1c1.cont > div.datalist > div.item > a  href=/00024.web?gcode=1171&idx=2598902&amode=view  text='공지사항 (수정)읍면동 주간행사일정(1207-1213) 읍면동 주간행사일'
+      row? div.item :: '공지사항 (수정)읍면동 주간행사일정(1207-1213) 읍면동 주간행사일정(1207-1213)입니다. 2026-12-04 유수현'
+   x10 div#notice1c2.cont > div.datalist > div.item > a  href=/00029.web?amode=view&not_ancmt_mgt_no=111944  text='고시공고 김해시 상하수도사업소 명동정수장 폐활성탄(석탄계) 매각 공고(3'
+      row? div.item :: '고시공고 김해시 상하수도사업소 명동정수장 폐활성탄(석탄계) 매각 공고(3차) 명동정수장 입상활성탄 신탄 교체사업 과정에서 발생한 폐활성탄을 다음과 같이 전자입찰 공고합니다.\n\n 1. 입... 2026-12-05 명동'
+   x10 div#notice1c3.cont > div.datalist > div.item > a  href=/00031.web?amode=view&not_ancmt_mgt_no=111946  text='채용공고 김해시정신건강복지센터 직원 채용 공고 ○ 채용인원 : 3명\n○ '
+      row? div.item :: '채용공고 김해시정신건강복지센터 직원 채용 공고 ○ 채용인원 : 3명\n○ 채용방법 : 1차 서류전형 및 2차 면접\n○ 접수기간 : 2026. 12. 4.(금... 2026-12-04 지역보건과'
+   x9 div#news1 > div.datalist > div.item > a  href=/00025.web?gcode=1172&idx=2598857&amode=view  text='김해시, 먹거리보장시민위원회 성과공유회 개최 2026-12-04'
+      row? div.item :: '김해시, 먹거리보장시민위원회 성과공유회 개최 2026-12-04'
+
+[LINKS] board candidates (56)
+   '일자리지원센터' -> https://www.gimhae.go.kr/job/
+   '차량등록번호사전공지' -> https://www.gimhae.go.kr/00610/00639/00671.web
+   '자유게시판' -> https://www.gimhae.go.kr/00708/00737/00738.web
+   '공지사항' -> https://www.gimhae.go.kr/00708/07691/09335.web
+   '알림마당' -> https://www.gimhae.go.kr/00024.web
+   '공지사항' -> https://www.gimhae.go.kr/03360/00023/00024.web
+   '고시공고' -> https://www.gimhae.go.kr/03360/00023/00029.web
+   '채용공고' -> https://www.gimhae.go.kr/03360/00023/00031.web
+   '타기관소식' -> https://www.gimhae.go.kr/03360/00023/00028.web
+   '기부소식' -> https://www.gimhae.go.kr/03360/00023/06738.web
+   '적극행정 알림/소식' -> https://www.gimhae.go.kr/03360/05700/06021.web
+   '누리 소통망 소식' -> https://www.gimhae.go.kr/03360/00038.web
+   '맞춤형 알림서비스' -> https://www.gimhae.go.kr/09289.web?amode=update_favorite
+   '맞춤형 알림서비스' -> https://www.gimhae.go.kr/03360/09288/09289.web
+   '맞춤형 알림서비스 해제' -> https://www.gimhae.go.kr/03360/09288/09318.web
+   '입찰공고' -> https://www.gimhae.go.kr/00761/00762/00765.web
+   '규제개혁 알림·소개' -> https://www.gimhae.go.kr/00761/00823/05100.web
+   '향우 소식' -> https://www.gimhae.go.kr/07372.web
+   '향우 소식' -> https://www.gimhae.go.kr/00954/07366/07373.web
+   '김해 소식' -> https://www.gimhae.go.kr/00954/07366/07378.web
+   '맞춤형 알림서비스' -> https://www.gimhae.go.kr/03360/09288/09289.web?amode=rn%5Ename%5Eins&rn_url=amode%3Dupdate_favorite
+   '공고' -> https://www.gimhae.go.kr/search/searchresult.web?sstring=%EA%B3%B5%EA%B3%A0&sdate=2026-06-24&edate=2026-07-01&tv=-7&type
+   '공지사항 (수정)읍면동 주간행사일정(1207-1213)' -> https://www.gimhae.go.kr/00024.web?gcode=1171&idx=2598902&amode=view
+   '공지사항 주간행사일정(2026. 12. 7. ~ 12.' -> https://www.gimhae.go.kr/00024.web?gcode=1171&idx=2598901&amode=view
+   '공지사항 화포천 하천구역 지정에 따른 지형도면 주민공람' -> https://www.gimhae.go.kr/00024.web?gcode=1171&idx=2598896&amode=view
+   '공지사항 면접 이미지 UP! 퍼스널컬러 취업 컨설팅 프' -> https://www.gimhae.go.kr/00024.web?gcode=1171&idx=2598894&amode=view
+   '공지사항 (사)김해시스포츠클럽 상근직근로자 채용 공고 ' -> https://www.gimhae.go.kr/00024.web?gcode=1171&idx=2598866&amode=view
+   '공지사항 2026년 고3학생 자기학습개발비 지원사업 신' -> https://www.gimhae.go.kr/00024.web?gcode=1171&idx=2598736&amode=view
+   '공지사항 2027년 새해농업인실용교육 안내 ○ 교육기간' -> https://www.gimhae.go.kr/00024.web?gcode=1171&idx=2598733&amode=view
+   '공지사항 2026년 김해시 전지훈련 유치 인센티브(체재' -> https://www.gimhae.go.kr/00024.web?gcode=1171&idx=2598623&amode=view
+   '공지사항 김해민속박물관 기간제 근로자 (육아휴직 대체인' -> https://www.gimhae.go.kr/00024.web?gcode=1171&idx=2598593&amode=view
+   '공지사항 모두의카드(대중교통비 환급 지원 사업) 청소년' -> https://www.gimhae.go.kr/00024.web?gcode=1171&idx=2598501&amode=view
+   '고시공고 김해시 상하수도사업소 명동정수장 폐활성탄(석탄' -> https://www.gimhae.go.kr/00029.web?amode=view&not_ancmt_mgt_no=111944
+   '고시공고 담배소매업 폐업 및 지정신청 공고 아래 고시공' -> https://www.gimhae.go.kr/00029.web?amode=view&not_ancmt_mgt_no=111943
+   '고시공고 담배소매업 폐업 및 지정신청 공고 아래 고시공' -> https://www.gimhae.go.kr/00029.web?amode=view&not_ancmt_mgt_no=111942
+   '고시공고 지적기준점표지 폐기 고시 공간정보의 구축 및 ' -> https://www.gimhae.go.kr/00029.web?amode=view&not_ancmt_mgt_no=111941
+   '고시공고 지적기준점표지 설치 고시 공간정보의 구축 및 ' -> https://www.gimhae.go.kr/00029.web?amode=view&not_ancmt_mgt_no=111940
+   '고시공고 도로명주소 고시 도로명주소법 제11조제3항, ' -> https://www.gimhae.go.kr/00029.web?amode=view&not_ancmt_mgt_no=111933
+   '고시공고 건설업 폐업신고에 의한 등록말소 공고 「건설산' -> https://www.gimhae.go.kr/00029.web?amode=view&not_ancmt_mgt_no=111924
+   '고시공고 「2026년 스마트 경영실습 임대농장」임차인 ' -> https://www.gimhae.go.kr/00029.web?amode=view&not_ancmt_mgt_no=111916
+====================================================================================================
+URL: https://www.miryang.go.kr/
+status=200 final=https://www.miryang.go.kr/ encoding=UTF-8 bytes=6409
+title: 밀양을 빛나게 시민을 행복하게
+
+[GREP] 청소년[^<]{0,12}(수련|센터|문화의집|수련원)
+   (없음)
+   [SCRIPT src] ['/intro/intro15/js/jquery-1.11.3.min.js', '/intro/intro15/js/popup.js', '/intro/intro15/js/jquery.easing.min.js', '/intro/intro15/js/concept.js']
+
+[LIST] div.div-wrap > div.div-cont > ul.list-btn  items=3
+   li: li.si-1 -> 선샤인 보물섬 탐험대 - 찢어진 보물지도 일시: 2026. 10. 24.(토) 10:00 ~ 17:00
+      a.li-btn.btn2 href=https://gold-seven-sepia.vercel.app/#home onclick= attrs={'target': '_blank'} :: own='' all='선샤인 보물섬 탐험대 - 찢어진 보물지도 일시: 2026. 10. 24.(토) 10:00 '
+      span.sp-01 :: own='선샤인 보물섬 탐험대 - 찢어진 보물지도' all='선샤인 보물섬 탐험대 - 찢어진 보물지도'
+      span.sp-02 :: own='일시: 2026. 10. 24.(토) 10:00 ~ 17:00' all='일시: 2026. 10. 24.(토) 10:00 ~ 17:00'
+[DATES] sample: ['2026. 10. 24', '2027. 2. 20']
+
+[ANCHORS] most common link paths
+   x1 div.div-cont > ul.list-btn > li.si-1 > a.li-btn.btn2  href=https://gold-seven-sepia.vercel.app/#home {'target': '_blank', 'title': '선샤인 보물섬 탐험대 - 찢어진 보물지도'} text='선샤인 보물섬 탐험대 - 찢어진 보물지도 일시: 2026. 10. 24.'
+      row? li.si-1 :: '선샤인 보물섬 탐험대 - 찢어진 보물지도 일시: 2026. 10. 24.(토) 10:00 ~ 17:00'
+   x1 div.div-cont > ul.list-btn > li.si-2 > a.li-btn.btn2  href=https://www.miryangmarathon.com/home.php {'target': '_blank', 'title': '제23회 밀양아리랑마라톤대회'} text='제23회 밀양아리랑마라톤대회 일시: 2027. 2. 20.(토) 오전 1'
+      row? li.si-2 :: '제23회 밀양아리랑마라톤대회 일시: 2027. 2. 20.(토) 오전 10시'
+   x1 div.div-cont > ul.list-btn > li.si-3 > a.li-btn.btn2  href=https://mybanhada.com/ {'target': '_blank', 'title': '반하다 밀양! 반값여행'} text='2026 반하다 밀양 반값여행 올해 마지막 반값여행과 함께 밀양의 겨울 '
+      row? li.si-3 :: '2026 반하다 밀양 반값여행 올해 마지막 반값여행과 함께 밀양의 겨울 풍경을 만끽하세요.'
+   x1 div.div-cont > ul.list.col5 > li.si-4 > a  href=https://www.miryang.go.kr/web/index.do {'title': '밀양시대표누리집'} text='대표누리집 바로가기'
+      row? li.si-4 :: '대표누리집 바로가기'
+====================================================================================================
+URL: https://www.geoje.go.kr/
+status=200 final=https://www.geoje.go.kr/index.geoje encoding=UTF-8 bytes=31303
+title: 거제시청 - 함께여는 동남권중심 거제
+
+[GREP] 청소년[^<]{0,12}(수련|센터|문화의집|수련원)
+   (없음)
+   [SCRIPT src] ['https://ajax.googleapis.com/ajax/libs/jquery/3.6.0/jquery.min.js', 'https://www.googletagmanager.com/gtag/js?id=G-HVJ8G5J4GG', '//wcs.naver.net/wcslog.js', 'https://ssl.pstatic.net/melona/libs/gfp-nac-module/synchronizer.js', 'https://ajax.googleapis.com/ajax/libs/jquery/3.6.0/jquery.min.js', 'https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.min.js']
+
+[PAGING] https://www.geoje.go.kr/board/view.geoje?boardId=BBS_0000008&menuCd=DOM_000008902001001000&contentsSid=13478&paging=ok&startPage=1&dataSid=3
+[DATES] sample: []
+
+[RETRY without noise filter]
+
+[PAGING] https://www.geoje.go.kr/board/view.geoje?boardId=BBS_0000008&menuCd=DOM_000008902001001000&contentsSid=13478&paging=ok&startPage=1&dataSid=3
+[DATES] sample: []
+
+[ANCHORS] most common link paths
+   x1 div.link_box > div.left_wrap > div.left_box > a  href=/index.geoje?contentsSid=13478  text='거제시 대표 누리집 바로가기'
+      row? div.left_box :: '거제시 대표 누리집 바로가기'
+   x1 div.link_box > div.left_wrap > div.tour_box > a  href=https://tour.geoje.go.kr/index.geoje {'target': '_blank', 'title': '관광문화 새창열림'} text='거제 애(愛) 빠지다 거제 관광문화 바로가기'
+      row? div.tour_box :: '거제 애(愛) 빠지다 거제 관광문화 바로가기'
+====================================================================================================
+URL: https://www.yangsan.go.kr/
+status=200 final=https://www.yangsan.go.kr/intro.jsp encoding=UTF-8 bytes=3054
+title: 양산시 홈페이지에 오신 것을 환영합니다.
+
+[GREP] 청소년[^<]{0,12}(수련|센터|문화의집|수련원)
+   (없음)
+   [SCRIPT src] ['/common/js/opensources/jquery/jquery-1.11.3.min.js', '/common/js/opensources/jquery/jquery-ui-1.10.0.custom.min.js', '/intro/js/intro.js']
+[DATES] sample: []
+
+[RETRY without noise filter]
+[DATES] sample: []
+
+[ANCHORS] most common link paths
+   x1 div.inner > ul.links > li > a.portal  href=/main.do  text='Yangsan Portal 양산시청 대표 누리집'
+      row? li :: 'Yangsan Portal 양산시청 대표 누리집'
+   x1 div.inner > ul.links > li > a.tour  href=/tour/main.do  text='Visit Yangsan 2026 양산방문의해'
+      row? li :: 'Visit Yangsan 2026 양산방문의해'
+====================================================================================================
+URL: https://www.uiryeong.go.kr/
+status=200 final=https://www.uiryeong.go.kr/index.uiryeong encoding=utf-8 bytes=374358
+title: 의령군청
+
+[GREP] 청소년[^<]{0,12}(수련|센터|문화의집|수련원)
+   ...  <span class="img"><img src="/images/new/Potal/main/pics-culture-img03.jpg" alt="의령군 청소년 수련관" width="340px"></span> <span class="btxt"><i>의령군 청소년 수련관</i></span> </a> </li> <li> <a href="/board/list.uiryeong?boardId=BBS_0000046&menuCd=DOM_000000303004000000&contentsSid=930&cp
+   ... /main/pics-culture-img03.jpg" alt="의령군 청소년 수련관" width="340px"></span> <span class="btxt"><i>의령군 청소년 수련관</i></span> </a> </li> <li> <a href="/board/list.uiryeong?boardId=BBS_0000046&menuCd=DOM_000000303004000000&contentsSid=930&cpath=%2Ftour" target="_blank" title="새창으로 열림"> 
+   ... 창열림">의령농협</a></dd> <dd><a href="http://urch.nonghyupi.com" target="_blank" title="새창열림">의령축협</a></dd> <dd><a href="http://www.yuc.or.kr/main/main.php" target="_blank" title="새창열림">의령청소년 문화의집</a></dd> <dd><a href="https://www.uiryeong.go.kr/council/index.uiryeong" target="_blank" title="새창열림">의령군의회</a></dd> <dd><a href="http://www.uiryeong.go.kr/tour/index.uiryeong" target="_blank" title="새창열림">문화관광</a></dd> <dd><a href="https://xn--289a6cv80bnhpdlav75a4vlwrc.kr/" target="_blank" title="새창열림">친환경골프장</a></dd> <dd><a href="http://www.uiryeon
+   [SCRIPT src] ['/rfc3/user/domain/www.uiryeong.go.kr.80/0/10.js', '/rfc3/user/domain/www.uiryeong.go.kr.80/0/1391.js', '/rfc3/user/domain/www.uiryeong.go.kr.80/0/12.js', '/rfc3/user/domain/www.uiryeong.go.kr.80/0/14.js', '/rfc3/user/domain/www.uiryeong.go.kr.80/0/11.js', '//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit']
+
+[LIST] div.cont.on > div.cnt > ul.list  items=5
+   li: li -> 2027년 종합사회복지관 제1기 프로그램 수강생 모집 2026-12-04
+      a href=/board/view.uiryeong?boardId=BBS_0000085&menuCd=DOM_000000203001001000&dataSid=1117238 onclick= :: own='' all='2027년 종합사회복지관 제1기 프로그램 수강생 모집 2026-12-04'
+      span.btxt.new :: own='2027년 종합사회복지관 제1기 프로그램 수강생 모집' all='2027년 종합사회복지관 제1기 프로그램 수강생 모집'
+      span.date :: own='2026-12-04' all='2026-12-04'
+
+[LIST] div.cont > div.cnt > ul.list  items=5
+   li: li -> 의령군 빵빵버스, AI 접목…12월 10일 호출형 버스 첫 운행 2026-12-02
+      a href=/board/view.uiryeong?boardId=BBS_0000080&menuCd=DOM_000000203005001000&contentsSid=189&cpa onclick= :: own='' all='의령군 빵빵버스, AI 접목…12월 10일 호출형 버스 첫 운행 2026-12-02'
+      span.btxt.new :: own='의령군 빵빵버스, AI 접목…12월 10일 호출형 버스 첫 운행' all='의령군 빵빵버스, AI 접목…12월 10일 호출형 버스 첫 운행'
+      span.date :: own='2026-12-02' all='2026-12-02'
+
+[LIST] div.cont > div.cnt > ul.list  items=5
+   li: li -> 2027년 의령군 민원봉사과 토지정보팀 기간제근로자 채용 공고 2026-12-04
+      a href=/board/view.uiryeong?boardId=BBS_0000070&menuCd=DOM_000000203003001001&startPage=1&dataSid onclick= :: own='' all='2027년 의령군 민원봉사과 토지정보팀 기간제근로자 채용 공고 2026-12-04'
+      span.btxt.new :: own='2027년 의령군 민원봉사과 토지정보팀 기간제근로자 채용 공고' all='2027년 의령군 민원봉사과 토지정보팀 기간제근로자 채용 공고'
+      span.date :: own='2026-12-04' all='2026-12-04'
+
+[LIST] div.cont > div.cnt > ul.list  items=5
+   li: li -> 「의령군 골목형상점가 지정 및 지원에 관한 조례」제정 조례안 입법예고.. 2026-11-26
+      a href=https://www.elis.go.kr/lgsltntc/lgsltNtcList?_csrf=3ad79a57-99c4-4943-98ac-bcc96d5d9a8f&cu onclick= :: own='' all='「의령군 골목형상점가 지정 및 지원에 관한 조례」제정 조례안 입법예고.. 2026-11-2'
+      span.btxt.new :: own='「의령군 골목형상점가 지정 및 지원에 관한 조례」제정 조례안 입법예고..' all='「의령군 골목형상점가 지정 및 지원에 관한 조례」제정 조례안 입법예고..'
+      span.date :: own='2026-11-26' all='2026-11-26'
+
+[LIST] div.cont > div.cnt > ul.list  items=5
+   li: li -> 충익사 편의시설 사용허가 공고 2026-11-09
+      a href=/board/view.uiryeong?boardId=BBS_0000072&menuCd=DOM_000000203003002001&startPage=1&dataSid onclick= :: own='' all='충익사 편의시설 사용허가 공고 2026-11-09'
+      span.btxt.new :: own='충익사 편의시설 사용허가 공고' all='충익사 편의시설 사용허가 공고'
+      span.date :: own='2026-11-09' all='2026-11-09'
+
+[PAGING] /board/view.uiryeong?boardId=BBS_0000070&menuCd=DOM_000000203003001001&startPage=1&dataSid=316445&gosiNo=36832
+[DATES] sample: ['2026-12-04', '2026-12-04', '2026-12-03', '2026-12-03', '2026-12-02']
+
+[ANCHORS] most common link paths
+   x25 div.cnt > ul.list > li > a  href=/board/view.uiryeong?boardId=BBS_0000085&menuCd=DOM_000000203001001000&dataSid=1117238  text='2027년 종합사회복지관 제1기 프로그램 수강생 모집 2026-12-04'
+      row? li :: '2027년 종합사회복지관 제1기 프로그램 수강생 모집 2026-12-04'
+   x4 div.cont > div.cnt > div.impor > a  href=/board/view.uiryeong?boardId=BBS_0000080&menuCd=DOM_000000203005001000&contentsSid=189&cpa  text='의령군 의령읍, 화재 피해 어르신 보듬은 ‘온 동네의 힘’ 2026-12'
+      row? div.impor :: '의령군 의령읍, 화재 피해 어르신 보듬은 ‘온 동네의 힘’ 2026-12-04'
+   x1 div.main-wrap > div.msec-search > div.btns > a.btn.fl.alarm  href=/index.uiryeong?menuCd=DOM_000000206007000000  text='알림\n                            서비스 신청'
+      row? div.btns :: '알림\n                            서비스 신청 소식지무료 구독'
+   x1 div.main-wrap > div.msec-vis > div.vis > a.more-btn  href=/index.uiryeong?menuCd=DOM_000000203002005000  text='정보모음\n                        더보기'
+
+[LINKS] board candidates (34)
+   '자유게시판' -> https://www.uiryeong.go.kr/index.uiryeong?menuCd=DOM_000000201006001000
+   '입찰공고' -> https://www.uiryeong.go.kr/index.uiryeong?menuCd=DOM_000000202005002000
+   '적극행정 알림소식' -> https://www.uiryeong.go.kr/index.uiryeong?menuCd=DOM_000000202007004000
+   '군정소식' -> https://www.uiryeong.go.kr/index.uiryeong?menuCd=DOM_000000203000000000
+   '의령소식' -> https://www.uiryeong.go.kr/index.uiryeong?menuCd=DOM_000000203001000000
+   '군정소식' -> https://www.uiryeong.go.kr/index.uiryeong?menuCd=DOM_000000203001001000
+   '읍면소식' -> https://www.uiryeong.go.kr/index.uiryeong?menuCd=DOM_000000203001002000
+   '타기관소식' -> https://www.uiryeong.go.kr/index.uiryeong?menuCd=DOM_000000203001004000
+   '의령군 소식지' -> https://www.uiryeong.go.kr/index.uiryeong?menuCd=DOM_000000203002001000
+   '소식지무료구독신청' -> https://www.uiryeong.go.kr/index.uiryeong?menuCd=DOM_000000203002006000
+   '공고/고시' -> https://www.uiryeong.go.kr/index.uiryeong?menuCd=DOM_000000203003000000
+   '공고/고시' -> https://www.uiryeong.go.kr/index.uiryeong?menuCd=DOM_000000203003001000
+   '입찰공고' -> https://www.uiryeong.go.kr/index.uiryeong?menuCd=DOM_000000203003002000
+   '분묘개장공고' -> https://www.uiryeong.go.kr/index.uiryeong?menuCd=DOM_000000203003005000
+   '수강모집/강좌' -> https://www.uiryeong.go.kr/index.uiryeong?menuCd=DOM_000000203004002000
+   '알림\n                           ' -> https://www.uiryeong.go.kr/index.uiryeong?menuCd=DOM_000000206007000000
+   '소식지무료 구독' -> https://www.uiryeong.go.kr/board/list.uiryeong?boardId=BBS_0000517&menuCd=DOM_000000203002006000&contentsSid=1738
+   '2026년도 의령군의회 기간제근로자 채용 공고 2026' -> https://www.uiryeong.go.kr/board/view.uiryeong?boardId=BBS_0000085&menuCd=DOM_000000203001001000&dataSid=1117242
+   '2027년 종합사회복지관 제1기 프로그램 수강생 모집 ' -> https://www.uiryeong.go.kr/board/view.uiryeong?boardId=BBS_0000085&menuCd=DOM_000000203001001000&dataSid=1117238
+   '한국문인협회 의령지부 기간제 근로자 채용 공고 2026' -> https://www.uiryeong.go.kr/board/view.uiryeong?boardId=BBS_0000085&menuCd=DOM_000000203001001000&dataSid=1117201
+   '새소식 더보기' -> https://www.uiryeong.go.kr/board/list.uiryeong?boardId=BBS_0000085&menuCd=DOM_000000203001001000
+   '2027년 민원봉사과 지적재조사 기간제근로자 채용 공고' -> https://www.uiryeong.go.kr/board/view.uiryeong?boardId=BBS_0000070&menuCd=DOM_000000203003001001&startPage=1&dataSid=316
+   '2027년 의령군 민원봉사과 토지정보팀 기간제근로자 채' -> https://www.uiryeong.go.kr/board/view.uiryeong?boardId=BBS_0000070&menuCd=DOM_000000203003001001&startPage=1&dataSid=316
+   '2027년 노인일자리 및 사회활동지원사업 참여자 모집 ' -> https://www.uiryeong.go.kr/board/view.uiryeong?boardId=BBS_0000070&menuCd=DOM_000000203003001001&startPage=1&dataSid=316
+   '2027년 민원봉사과 지적관리 기간제근로자 채용 공고 ' -> https://www.uiryeong.go.kr/board/view.uiryeong?boardId=BBS_0000070&menuCd=DOM_000000203003001001&startPage=1&dataSid=316
+   '2027년 민원봉사과 여권발급 기간제근로자 채용 공고 ' -> https://www.uiryeong.go.kr/board/view.uiryeong?boardId=BBS_0000070&menuCd=DOM_000000203003001001&startPage=1&dataSid=316
+   '고시공고 더보기' -> https://www.uiryeong.go.kr/index.uiryeong?menuCd=DOM_000000203003001001
+   '수의견적 제출 안내 공고[2027년도 동부국민체육센터 ' -> https://www.uiryeong.go.kr/board/view.uiryeong?boardId=BBS_0000072&menuCd=DOM_000000203003002001&startPage=1&dataSid=167
+   '충익사 편의시설 사용허가 공고 2026-11-09' -> https://www.uiryeong.go.kr/board/view.uiryeong?boardId=BBS_0000072&menuCd=DOM_000000203003002001&startPage=1&dataSid=167
+   '불용품(대형폐기물 수거차량) 매각 공고 2026-11-' -> https://www.uiryeong.go.kr/board/view.uiryeong?boardId=BBS_0000072&menuCd=DOM_000000203003002001&startPage=1&dataSid=167
+   '불용품(전기승용) 매각 입찰 3차 공고 2026-09-' -> https://www.uiryeong.go.kr/board/view.uiryeong?boardId=BBS_0000072&menuCd=DOM_000000203003002001&startPage=1&dataSid=167
+   '불용품(전기승용) 매각 입찰 2차 공고 2026-08-' -> https://www.uiryeong.go.kr/board/view.uiryeong?boardId=BBS_0000072&menuCd=DOM_000000203003002001&startPage=1&dataSid=167
+   '불용품(전기승용차량)매각 공고 2026-06-17' -> https://www.uiryeong.go.kr/board/view.uiryeong?boardId=BBS_0000072&menuCd=DOM_000000203003002001&startPage=1&dataSid=167
+   '입찰공고 더보기' -> https://www.uiryeong.go.kr/index.uiryeong?menuCd=DOM_000000203003002001
+====================================================================================================
+URL: https://www.haman.go.kr/
+status=200 final=https://www.haman.go.kr/_res/intro/intro.jsp encoding=utf-8 bytes=14741
+title: 함안군청
+
+[GREP] 청소년[^<]{0,12}(수련|센터|문화의집|수련원)
+   (없음)
+   [SCRIPT src] ['/_res/intro/share/js/jquery-3.4.1.min.js', '/_res/intro/share/js/jquery.easing.1.3.js', '/_res/intro/share/js/script_base.js?ver=20250123', '/_res/intro/share/OwlCarousel2/owl.carousel.min.js', '/_res/intro/share/js/script.js?ver=20250123', 'https://www.googletagmanager.com/gtag/js?id=G-KJSGL9QTMW', '//wcs.naver.net/wcslog.js']
+[DATES] sample: []
+
+[RETRY without noise filter]
+[DATES] sample: []
+
+[ANCHORS] most common link paths
+   x4 div.w1 > ul > li > a  href=https://www.haman.go.kr/main.web {'target': '_blank', 'title': '새창열림', 'rel': "['noopener']"} text='누리집 (홈페이지) 바로가기'
+      row? li :: '누리집 (홈페이지) 바로가기'
+   x1 div#pop20250508 > div > div > a  href=#? {'onclick': "closePop('pop20250508','checked');return"} text='오늘 하루 팝업창 닫기'
+      row? div :: '오늘 하루 팝업창 닫기'
+====================================================================================================
+URL: https://www.cng.go.kr/
+status=200 final=https://www.cng.go.kr/ encoding=UTF-8 bytes=170411
+title: 창녕군청
+
+[GREP] 청소년[^<]{0,12}(수련|센터|문화의집|수련원)
+   (없음)
+   [SCRIPT src] ['/_res/portal/share/js/hammer.min.js', '/_res/portal/share/js/iscroll-min.js', '/_res/portal/share/js/jquery-3.4.1.min.js', '/_res/portal/share/js/jquery.easing.1.3.js', '/_res/portal/share/js/script_base.js', '/_res/portal/share/js/script_gesture1.js', '/_res/portal/share/js/script_scroll1section1.js', '/_res/portal/share/slick/slick.min.js', '/_res/portal/share/vendor/jquery.mCustomScrollbar.concat.min.js', '/scms-static/js/es6-promise/es6-promise.min.js', '/scms-static/js/es6-promise/es6-promise.auto.min.js', '/_res/portal/share/js/script.js']
+
+[LIST] div#notice1c1.cont > div.datalist > ul  items=4
+   li: li.m1 -> 18 2026-11 환경위생과 2027년 농업비점 최적관리기법(BMPs) 보급사업 수요조사 안내 2027년 농업비점오염 저감사업 추진에 따른 BMPs 보급사업(물꼬설치, 완효성비료
+      a href=/01549.web?gcode=3138&idx=584484&amode=view onclick= :: own='' all='18 2026-11 환경위생과 2027년 농업비점 최적관리기법(BMPs) 보급사업 수요조사'
+      span.date :: own='' all='18 2026-11'
+      em.day :: own='18' all='18'
+      em.ym :: own='2026-11' all='2026-11'
+      span.depart :: own='환경위생과' all='환경위생과'
+      p.t1 :: own='2027년 농업비점 최적관리기법(BMPs) 보급사업 수요조사 안내' all='2027년 농업비점 최적관리기법(BMPs) 보급사업 수요조사 안내'
+      p.t2 :: own='2027년 농업비점오염 저감사업 추진에 따른 BMPs 보급사업(물꼬설치,' all='2027년 농업비점오염 저감사업 추진에 따른 BMPs 보급사업(물꼬설치, 완효성비료 보급)'
+
+[LIST] div#notice1c2.cont > div.datalist > ul  items=4
+   li: li.m1 -> 04 2026-12 대지면 12월 1차 이장회의 서류 게시 대지면 12월 2차 이장회의 서류입니다. 새글
+      a href=/01550.web?gcode=3072&idx=584920&amode=view onclick= :: own='' all='04 2026-12 대지면 12월 1차 이장회의 서류 게시 대지면 12월 2차 이장회의 서'
+      span.date :: own='' all='04 2026-12'
+      em.day :: own='04' all='04'
+      em.ym :: own='2026-12' all='2026-12'
+      span.depart :: own='대지면' all='대지면'
+      p.t1 :: own='12월 1차 이장회의 서류 게시' all='12월 1차 이장회의 서류 게시'
+      p.t2 :: own='대지면 12월 2차 이장회의 서류입니다.' all='대지면 12월 2차 이장회의 서류입니다.'
+      i.ic1.new :: own='새글' all='새글'
+
+[LIST] div#notice1c3.cont > div.datalist > ul  items=4
+   li: li.m1 -> 30 2026-11 문화예술과 문화누리카드 12월 이벤트 문화누리카드 잔액 0원 인증 시,
+추첨을 통해 80명에게
+교촌치킨 모바일 교환권을 드립니다.
+★ 참여대상 : 경남 문화누리
+      a href=/01538.web?gcode=1018&idx=584818&amode=view onclick= :: own='' all='30 2026-11 문화예술과 문화누리카드 12월 이벤트 문화누리카드 잔액 0원 인증 시,'
+      span.date :: own='' all='30 2026-11'
+      em.day :: own='30' all='30'
+      em.ym :: own='2026-11' all='2026-11'
+      span.depart :: own='문화예술과' all='문화예술과'
+      p.t1 :: own='문화누리카드 12월 이벤트' all='문화누리카드 12월 이벤트'
+      p.t2 :: own='문화누리카드 잔액 0원 인증 시,\n추첨을 통해 80명에게\n교촌치킨 모바일' all='문화누리카드 잔액 0원 인증 시,\n추첨을 통해 80명에게\n교촌치킨 모바일 교환권을 드립니다'
+
+[LIST] div#notice1c4.cont > div.datalist > ul  items=4
+   li: li.m1 -> 04 2026-12 행정과 주간행사계획(12.7) 창녕군 주간행사 일정을 게시하오니 참고하시기 바라며, 행사 일정은 수정 또는 변경될 수 있습니다. 새글
+      a href=/01551.web?gcode=1117&idx=584918&amode=view onclick= :: own='' all='04 2026-12 행정과 주간행사계획(12.7) 창녕군 주간행사 일정을 게시하오니 참고하'
+      span.date :: own='' all='04 2026-12'
+      em.day :: own='04' all='04'
+      em.ym :: own='2026-12' all='2026-12'
+      span.depart :: own='행정과' all='행정과'
+      p.t1 :: own='주간행사계획(12.7)' all='주간행사계획(12.7)'
+      p.t2 :: own='창녕군 주간행사 일정을 게시하오니 참고하시기 바라며, 행사 일정은 수정 ' all='창녕군 주간행사 일정을 게시하오니 참고하시기 바라며, 행사 일정은 수정 또는 변경될 수 있'
+      i.ic1.new :: own='새글' all='새글'
+
+[LIST] div#notice2c1.cont > div.datalist > ul  items=4
+   li: li.m1 -> 미래전략추진단 2026년 창녕군 버킷리스트 우수 체험후기 공모전 선정작 발표 2026-12-04
+      a href=/01553.web?amode=view&not_ancmt_mgt_no=49294 onclick= :: own='' all='미래전략추진단 2026년 창녕군 버킷리스트 우수 체험후기 공모전 선정작 발표 2026-12'
+      span.depart :: own='' all='미래전략추진단'
+      em :: own='미래전략추진단' all='미래전략추진단'
+      span.t1 :: own='2026년 창녕군 버킷리스트 우수 체험후기 공모전 선정작 발표' all='2026년 창녕군 버킷리스트 우수 체험후기 공모전 선정작 발표'
+      span.date :: own='2026-12-04' all='2026-12-04'
+
+[LIST] div#notice2c3.cont > div.datalist > ul  items=4
+   li: li.m1 -> 의회사무과 2026년 제1회 창녕군의회 한시임기제공무원 서류전형 합격자 및 면접시험 공고 2026-12-04
+      a href=/01566.web?amode=view&not_ancmt_mgt_no=49300 onclick= :: own='' all='의회사무과 2026년 제1회 창녕군의회 한시임기제공무원 서류전형 합격자 및 면접시험 공고 '
+      span.depart :: own='' all='의회사무과'
+      em :: own='의회사무과' all='의회사무과'
+      span.t1 :: own='2026년 제1회 창녕군의회 한시임기제공무원 서류전형 합격자 및 면접시험' all='2026년 제1회 창녕군의회 한시임기제공무원 서류전형 합격자 및 면접시험 공고'
+      span.date :: own='2026-12-04' all='2026-12-04'
+
+[LIST] div#notice2c4.cont > div.datalist > ul  items=4
+   li: li -> 창녕군시설관리공단 화왕산군립공원 기간제근로자 공개채용 공고 2026-12-04
+      a href=/01567.web?gcode=1019&idx=584891&amode=view onclick= :: own='' all='창녕군시설관리공단 화왕산군립공원 기간제근로자 공개채용 공고 2026-12-04'
+      span.depart :: own='' all='창녕군시설관리공단'
+      em :: own='창녕군시설관리공단' all='창녕군시설관리공단'
+      span.t1 :: own='화왕산군립공원 기간제근로자 공개채용 공고' all='화왕산군립공원 기간제근로자 공개채용 공고'
+      span.date :: own='2026-12-04' all='2026-12-04'
+
+[PAGING] /00347.web?cpage=1&userHigh=5410032&stype=userName&sstring=
+[DATES] sample: ['2026. 6. 30', '2026-12-05', '2026-11-26', '2026-11-19', '2026-11-19']
+
+[ANCHORS] most common link paths
+   x16 div#store1 > div.datalist > div.item > a  href=https://www.cng.go.kr/store/02636/02637.web?amode=view&idx=357  text='기타 78도씨 055-530-3010'
+      row? div.item :: '기타 78도씨 055-530-3010'
+   x7 div.datalist > ul > li.m1 > a  href=/01549.web?gcode=3138&idx=584484&amode=view  text='18 2026-11 환경위생과 2027년 농업비점 최적관리기법(BMPs)'
+      row? li.m1 :: '18 2026-11 환경위생과 2027년 농업비점 최적관리기법(BMPs) 보급사업 수요조사 안내 2027년 농업비점오염 저감사업 추진에 따른 BMPs 보급사업(물꼬설치, 완효성비료 보급)을 추진함에 따라\n아래와 같이'
+   x6 div.datalist > ul > li.m2 > a  href=/01549.web?gcode=1001&idx=584361&amode=view  text='기술지원과 토마토갈색주름과실바이러스(ToBRFV) 피해 예방 및 초기 대'
+      row? li.m2 :: '기술지원과 토마토갈색주름과실바이러스(ToBRFV) 피해 예방 및 초기 대응 가이드'
+   x6 div.datalist > ul > li.m3 > a  href=/01549.web?gcode=1001&idx=582019&amode=view  text='행복나눔과 2026년 먹거리 기본보장 「그냥드림 사업」 안내'
+      row? li.m3 :: '행복나눔과 2026년 먹거리 기본보장 「그냥드림 사업」 안내'
+
+[LINKS] board candidates (47)
+   '소식' -> https://www.cng.go.kr/news.web
+   '창녕소식' -> https://www.cng.go.kr/03516/01549/01549.web
+   '고시공고' -> https://www.cng.go.kr/03517/01553/01553.web
+   '채용정보' -> https://www.cng.go.kr/03518/01566/01566.web
+   '맞춤 정책 알림문자 설정' -> https://www.cng.go.kr/02296.web
+   '적극행정알림' -> https://www.cng.go.kr/00001/00084/00126.web
+   '자유게시판' -> https://www.cng.go.kr/00001/00075/00087.web
+   '홍보게시판' -> https://www.cng.go.kr/00001/00075/00088.web
+   '입찰공고' -> https://www.cng.go.kr/00002/00140/00266.web
+   '계약 관련 공지 및 서식' -> https://www.cng.go.kr/00002/00140/00288.web
+   '공지사항' -> https://www.cng.go.kr/03242/00418/00437.web
+   '공지사항' -> https://www.cng.go.kr/03242/00419/00446.web
+   '공지사항' -> https://www.cng.go.kr/03242/00420/00456.web
+   '공지사항' -> https://www.cng.go.kr/03242/00421/00465.web
+   '공지사항' -> https://www.cng.go.kr/03242/00422/00474.web
+   '공지사항' -> https://www.cng.go.kr/03242/00423/00484.web
+   '공지사항' -> https://www.cng.go.kr/03242/00424/00494.web
+   '공지사항' -> https://www.cng.go.kr/03242/00425/00503.web
+   '공지사항' -> https://www.cng.go.kr/03242/00426/00512.web
+   '공지사항' -> https://www.cng.go.kr/03242/00427/00521.web
+   '공지사항' -> https://www.cng.go.kr/03242/00428/00530.web
+   '공지사항' -> https://www.cng.go.kr/03242/00429/00539.web
+   '공지사항' -> https://www.cng.go.kr/03242/00430/00548.web
+   '공지사항' -> https://www.cng.go.kr/03242/00431/00557.web
+   '채용' -> https://www.cng.go.kr/search/searchresult.web?sstring=채용&type=TOTAL
+   '구인' -> https://www.cng.go.kr/search/searchresult.web?sstring=구인&type=TOTAL
+   '공지사항 더보기' -> https://www.cng.go.kr/01549.web
+   '읍면소식 더보기' -> https://www.cng.go.kr/01550.web
+   '행복나눔과 2026년 12월 창녕군장애인종합복지관 정보' -> https://www.cng.go.kr/01538.web?gcode=1018&idx=584664&amode=view
+   '타기관소식 더보기' -> https://www.cng.go.kr/01538.web
+   '축산과 아프리카돼지열병(ASF)관련 방역기준 변경 공고' -> https://www.cng.go.kr/01553.web?amode=view&not_ancmt_mgt_no=49291
+   '안전치수과 입찰공고-부곡 노리양수장 펌프 교체공사 20' -> https://www.cng.go.kr/01553.web?amode=view&not_ancmt_mgt_no=49288
+   '고시/공고 더보기' -> https://www.cng.go.kr/01553.web
+   '의회사무과 2026년 제1회 창녕군의회 한시임기제공무원' -> https://www.cng.go.kr/01566.web?amode=view&not_ancmt_mgt_no=49300
+   '문화예술과 2026년 동절기 창녕문화예술회관 환경정비 ' -> https://www.cng.go.kr/01566.web?amode=view&not_ancmt_mgt_no=49297
+   '재무과 청사 환경정비 기간제근로자 최종합격자 공고 20' -> https://www.cng.go.kr/01566.web?amode=view&not_ancmt_mgt_no=49296
+   '보건정책과 2027년도 보건소 환경(청소)관리 기간제근' -> https://www.cng.go.kr/01566.web?amode=view&not_ancmt_mgt_no=49295
+   '채용안내 더보기' -> https://www.cng.go.kr/01566.web
+   '창녕군시설관리공단 화왕산군립공원 기간제근로자 공개채용 ' -> https://www.cng.go.kr/01567.web?gcode=1019&idx=584891&amode=view
+   '노인여성아동과 2026년 창녕군가족센터 기간제(공동육아' -> https://www.cng.go.kr/01567.web?gcode=1019&idx=584885&amode=view
+====================================================================================================
+URL: https://www.goseong.go.kr/
+status=200 final=https://www.goseong.go.kr/index.goseong encoding=utf-8 bytes=243375
+title: 경상남도 고성군청
+
+[GREP] 청소년[^<]{0,12}(수련|센터|문화의집|수련원)
+   ...  <li class="menu_deps1"> <a href="/index.goseong?menuCd=DOM_000001811000000000" class=" linkBtn" target="_blank"><span class="isTxt">고성군청소년센터 '온'</span></a> </li> <li class="menu_deps1"> <a href="/index.goseong?menuCd=DOM_000001812000000000" class=" linkBtn" target="_blank"><span class="isTxt">고성군종합사회복지관</span></a> </li> <li class="menu_deps1"> 
+   ...  <li><a href="http://www.gngsw.or.kr/main/main.php" target="_blank" title="새창열림">고성군종합사회복지관</a></li> <li><a href="http://www.gsyon.or.kr" target="_blank" title="새창열림">고성군청소년센터'온'</a></li> <li><a href="http://ago4u.or.kr" target="_blank" title="새창열림">고성군 공무원노동조합</a></li> <li><a href="http://goseongsc.kr" target="_blank" title="새창열림">고성군스포츠산업육성지원 거점센터</a></li> </ul> </div> </li> <li class=""> <div> <a href="#" class="noLink" aria
+   [SCRIPT src] ['/rfc3/user/domain/www.goseong.go.kr.80/0/210.js', '/rfc3/user/domain/www.goseong.go.kr.80/0/211.js', '/rfc3/user/domain/www.goseong.go.kr.80/0/213.js', '/rfc3/user/domain/www.goseong.go.kr.80/0/212.js', '/rfc3/user/domain/www.goseong.go.kr.80/0/279.js', '//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit', 'https://www.googletagmanager.com/gtag/js?id=UA-221898738-1']
+
+[LIST] div.section_inner > div.sec2_left > ul.board_select  items=5
+   li: li.on -> 공지사항 확장됨 건축개발과 2026년 제3회 고성군 건축위원회(건축구조분... 2026-12-04 1. 2026년 제3회 고성군 건축위원회(건축구조분야) 심의 결과 2. 심의기간:
+      a.boardSel_btn.noLink href=/index.goseong?menuCd=DOM_000000102002001000 onclick= attrs={'aria-expanded': 'true'} :: own='' all='공지사항 확장됨'
+      span :: own='공지사항' all='공지사항 확장됨'
+      em.visually-hidden :: own='확장됨' all='확장됨'
+      ul.bs_cntUl :: own='' all='건축개발과 2026년 제3회 고성군 건축위원회(건축구조분... 2026-12-04 1. 2'
+      li.bs_cntLi :: own='공지사항 카운트 :0' all='건축개발과 2026년 제3회 고성군 건축위원회(건축구조분... 2026-12-04 1. 2'
+      a href=/board/view.goseong?boardId=BBS_0000118&menuCd=DOM_000000102002001000&orderBy=REGISTER_DAT onclick= :: own='' all='건축개발과 2026년 제3회 고성군 건축위원회(건축구조분... 2026-12-04 1. 2'
+      p.bs_cate :: own='' all='건축개발과'
+      span.bs_cateName :: own='' all='건축개발과'
+      strong :: own='건축개발과' all='건축개발과'
+      p.bs_title :: own='2026년 제3회 고성군 건축위원회(건축구조분...' all='2026년 제3회 고성군 건축위원회(건축구조분...'
+      p.bs_date :: own='2026-12-04' all='2026-12-04'
+      p.bs_cntWrap :: own='1. 2026년 제3회 고성군 건축위원회(건축구조분야)\xa0심의 결과\xa02.\xa0' all='1. 2026년 제3회 고성군 건축위원회(건축구조분야)\xa0심의 결과\xa02.\xa0심의기간: 2026'
+      li.bs_cntLi :: own='공지사항 카운트 :1' all='고성읍 맥류 늦파종 유의사항 미 보급종 추가 신청 안... 2026-12-04 맥류 파종기'
+      a href=/board/view.goseong?boardId=BBS_0000118&menuCd=DOM_000000102002001000&orderBy=REGISTER_DAT onclick= :: own='' all='고성읍 맥류 늦파종 유의사항 미 보급종 추가 신청 안... 2026-12-04 맥류 파종기'
+
+[LIST] ul.board_select > li.on > ul.bs_cntUl  items=4
+   li: li.bs_cntLi -> 건축개발과 2026년 제3회 고성군 건축위원회(건축구조분... 2026-12-04 1. 2026년 제3회 고성군 건축위원회(건축구조분야) 심의 결과 2. 심의기간: 2026. 11
+      a href=/board/view.goseong?boardId=BBS_0000118&menuCd=DOM_000000102002001000&orderBy=REGISTER_DAT onclick= :: own='' all='건축개발과 2026년 제3회 고성군 건축위원회(건축구조분... 2026-12-04 1. 2'
+      p.bs_cate :: own='' all='건축개발과'
+      span.bs_cateName :: own='' all='건축개발과'
+      strong :: own='건축개발과' all='건축개발과'
+      p.bs_title :: own='2026년 제3회 고성군 건축위원회(건축구조분...' all='2026년 제3회 고성군 건축위원회(건축구조분...'
+      p.bs_date :: own='2026-12-04' all='2026-12-04'
+      p.bs_cntWrap :: own='1. 2026년 제3회 고성군 건축위원회(건축구조분야)\xa0심의 결과\xa02.\xa0' all='1. 2026년 제3회 고성군 건축위원회(건축구조분야)\xa0심의 결과\xa02.\xa0심의기간: 2026'
+
+[LIST] ul.board_select > li > ul.bs_cntUl  items=4
+   li: li.bs_cntLi -> 인구청년추진단 고성군, 겨울철 노후·소규모 숙박시설 대상 합... 2026-12-04 고성군(군수 하학열)은 겨울철 난방기기 및 전열기구 사용 증가로 인한 화재 위험에 대비하고 숙
+      a href=/board/view.goseong?boardId=BBS_0000196&menuCd=DOM_000000102002008000&orderBy=REGISTER_DAT onclick= :: own='' all='인구청년추진단 고성군, 겨울철 노후·소규모 숙박시설 대상 합... 2026-12-04 고성'
+      p.bs_cate :: own='' all='인구청년추진단'
+      span.bs_cateName :: own='인구청년추진단' all='인구청년추진단'
+      p.bs_title :: own='고성군, 겨울철 노후·소규모 숙박시설 대상 합...' all='고성군, 겨울철 노후·소규모 숙박시설 대상 합...'
+      p.bs_date :: own='2026-12-04' all='2026-12-04'
+      p.bs_cntWrap :: own='고성군(군수 하학열)은 겨울철 난방기기 및 전열기구 사용 증가로 인한 화' all='고성군(군수 하학열)은 겨울철 난방기기 및 전열기구 사용 증가로 인한 화재 위험에 대비하고'
+
+[LIST] ul.board_select > li > ul.bs_cntUl  items=4
+   li: li.bs_cntLi -> 구만면 2027년 구만면 재활용품 수거전담반 기간제근... 2026-12-04 2027년 구만면 재활용품 수거전담반 기간제근로자 채용공고 붙임과 같이 공고합니다.
+      a href=/board/view.goseong?boardId=BBS_0000015&menuCd=DOM_000000103001014000&orderBy=REGISTER_DAT onclick= :: own='' all='구만면 2027년 구만면 재활용품 수거전담반 기간제근... 2026-12-04 2027년 '
+      p.bs_cate :: own='' all='구만면'
+      span.bs_cateName :: own='구만면' all='구만면'
+      p.bs_title :: own='2027년 구만면 재활용품 수거전담반 기간제근...' all='2027년 구만면 재활용품 수거전담반 기간제근...'
+      p.bs_date :: own='2026-12-04' all='2026-12-04'
+      p.bs_cntWrap :: own='2027년 구만면 재활용품 수거전담반 기간제근로자 채용공고 붙임과 같이 ' all='2027년 구만면 재활용품 수거전담반 기간제근로자 채용공고 붙임과 같이 공고합니다.'
+
+[LIST] ul.board_select > li > ul.bs_cntUl.town  items=4
+   li: li.bs_cntLi -> 마레 돈카츠 앤 마레 커피 브런치 카페 2026-06-08
+      a.town-box href=/board/view.goseong?boardId=BBS_0000214&menuCd=DOM_000000102014000000&orderBy=REGISTER_DAT onclick= :: own='' all='마레 돈카츠 앤 마레 커피 브런치 카페 2026-06-08'
+      p.bs_title.town :: own='마레 돈카츠 앤 마레 커피 브런치 카페' all='마레 돈카츠 앤 마레 커피 브런치 카페'
+      p.bs_date :: own='2026-06-08' all='2026-06-08'
+
+[LIST] div.linksCnt > div.service_listBox > ul.service_ul  items=3
+   li: li.service_li.on -> 군민 확장됨 조직도 청사안내도 자치법규정보시스템 민원실안내 무인민원발급창구 민원상담/신고 부동산관련사이트 일자리지원센터 주정차단속문자서비스 대형폐기물배출신청
+      a.noLink href=# onclick= attrs={'aria-expanded': 'true'} :: own='군민' all='군민 확장됨'
+      em.visually-hidden :: own='확장됨' all='확장됨'
+      ul.svCnt_ul :: own='' all='조직도 청사안내도 자치법규정보시스템 민원실안내 무인민원발급창구 민원상담/신고 부동산관련사이'
+      li :: own='' all='조직도'
+      a href=/index.goseong?menuCd=DOM_000000106004002000 onclick= :: own='' all='조직도'
+      span :: own='조직도' all='조직도'
+      li :: own='' all='청사안내도'
+      a href=/index.goseong?menuCd=DOM_000000106004001000 onclick= :: own='' all='청사안내도'
+      span :: own='청사안내도' all='청사안내도'
+      li :: own='' all='자치법규정보시스템'
+      a href=https://www.elis.go.kr/locgovalr/locgovClAlrList?ctpvSggCd=48820 onclick= attrs={'target': '_blank'} :: own='' all='자치법규정보시스템'
+      span :: own='자치법규정보시스템' all='자치법규정보시스템'
+      li :: own='' all='민원실안내'
+      a href=/index.goseong?menuCd=DOM_000000101001001000 onclick= :: own='' all='민원실안내'
+
+[PAGING] https://www.goseong.go.kr/board/view.goseong?boardId=BBS_0000118&menuCd=DOM_000000102002001000&orderBy=REGISTER_DATE%20DESC&paging=ok&startP
+[DATES] sample: ['2026-12-04', '2026. 11. 16', '2026-12-04', '2026-12-03', '2026. 12. 8']
+
+[ANCHORS] most common link paths
+   x10 div.bannerInner > div.ftSlide.slideCnt > div.ftSlideCnt > a  href=https://www.osmb.go.kr {'target': '_blank', 'title': '중소기업 옴부즈만 규제애로 신고 홈페이지가 새 창으로 열립니다.'} text='중소기업 옴부즈만 규제애로 신고'
+      row? div.ftSlideCnt :: '중소기업 옴부즈만 규제애로 신고'
+   x8 li > ul.bs_cntUl > li.bs_cntLi > a  href=/board/view.goseong?boardId=BBS_0000196&menuCd=DOM_000000102002008000&orderBy=REGISTER_DAT  text='인구청년추진단 고성군, 겨울철 노후·소규모 숙박시설 대상 합... 202'
+      row? li.bs_cntLi :: '인구청년추진단 고성군, 겨울철 노후·소규모 숙박시설 대상 합... 2026-12-04 고성군(군수 하학열)은 겨울철 난방기기 및 전열기구 사용 증가로 인한 화재 위험에 대비하고 숙박시설 이용객의 안전을 확보하기 위해'
+   x4 li.on > ul.bs_cntUl > li.bs_cntLi > a  href=/board/view.goseong?boardId=BBS_0000118&menuCd=DOM_000000102002001000&orderBy=REGISTER_DAT  text='건축개발과 2026년 제3회 고성군 건축위원회(건축구조분... 2026-'
+      row? li.bs_cntLi :: '건축개발과 2026년 제3회 고성군 건축위원회(건축구조분... 2026-12-04 1. 2026년 제3회 고성군 건축위원회(건축구조분야)\xa0심의 결과\xa02.\xa0심의기간: 2026. 11. 16. ~ 12. 4.\xa03.\xa0심의'
+   x4 li > ul.bs_cntUl.town > li.bs_cntLi > a.town-box  href=/board/view.goseong?boardId=BBS_0000214&menuCd=DOM_000000102014000000&orderBy=REGISTER_DAT  text='마레 돈카츠 앤 마레 커피 브런치 카페 2026-06-08'
+      row? li.bs_cntLi :: '마레 돈카츠 앤 마레 커피 브런치 카페 2026-06-08'
+
+[LINKS] board candidates (19)
+   '공지사항' -> https://www.goseong.go.kr/index.goseong?menuCd=DOM_000000101004001000
+   '알림마당' -> https://www.goseong.go.kr/index.goseong?menuCd=DOM_000000102002000000
+   '통합공지사항' -> https://www.goseong.go.kr/index.goseong?menuCd=DOM_000000102002001000
+   '알림창' -> https://www.goseong.go.kr/index.goseong?menuCd=DOM_000000102002006000
+   '타기관소식' -> https://www.goseong.go.kr/index.goseong?menuCd=DOM_000000102002007000
+   '적극행정 공지사항' -> https://www.goseong.go.kr/index.goseong?menuCd=DOM_000000102008002000
+   '공지사항' -> https://www.goseong.go.kr/index.goseong?menuCd=DOM_000000103006010000
+   '고시공고' -> https://www.goseong.go.kr/index.goseong?menuCd=DOM_000000103001014000
+   '분묘개장공고' -> http://www.goseong.go.kr/welfare/index.goseong?menuCd=DOM_000001805003000000
+   '아동친화도시 공지사항' -> http://www.goseong.go.kr/welfare/index.goseong?menuCd=DOM_000001810002000000
+   '공지사항' -> http://www.goseong.go.kr/welfare/index.goseong?menuCd=DOM_000001816003000000
+   '공지사항' -> http://www.goseong.go.kr/welfare/index.goseong?menuCd=DOM_000001813001000000
+   '삼산면 2027년 노인일자리 및 사회활동 지원사업 신.' -> https://www.goseong.go.kr/board/view.goseong?boardId=BBS_0000118&menuCd=DOM_000000102002001000&orderBy=REGISTER_DATE%20D
+   '구만면 2027년 구만면 재활용품 수거전담반 기간제근.' -> https://www.goseong.go.kr/board/view.goseong?boardId=BBS_0000015&menuCd=DOM_000000103001014000&orderBy=REGISTER_DATE%20D
+   '하이면 주민등록 불일치자 최고 공고 2026-12-04' -> https://www.goseong.go.kr/board/view.goseong?boardId=BBS_0000015&menuCd=DOM_000000103001014000&orderBy=REGISTER_DATE%20D
+   '열린민원과 자동차 종합검사 기간 경과 통지 및 검사명령' -> https://www.goseong.go.kr/board/view.goseong?boardId=BBS_0000015&menuCd=DOM_000000103001014000&orderBy=REGISTER_DATE%20D
+   '열린민원과 건설기계 정기검사 기간 경과 통지 반송분 공' -> https://www.goseong.go.kr/board/view.goseong?boardId=BBS_0000015&menuCd=DOM_000000103001014000&orderBy=REGISTER_DATE%20D
+   '드론국비훈련생모집[경남SK드론] 2026-03-23' -> https://www.goseong.go.kr/board/view.goseong?boardId=BBS_0000214&menuCd=DOM_000000102014000000&orderBy=REGISTER_DATE%20D
+   '분묘개장공고' -> https://www.goseong.go.kr/welfare/board/list.goseong?boardId=BBS_0000045&menuCd=DOM_000001805003000000&contentsSid=589&c
+====================================================================================================
+URL: https://www.namhae.go.kr/
+status=200 final=https://www.namhae.go.kr/ encoding=UTF-8 bytes=665268
+title: 남해군청
+
+[GREP] 청소년[^<]{0,12}(수련|센터|문화의집|수련원)
+   (없음)
+   [SCRIPT src] ['/_res/portal/share/js/hammer.min.js', '/_res/portal/share/js/iscroll-min.js', '/_res/portal/share/js/jquery-3.4.1.min.js', '/_res/portal/share/js/jquery.easing.1.3.js', '/_res/portal/share/js/script_base_2026.js', '/_res/portal/share/js/script_scroll1section1.js', '/_res/portal/share/slick/slick.min.js', '/_res/portal/share/js/script_2026.js', '/includejs/sns_share_trackback.js', '/includejs/ua-parser.min.js', '/_res/portal/share/js/main.2026.js', '/common/counter/count.js.jsp?uid=portal&pageCd=RE0109000000']
+
+[PAGING] https://www.namhae.go.kr/modules/publicschedule/list.do?amode=view&sno=11932&pageCd=SM010107000&siteGubun=socialm&cpage=1
+[DATES] sample: ['2026-12-03', '2026-12-02', '2026-12-02', '2026-12-02', '2026-12-01']
+
+[RETRY without noise filter]
+
+[LIST] div.cont > div.d1 > ul  items=6
+   li: li.m1 -> e-편한민원 e-편한민원 편리하고 정확한 민원처리를 위해 최선을 다하겠습니다. 민원편의제도 민원1회 방문처리제 민원후견인제도 어디서나 민원제도 사전심사청구 복합민원 대상 민원 야간
+      a href=/portal/Index.do?c=WW0101090000 onclick= :: own='' all='e-편한민원'
+      span.t1 :: own='e-편한민원' all='e-편한민원'
+      div.d2 :: own='' all='e-편한민원 편리하고 정확한 민원처리를 위해 최선을 다하겠습니다. 민원편의제도 민원1회 방'
+      div.hg1 :: own='1차제목, 부제목 추가' all='e-편한민원 편리하고 정확한 민원처리를 위해 최선을 다하겠습니다.'
+      strong.h1 :: own='e-편한민원' all='e-편한민원'
+      p.h2 :: own='편리하고 정확한 민원처리를 위해' all='편리하고 정확한 민원처리를 위해 최선을 다하겠습니다.'
+      span.dpib :: own='최선을 다하겠습니다.' all='최선을 다하겠습니다.'
+      ul :: own='' all='민원편의제도 민원1회 방문처리제 민원후견인제도 어디서나 민원제도 사전심사청구 복합민원 대상'
+      li.mm3 :: own='' all='민원편의제도 민원1회 방문처리제 민원후견인제도 어디서나 민원제도 사전심사청구 복합민원 대상'
+      a href=/portal/Index.do?c=WW0101090000 onclick= :: own='' all='민원편의제도'
+      span.t1 :: own='민원편의제도' all='민원편의제도'
+      div.d3 :: own='' all='민원1회 방문처리제 민원후견인제도 어디서나 민원제도 사전심사청구 복합민원 대상 민원 야간민'
+      ul :: own='' all='민원1회 방문처리제 민원후견인제도 어디서나 민원제도 사전심사청구 복합민원 대상 민원 야간민'
+      li.m4 :: own='' all='민원1회 방문처리제'
+
+[LIST] li.m1 > div.d2 > ul  items=5
+   li: li.mm3 -> 민원편의제도 민원1회 방문처리제 민원후견인제도 어디서나 민원제도 사전심사청구 복합민원 대상 민원 야간민원실 사전예약제 민원전용시설 폐업신고 원스톱 서비스 민원착오보상 지급
+      a href=/portal/Index.do?c=WW0101090000 onclick= :: own='' all='민원편의제도'
+      span.t1 :: own='민원편의제도' all='민원편의제도'
+      div.d3 :: own='' all='민원1회 방문처리제 민원후견인제도 어디서나 민원제도 사전심사청구 복합민원 대상 민원 야간민'
+      ul :: own='' all='민원1회 방문처리제 민원후견인제도 어디서나 민원제도 사전심사청구 복합민원 대상 민원 야간민'
+      li.m4 :: own='' all='민원1회 방문처리제'
+      a href=/portal/Index.do?c=WW0101090000 onclick= :: own='민원1회 방문처리제' all='민원1회 방문처리제'
+      li.m5 :: own='' all='민원후견인제도'
+      a href=/portal/Index.do?c=WW0101700000 onclick= :: own='민원후견인제도' all='민원후견인제도'
+      li.m6 :: own='' all='어디서나 민원제도'
+      a href=/portal/Index.do?c=WW0101200000 onclick= :: own='어디서나 민원제도' all='어디서나 민원제도'
+      li.m7 :: own='' all='사전심사청구'
+      a href=/portal/Index.do?c=WW0101300000 onclick= :: own='사전심사청구' all='사전심사청구'
+      li.m8 :: own='' all='복합민원 대상 민원'
+      a href=/portal/Index.do?c=WW0101080000 onclick= :: own='복합민원 대상 민원' all='복합민원 대상 민원'
+
+[LIST] li.mm3 > div.d3 > ul  items=9
+   li: li.m4 -> 민원1회 방문처리제
+      a href=/portal/Index.do?c=WW0101090000 onclick= :: own='민원1회 방문처리제' all='민원1회 방문처리제'
+
+[LIST] li.m2 > div.d2 > ul  items=4
+   li: li.mm87 -> 참여마당 국민제안 군민 톡톡 칭찬합니다 사고팔고 구인/구직 설문조사 누리집 의견함 맞춤형 알림서비스 군민행복법률상담 모집신청접수
+      a href=/portal/Index.do?c=WW0201070000 onclick= :: own='' all='참여마당'
+      span.t1 :: own='참여마당' all='참여마당'
+      div.d3 :: own='' all='국민제안 군민 톡톡 칭찬합니다 사고팔고 구인/구직 설문조사 누리집 의견함 맞춤형 알림서비스'
+      ul :: own='' all='국민제안 군민 톡톡 칭찬합니다 사고팔고 구인/구직 설문조사 누리집 의견함 맞춤형 알림서비스'
+      li.m88 :: own='' all='국민제안'
+      a href=/portal/Index.do?c=WW0201070000 onclick= :: own='국민제안' all='국민제안'
+      li.m89 :: own='' all='군민 톡톡'
+      a href=/portal/Index.do?c=WW0203000000 onclick= :: own='군민 톡톡' all='군민 톡톡'
+      li.m90 :: own='' all='칭찬합니다'
+      a href=/portal/Index.do?c=WW0201050000 onclick= :: own='칭찬합니다' all='칭찬합니다'
+      li.m91 :: own='' all='사고팔고'
+      a href=/portal/Index.do?c=WW0201800000 onclick= :: own='사고팔고' all='사고팔고'
+      li.m98 :: own='' all='구인/구직'
+      a href=/portal/Index.do?c=WW0201110100 onclick= :: own='구인/구직' all='구인/구직'
+
+[LIST] li.m3 > div.d2 > ul  items=8
+   li: li.mm127 -> 정보공개 안내 정보공개 바로알기 정보공개청구 사전정보 공표 비공개 대상정보 세부기준 주요사업 평가 결과 주요 정책회의 결과 정보공개심의회 회의결과 위원회 심의 결과 공문서 검색 용
+      a href=/portal/Index.do?c=WW0301010000 onclick= :: own='' all='정보공개 안내'
+      span.t1 :: own='정보공개 안내' all='정보공개 안내'
+      div.d3 :: own='' all='정보공개 바로알기 정보공개청구 사전정보 공표 비공개 대상정보 세부기준 주요사업 평가 결과 '
+      ul :: own='' all='정보공개 바로알기 정보공개청구 사전정보 공표 비공개 대상정보 세부기준 주요사업 평가 결과 '
+      li.m128 :: own='' all='정보공개 바로알기'
+      a href=/portal/Index.do?c=WW0301010200 onclick= :: own='정보공개 바로알기' all='정보공개 바로알기'
+      li.m131 :: own='' all='정보공개청구'
+      a href=https://www.open.go.kr/com/login/memberLogin.do onclick= attrs={'target': '_blank'} :: own='정보공개청구' all='정보공개청구'
+      li.m132 :: own='' all='사전정보 공표'
+      a href=/portal/Index.do?c=WW0301021000 onclick= :: own='사전정보 공표' all='사전정보 공표'
+      li.m136 :: own='' all='비공개 대상정보 세부기준'
+      a href=/portal/Index.do?c=WW0301090000 onclick= :: own='비공개 대상정보 세부기준' all='비공개 대상정보 세부기준'
+      li.m137 :: own='' all='주요사업 평가 결과'
+      a href=/portal/Index.do?c=WW0301200000 onclick= :: own='주요사업 평가 결과' all='주요사업 평가 결과'
+
+[LIST] li.mm127 > div.d3 > ul  items=13
+   li: li.m128 -> 정보공개 바로알기
+      a href=/portal/Index.do?c=WW0301010200 onclick= :: own='정보공개 바로알기' all='정보공개 바로알기'
+
+[LIST] li.m4 > div.d2 > ul  items=7
+   li: li.mm336 -> 비전 및 군정시책 비전과 전략 올해 주요사업 지난 군정성과
+      a href=/portal/Index.do?c=WW0401010000 onclick= :: own='' all='비전 및 군정시책'
+      span.t1 :: own='비전 및 군정시책' all='비전 및 군정시책'
+      div.d3 :: own='' all='비전과 전략 올해 주요사업 지난 군정성과'
+      ul :: own='' all='비전과 전략 올해 주요사업 지난 군정성과'
+      li.m337 :: own='' all='비전과 전략'
+      a href=/portal/Index.do?c=WW0401010000 onclick= :: own='비전과 전략' all='비전과 전략'
+      li.m338 :: own='' all='올해 주요사업'
+      a href=/portal/Index.do?c=WW0401020000 onclick= :: own='올해 주요사업' all='올해 주요사업'
+      li.m339 :: own='' all='지난 군정성과'
+      a href=/portal/Index.do?c=WW0401030100 onclick= :: own='지난 군정성과' all='지난 군정성과'
+
+[LIST] li.m5 > div.d2 > ul  items=7
+   li: li.mm401 -> 기본현황 연혁 일반현황 지형과 지세 군민의 품성 풍습 교통 산업과 관광
+      a href=/portal/Index.do?c=WW0501010000 onclick= :: own='' all='기본현황'
+      span.t1 :: own='기본현황' all='기본현황'
+      div.d3 :: own='' all='연혁 일반현황 지형과 지세 군민의 품성 풍습 교통 산업과 관광'
+      ul :: own='' all='연혁 일반현황 지형과 지세 군민의 품성 풍습 교통 산업과 관광'
+      li.m402 :: own='' all='연혁'
+      a href=/portal/Index.do?c=WW0501010000 onclick= :: own='연혁' all='연혁'
+      li.m403 :: own='' all='일반현황'
+      a href=/portal/Index.do?c=WW0501020000 onclick= :: own='일반현황' all='일반현황'
+      li.m404 :: own='' all='지형과 지세'
+      a href=/portal/Index.do?c=WW0501030000 onclick= :: own='지형과 지세' all='지형과 지세'
+      li.m405 :: own='' all='군민의 품성'
+      a href=/portal/Index.do?c=WW0501040000 onclick= :: own='군민의 품성' all='군민의 품성'
+      li.m406 :: own='' all='풍습'
+      a href=/portal/Index.do?c=WW0501050000 onclick= :: own='풍습' all='풍습'
+
+[LIST] li.mm476 > div.d3 > ul  items=23
+   li: li.m477 -> 기획조정실
+      a href=/portal/Index.do?c=WW0510020100 onclick= :: own='기획조정실' all='기획조정실'
+
+[LIST] div#banner1 > div.mView > ul.mCont  items=11
+   li: li.mContC -> 1331 인권상담전화
+      a href=https://www.humanrights.go.kr/base/main/view onclick= attrs={'target': '_blank'} :: own='' all='1331 인권상담전화'
+      span.t1 :: own='1331 인권상담전화' all='1331 인권상담전화'
+
+[LIST] div#familysite1g4c.familysite1g1c > div.familysite1g1box > ul  items=13
+   li: li -> 남해군 의회
+      a href=https://council.namhae.go.kr/source/korean/main/main.html onclick= attrs={'target': '_blank'} :: own='남해군 의회' all='남해군 의회'
+
+[LIST] div#familysite1g4c.familysite1g1c > div.familysite1g1box > ul  items=10
+   li: li -> 지역사회보장협의체
+      a href=http://cafe.naver.com/nhwelfare onclick= attrs={'target': '_blank'} :: own='지역사회보장협의체' all='지역사회보장협의체'
+
+[PAGING] https://www.namhae.go.kr/modules/publicschedule/list.do?amode=view&sno=11932&pageCd=SM010107000&siteGubun=socialm&cpage=1
+[DATES] sample: ['2026-12-03', '2026-12-02', '2026-12-02', '2026-12-02', '2026-12-01']
+
+[ANCHORS] most common link paths
+   x27 div#notice1c3.cont > div.datalist > div.item > a  href=/modules/life/edu.do?amode=view&idx=1242&splace=FA0004&pageCd=RE0105000000&siteGubun=reser {'target': '_blank', 'rel': "['noopener']", 'title': '새 창'} text='군민정보화교육장 미리캔버스로 연하장 만들기 교육기간 :\n\t\t\t\t\t\t\t\t\t'
+      row? div.item :: '군민정보화교육장 미리캔버스로 연하장 만들기 교육기간 :\n\t\t\t\t\t\t\t\t\t  26-12-22 ~ 26-12-24 모집인원 : 10 모집기간 :\n\n\t\t\t\t\t\t\t\t  26-11-25 ~ 26-12-21'
+   x10 div#notice1c2.cont > div.datalist > div.item > a  href=/modules/saeol/gosi.do?pageCd=SM010110000&scd=01&amode=_view&not_ancmt_mgt_no=37458  text='주민행복과 남해시니어클럽 위탁운영법인 선정 결과 공고 남해시니어클럽 위탁'
+      row? div.item :: '주민행복과 남해시니어클럽 위탁운영법인 선정 결과 공고 남해시니어클럽 위탁운영법인 선정 결과 공고 2026-12-04'
+   x10 div#notice1c5.cont > div.datalist > div.item > a  href=/modules/saeol/gosi.do?pageCd=SM010120000&scd=02&amode=_view&not_ancmt_mgt_no=37457  text='행정과 남해군청 구내식당 조리원 기간제근로자 채용 공고 남해군청 구내식당'
+      row? div.item :: '행정과 남해군청 구내식당 조리원 기간제근로자 채용 공고 남해군청 구내식당 조리원 기간제근로자 채용 공고 2026-12-04'
+   x6 div#notice1c1.cont > div.datalist > div.item > a  href=/socialm/board/View.do?pageCd=SM010101000&gcode=1131&idx=280347  text='도시건축과 🎄✨ 창생플랫폼에 크리스마스가 찾아오고 있어요! ✨🎄 어느덧 '
+      row? div.item :: '도시건축과 🎄✨ 창생플랫폼에 크리스마스가 찾아오고 있어요! ✨🎄 어느덧 다가온 12월, 크리스마스 시즌! ????\n\n남해군도시재생지원센터에서는 크리스마스를 맞아 창생플랫폼을 따뜻하고 특별한 공간으로 꾸미고 있습니다.'
+
+[LINKS] board candidates (63)
+   '구인/구직' -> https://www.namhae.go.kr/portal/Index.do?c=WW0201110100
+   '맞춤형 알림서비스' -> https://www.namhae.go.kr/portal/Index.do?c=WW0317000000
+   '모집신청접수' -> https://www.namhae.go.kr/portal/Index.do?c=WW0210020100
+   '입찰공고' -> https://www.namhae.go.kr/portal/Index.do?c=WW0309071000
+   '적극행정 알림/소식' -> https://www.namhae.go.kr/portal/Index.do?c=WW0407020000
+   '맞춤형알림' -> https://www.namhae.go.kr/modules/noti/app.do?&pageCd=WW0317000000&siteGubun=portal
+   '구인구직' -> https://www.namhae.go.kr/search/totalSearch.do?pageCd=WW0900000000&siteGubun=&section=all&asection=all&keyword=%EA%B5%AC
+   '모집신청 더보기' -> https://www.namhae.go.kr/modules/online/apply/app.do?pageCd=WW0210020100&siteGubun=portal
+   '수산자원과 양식장 어선사용승인 알림(남해양식 제446호' -> https://www.namhae.go.kr/socialm/board/View.do?pageCd=SM010101000&gcode=1131&idx=280316
+   '주민행복과 [남해군 가족센터 · 공동육아나눔터] 12월' -> https://www.namhae.go.kr/socialm/board/View.do?pageCd=SM010101000&gcode=1131&idx=280308
+   '새소식 더보기' -> https://www.namhae.go.kr/socialm/board/List.do?gcode=1131&pageCd=SM010101000&siteGubun=socialm
+   '주민행복과 남해시니어클럽 위탁운영법인 선정 결과 공고 ' -> https://www.namhae.go.kr/modules/saeol/gosi.do?pageCd=SM010110000&scd=01&amode=_view&not_ancmt_mgt_no=37458
+   '상하수도과 남해군 공공하수도시설 관리대행 성과평가 결과' -> https://www.namhae.go.kr/modules/saeol/gosi.do?pageCd=SM010110000&scd=01&amode=_view&not_ancmt_mgt_no=37456
+   '인구청년정책단 농어촌 기본소득 주민 생활수기 공모전 개' -> https://www.namhae.go.kr/modules/saeol/gosi.do?pageCd=SM010110000&scd=01&amode=_view&not_ancmt_mgt_no=37452
+   '주민행복과 2027년 방학 중 아동식사 지원사업(학교돌' -> https://www.namhae.go.kr/modules/saeol/gosi.do?pageCd=SM010110000&scd=01&amode=_view&not_ancmt_mgt_no=37448
+   '건설교통과 남해군 관내 최고 제한 속도 지정 공고 남해' -> https://www.namhae.go.kr/modules/saeol/gosi.do?pageCd=SM010110000&scd=01&amode=_view&not_ancmt_mgt_no=37445
+   '주민행복과 2027년 남해군 장애인일자리사업 수행기관 ' -> https://www.namhae.go.kr/modules/saeol/gosi.do?pageCd=SM010110000&scd=01&amode=_view&not_ancmt_mgt_no=37444
+   '창선면 무단전출자 직권조치사실 공고 무단전출자 직권조치' -> https://www.namhae.go.kr/modules/saeol/gosi.do?pageCd=SM010110000&scd=01&amode=_view&not_ancmt_mgt_no=37443
+   '환경과 2026년 생활폐기물(대형폐기물 등) 수집?운반' -> https://www.namhae.go.kr/modules/saeol/gosi.do?pageCd=SM010110000&scd=01&amode=_view&not_ancmt_mgt_no=37433
+   '복지정책과 2027년 통합돌봄사업 일상생활돌봄 제공기관' -> https://www.namhae.go.kr/modules/saeol/gosi.do?pageCd=SM010110000&scd=01&amode=_view&not_ancmt_mgt_no=37432
+   '고시공고 더보기' -> https://www.namhae.go.kr/modules/saeol/gosi.do?&pageCd=SM010110000&siteGubun=socialm&scd=01
+   '군민정보화교육장 미리캔버스로 연하장 만들기 교육기간 :' -> https://www.namhae.go.kr/modules/life/edu.do?amode=view&idx=1242&splace=FA0004&pageCd=RE0105000000&siteGubun=reserve
+   '군민정보화교육장 엑셀 함수 알아보기 & 가계부 만들기 ' -> https://www.namhae.go.kr/modules/life/edu.do?amode=view&idx=1241&splace=FA0004&pageCd=RE0105000000&siteGubun=reserve
+   '군민정보화교육장 캡컷을 활용한 AI 영상 만들기 기초 ' -> https://www.namhae.go.kr/modules/life/edu.do?amode=view&idx=1240&splace=FA0004&pageCd=RE0105000000&siteGubun=reserve
+   '화전도서관 아이패드드로잉(초등부/4~6학년) 교육기간 ' -> https://www.namhae.go.kr/modules/life/edu.do?amode=view&idx=1216&splace=FA0002&pageCd=RE0102000000&siteGubun=reserve
+   '화전도서관 키즈필라테스(초등부/1~3학년) 교육기간 :' -> https://www.namhae.go.kr/modules/life/edu.do?amode=view&idx=1215&splace=FA0002&pageCd=RE0102000000&siteGubun=reserve
+   '화전도서관 키즈필라테스(유치부/6~7세) 교육기간 :\n' -> https://www.namhae.go.kr/modules/life/edu.do?amode=view&idx=1214&splace=FA0002&pageCd=RE0102000000&siteGubun=reserve
+   '화전도서관 키즈발레교실(초등부/1~3학년) 교육기간 :' -> https://www.namhae.go.kr/modules/life/edu.do?amode=view&idx=1213&splace=FA0002&pageCd=RE0102000000&siteGubun=reserve
+   '화전도서관 키즈발레교실(유치부/6~7세) 교육기간 :\n' -> https://www.namhae.go.kr/modules/life/edu.do?amode=view&idx=1212&splace=FA0002&pageCd=RE0102000000&siteGubun=reserve
+   '평생학습관 일본어 회화(중급) 교육기간 :\n\t\t\t\t\t\t' -> https://www.namhae.go.kr/modules/life/edu.do?amode=view&idx=1198&splace=FA0010&pageCd=RE0101000000&siteGubun=reserve
+   '평생학습관 일본어 회화(초급) 교육기간 :\n\t\t\t\t\t\t' -> https://www.namhae.go.kr/modules/life/edu.do?amode=view&idx=1197&splace=FA0010&pageCd=RE0101000000&siteGubun=reserve
+   '평생학습관 중국어(초·중급) 교육기간 :\n\t\t\t\t\t\t\t' -> https://www.namhae.go.kr/modules/life/edu.do?amode=view&idx=1196&splace=FA0010&pageCd=RE0101000000&siteGubun=reserve
+   '평생학습관 왕기초중국어 교육기간 :\n\t\t\t\t\t\t\t\t\t ' -> https://www.namhae.go.kr/modules/life/edu.do?amode=view&idx=1195&splace=FA0010&pageCd=RE0101000000&siteGubun=reserve
+   '평생학습관 토닥토닥 시낭송 교육기간 :\n\t\t\t\t\t\t\t\t' -> https://www.namhae.go.kr/modules/life/edu.do?amode=view&idx=1194&splace=FA0010&pageCd=RE0101000000&siteGubun=reserve
+   '평생학습관 통기타(중급) 교육기간 :\n\t\t\t\t\t\t\t\t\t' -> https://www.namhae.go.kr/modules/life/edu.do?amode=view&idx=1193&splace=FA0010&pageCd=RE0101000000&siteGubun=reserve
+   '평생학습관 통기타(초급) 교육기간 :\n\t\t\t\t\t\t\t\t\t' -> https://www.namhae.go.kr/modules/life/edu.do?amode=view&idx=1192&splace=FA0010&pageCd=RE0101000000&siteGubun=reserve
+   '평생학습관 색연필화(야간) 교육기간 :\n\t\t\t\t\t\t\t\t' -> https://www.namhae.go.kr/modules/life/edu.do?amode=view&idx=1191&splace=FA0010&pageCd=RE0101000000&siteGubun=reserve
+   '평생학습관 색연필화(주간) 교육기간 :\n\t\t\t\t\t\t\t\t' -> https://www.namhae.go.kr/modules/life/edu.do?amode=view&idx=1190&splace=FA0010&pageCd=RE0101000000&siteGubun=reserve
+   '평생학습관 캘리그라피(야간) 교육기간 :\n\t\t\t\t\t\t\t' -> https://www.namhae.go.kr/modules/life/edu.do?amode=view&idx=1189&splace=FA0010&pageCd=RE0101000000&siteGubun=reserve
+   '평생학습관 캘리그라피(주간) 교육기간 :\n\t\t\t\t\t\t\t' -> https://www.namhae.go.kr/modules/life/edu.do?amode=view&idx=1188&splace=FA0010&pageCd=RE0101000000&siteGubun=reserve
+====================================================================================================
+URL: https://www.hadong.go.kr/
+status=200 final=https://www.hadong.go.kr/main.web encoding=UTF-8 bytes=183701
+title: 하동군
+
+[GREP] 청소년[^<]{0,12}(수련|센터|문화의집|수련원)
+   ... g1box --> <div class="familysite1g1box"> <ul> <li><a href="http://www.gnw.or.kr/" target="_blank" title="새 창">하동요양원</a></li> <li><a href="http://www.hadongyouth.or.kr/" target="_blank" title="새 창">하동군청소년수련원</a></li> <li><a href="http://www.naqs.go.kr/" target="_blank" title="새 창">농산물품질관리원</a></li> <li><a href="https://vthadong.tistory.com/" target="_blank" title="새 창">하동군자원봉사종합관리</a></li> <li><a href="http://www.weltown.com/" target="_blank" title="새 창">섬진강 사랑의 집</a></li> <!--<li><a href="http://hdspirithealth.hadong.go.kr" target="_blank" title="새 창">하동군 정신보건센터</a></li>--> <!--<li><a href="https:/
+   [SCRIPT src] ['/_res/portal/share/js/iscroll-min.js', '/_res/portal/share/js/jquery-1.12.4.min.js', '/_res/portal/share/js/jquery.easing.1.3.js', '/_res/portal/share/js/script_base.js', '/_res/portal/share/js/script_gesture1.js', '/_res/portal/share/js/script_scroll1section1.js', '/_res/portal/share/js/script_swipe1.js', '/_res/portal/share/slick/slick.min.js', '/_res/portal/share/js/script.js', '/_res/portal/share/js/main.2022.js', '//wcs.naver.net/wcslog.js', 'https://www.googletagmanager.com/gtag/js?id=G-H5LY032K46']
+
+[LIST] div#news1 > div#news1c1.cont > ul  items=3
+   li: li -> 환경보호과 여수 묘도집단에너지사업 환경영향평가서(초안), 기후변화영향평가(초안) 공람 및 주민설명회 개최 알림 「환경영향평가법」 제25조제1항, 같은법 시행령 제36조제1항, 제3
+      a href=/media/00008/00009.web?amode=view&idx=37814000&gcode=1001 onclick= :: own='' all='환경보호과 여수 묘도집단에너지사업 환경영향평가서(초안), 기후변화영향평가(초안) 공람 및 '
+      span.cate :: own='환경보호과' all='환경보호과'
+      strong.h1 :: own='여수 묘도집단에너지사업 환경영향평가서(초안), 기후변화영향평가(초안) 공' all='여수 묘도집단에너지사업 환경영향평가서(초안), 기후변화영향평가(초안) 공람 및 주민설명회 '
+      span.t1 :: own='「환경영향평가법」 제25조제1항, 같은법 시행령 제36조제1항, 제37조' all='「환경영향평가법」 제25조제1항, 같은법 시행령 제36조제1항, 제37조제1항, 제39조,'
+      span.t2 :: own='2026-12-03' all='2026-12-03'
+
+[LIST] div#news1 > div#gosi1c1.cont > ul  items=3
+   li: li -> 재정관리과 수의계약 안내 공고[하동군 근로자 공공임대주택 조성사업 철거공사] 수의계약 안내 공고[하동군 근로자 공공임대주택 조성사업 철거공사] 2026-12-04
+      a href=/media/00012.web?amode=view&not_ancmt_mgt_no=45771 onclick= :: own='' all='재정관리과 수의계약 안내 공고[하동군 근로자 공공임대주택 조성사업 철거공사] 수의계약 안내'
+      span.cate :: own='재정관리과' all='재정관리과'
+      strong.h1 :: own='수의계약 안내 공고[하동군 근로자 공공임대주택 조성사업 철거공사]' all='수의계약 안내 공고[하동군 근로자 공공임대주택 조성사업 철거공사]'
+      span.t1 :: own='수의계약 안내 공고[하동군 근로자 공공임대주택 조성사업 철거공사]' all='수의계약 안내 공고[하동군 근로자 공공임대주택 조성사업 철거공사]'
+      span.t2 :: own='2026-12-04' all='2026-12-04'
+
+[LIST] div#news1 > div#bbs1c1.cont > ul  items=3
+   li: li -> 홍보 양보면 새마을, 직접 키운 배추로 ‘사랑의 김장 나눔’ 새마을 회원 등 50여 명 참여… 경로당 33개소와 취약계층 어르신께 전달 하동군 양보면 새마을부녀회와 새마을지도자협의
+      a href=/media/00013/03607.web?amode=view&idx=37814029 onclick= :: own='' all='홍보 양보면 새마을, 직접 키운 배추로 ‘사랑의 김장 나눔’ 새마을 회원 등 50여 명 참'
+      span.cate :: own='홍보' all='홍보'
+      strong.h1 :: own='양보면 새마을, 직접 키운 배추로 ‘사랑의 김장 나눔’' all='양보면 새마을, 직접 키운 배추로 ‘사랑의 김장 나눔’'
+      span.t1 :: own='새마을 회원 등 50여 명 참여… 경로당 33개소와 취약계층 어르신께 전' all='새마을 회원 등 50여 명 참여… 경로당 33개소와 취약계층 어르신께 전달 하동군 양보면 '
+      span.t2 :: own='2026-12-04' all='2026-12-04'
+
+[LIST] div#news1 > div#bbs2c1.cont > ul  items=3
+   li: li -> 지역활력추진단 [관광진흥과] 2027년 최참판댁 기간제근로자 채용 공고 <2027년도 최참판댁 기간제근로자 채용 공고> 1. 채용인원 : 6명(기간제 근로자) 2. 채용분야 : 최
+      a href=/specialty/00224/00412.web?amode=view&idx=37814017 onclick= :: own='' all='지역활력추진단 [관광진흥과] 2027년 최참판댁 기간제근로자 채용 공고 <2027년도 최참'
+      span.cate :: own='지역활력추진단' all='지역활력추진단'
+      strong.h1 :: own='[관광진흥과] 2027년 최참판댁 기간제근로자 채용 공고' all='[관광진흥과] 2027년 최참판댁 기간제근로자 채용 공고'
+      span.t1 :: own='<2027년도 최참판댁 기간제근로자 채용 공고> 1. 채용인원 : 6명(' all='<2027년도 최참판댁 기간제근로자 채용 공고> 1. 채용인원 : 6명(기간제 근로자) 2'
+      span.t2 :: own='2026-12-04' all='2026-12-04'
+[DATES] sample: ['2026-12-03', '2026-12-02', '2026-12-01', '2026-12-04', '2026-12-04']
+
+[ANCHORS] most common link paths
+   x10 div#tour1c1.cont > div.datalist > div.item > a  href=/02639/02644/02669.web  text='하동 제1경 화개장터십리 벚꽃 꽃샘추위가 끝나고 4월로 접어들때쯤이면 화'
+      row? div.item :: '하동 제1경 화개장터십리 벚꽃 꽃샘추위가 끝나고 4월로 접어들때쯤이면 화개에는 그 좋은 벚꽃이 십리에 날려 화사하게 봄... 더보기'
+   x5 div#tour1c2.cont > div.datalist > div.item > a  href=/02640/02649/02755.web?amode=view&idx=1887&  text='숲콕, 휴양림에 살다 숲콕, 휴양림에 살다 온가족이 함께 휴식을 취할 수'
+      row? div.item :: '숲콕, 휴양림에 살다 숲콕, 휴양림에 살다 온가족이 함께 휴식을 취할 수 있는 힐링공간 더보기'
+   x4 div.container > div#menu2 > div.lst > a  href=/02641/02652/02805.web  text='하동축제 모두가 즐기는 축제'
+      row? div.lst :: '하동축제 모두가 즐기는 축제'
+   x3 div#news1c1.cont > ul > li > a  href=/media/00008/00009.web?amode=view&idx=37814000&gcode=1001  text='환경보호과 여수 묘도집단에너지사업 환경영향평가서(초안), 기후변화영향평가'
+      row? li :: '환경보호과 여수 묘도집단에너지사업 환경영향평가서(초안), 기후변화영향평가(초안) 공람 및 주민설명회 개최 알림 「환경영향평가법」 제25조제1항, 같은법 시행령 제36조제1항, 제37조제1항, 제39조, 「기후변화영향'
+
+[LINKS] board candidates (21)
+   '군정소식' -> https://www.hadong.go.kr/media.web
+   '하동소식' -> https://www.hadong.go.kr/media/00008.web
+   '새소식' -> https://www.hadong.go.kr/media/00008/00009.web
+   '공고고시' -> https://www.hadong.go.kr/media/00012.web
+   '민간위탁공고' -> https://www.hadong.go.kr/media/04790.web
+   '하동소식지' -> https://www.hadong.go.kr/media/00020/00917.web
+   '모집신청접수' -> https://www.hadong.go.kr/04606/05442.web
+   '적극행정 알림방' -> https://www.hadong.go.kr/opendata/04643/04645.web
+   '주정차단속 문자알림서비스 가입' -> https://pw.010car.kr/?areaCode=5517
+   '향우소식' -> https://www.hadong.go.kr/intro/05491/05493.web
+   '환경보호과 여수 묘도집단에너지사업 환경영향평가서(초안)' -> https://www.hadong.go.kr/media/00008/00009.web?amode=view&idx=37814000&gcode=1001
+   '주민행복과 2027년 장애인일자리 사업(복지일자리 및 ' -> https://www.hadong.go.kr/media/00008/00009.web?amode=view&idx=37813968&gcode=1001
+   '지역활력추진단 2026년 하동형 청년 주거비 지원사업 ' -> https://www.hadong.go.kr/media/00008/00009.web?amode=view&idx=37813903&gcode=1001
+   '재정관리과 수의계약 안내 공고[하동군 근로자 공공임대주' -> https://www.hadong.go.kr/media/00012.web?amode=view&not_ancmt_mgt_no=45771
+   '투자유치과 하동군 투자유치 기본계획 수립 용역 제안서 ' -> https://www.hadong.go.kr/media/00012.web?amode=view&not_ancmt_mgt_no=45770
+   '가족정책과 2026년 하동군 드림스타트 아동통합사례관리' -> https://www.hadong.go.kr/media/00012.web?amode=view&not_ancmt_mgt_no=45769
+   '지역활력추진단 [관광진흥과] 2027년 최참판댁 기간제' -> https://www.hadong.go.kr/specialty/00224/00412.web?amode=view&idx=37814017
+   '지역활력추진단 [행정과] 하동군 교환실 기간제 근로자 ' -> https://www.hadong.go.kr/specialty/00224/00412.web?amode=view&idx=37814016
+   '지역활력추진단 [청암면] 기간제 근로자 채용공고(202' -> https://www.hadong.go.kr/specialty/00224/00412.web?amode=view&idx=37814015
+   '구인구직' -> https://gyeongnam.work.go.kr/hadong/main.do?regionCd=48850
+   '성범죄자 알림e' -> http://www.sexoffender.go.kr
+====================================================================================================
+URL: https://www.sancheong.go.kr/
+status=200 final=https://www.sancheong.go.kr/www/index.do encoding=UTF-8 bytes=489897
+title: 다시 뛰는 산청
+
+[GREP] 청소년[^<]{0,12}(수련|센터|문화의집|수련원)
+   ... ww.songchol.net" target="_blank" title="새창" rel="noopener noreferrer">겁외사</a></li> <li><a href="/www/contents.do?key=6092" target="_blank" title="새창" rel="noopener noreferrer">산청군청소년수련관</a></li> <li><a href="https://koreaisc.kr" target="_blank" title="새창" rel="noopener noreferrer">한국선비문화연구원</a></li> <li><a href="https://www.mpva.go.kr/scnc/index.do" target="_blank" title="새창" rel="noopener noreferrer">국립산청호국원</a></li> <li><a href="https://cafe.daum.net/sangard" target="_blank" title="새창" rel="noopener noreferrer">산청시민정원사협회</a></li> <li><a href="https://w
+   ...  <li class="depth_item depth4_item"> <a href="/www/contents.do?key=228" target="_self" class="depth_text depth4_text"><span>청소년상담센터</span></a> </li> </ul> </div> </li> <li class="depth_item depth3_item"> <a hr
+   ...  <li class="depth_item depth4_item"> <a href="/www/contents.do?key=6092" target="_self" class="depth_text depth4_text"><span>청소년수련관</span></a> </li> <li class="depth_item depth4_item"> <a href="/www/contents.do?key=6284" target="_self" class="depth_text depth4_text"><span>청소년상담복지센터</span></a> 
+   ...  <li class="depth_item depth4_item"> <a href="/www/contents.do?key=6284" target="_self" class="depth_text depth4_text"><span>청소년상담복지센터</span></a> </li> <li class="depth_item depth4_item"> <a href="/www/contents.do?key=6289" target="_self" class="depth_text depth4_text"><span>학교밖청소년지원센터</span></a> 
+   ...  <li class="depth_item depth4_item"> <a href="/www/contents.do?key=6289" target="_self" class="depth_text depth4_text"><span>학교밖청소년지원센터</span></a> </li> <li class="depth_item depth4_item"> <a href="/www/contents.do?key=6282" target="_self" class="depth_text depth4_text"><span>청소년수련시설</span></a> 
+   ...  <li class="depth_item depth4_item"> <a href="/www/contents.do?key=6282" target="_self" class="depth_text depth4_text"><span>청소년수련시설</span></a> </li> <li class="depth_item depth4_item"> <a href="/www/selectBbsNttList.do?bbsNo=45&key=6283" target="_self" class="depth_text depth4_text"><span>청소년정보마당</span></a> 
+   [SCRIPT src] ['/common/js/jquery-1.12.4.min.js?v=1.0', '/common/js/plugins.js?v=1.0', '/common/js/layout.js?v=1.0', '/site/public/js/common.js?v=1.0', '/site/www/js/main.js?v=1.0', '/site/museum/js/layerpopup.js?v=1.0']
+
+[LIST] section.board.tabs > div.board_wrap > ul.board_list  items=8
+   li: li.board_item.n1.active -> 새소식 새소식 산청박물관 한시적 사전예약제 운영 산청박물관 한시적 사전예약제 운영
+- 운영기간: 2026. 12. 8. ~ 2027. 1. 10.
+- 운영대상: 개인 및 단체 관람
+      div.button_box :: own='' all='새소식'
+      button.board_open.tab_button :: own='새소식' all='새소식'
+      div.board_panel.basic :: own='' all='새소식 산청박물관 한시적 사전예약제 운영 산청박물관 한시적 사전예약제 운영\n- 운영기간: '
+      ul.basic_list :: own='' all='새소식 산청박물관 한시적 사전예약제 운영 산청박물관 한시적 사전예약제 운영\n- 운영기간: '
+      li.basic_item :: own='' all='새소식 산청박물관 한시적 사전예약제 운영 산청박물관 한시적 사전예약제 운영\n- 운영기간: '
+      a.basic_anchor href=./selectBbsNttView.do?key=157&bbsNo=1&nttNo=167735 onclick= :: own='' all='새소식 산청박물관 한시적 사전예약제 운영 산청박물관 한시적 사전예약제 운영\n- 운영기간: '
+      span.basic_tag :: own='새소식' all='새소식'
+      span.basic_subject :: own='산청박물관 한시적 사전예약제 운영' all='산청박물관 한시적 사전예약제 운영'
+      span.basic_content :: own='산청박물관 한시적 사전예약제 운영\n- 운영기간: 2026. 12. 8. ' all='산청박물관 한시적 사전예약제 운영\n- 운영기간: 2026. 12. 8. ~ 2027. 1.'
+      span.basic_date :: own='2026-12-03' all='2026-12-03'
+      li.basic_item :: own='' all='새소식 산청형 농어촌 기본소득 시범사업 착카드 홍보 ◇ 산청형 농어촌 기본소득 시범사업 착'
+      a.basic_anchor href=./selectBbsNttView.do?key=157&bbsNo=1&nttNo=167717 onclick= :: own='' all='새소식 산청형 농어촌 기본소득 시범사업 착카드 홍보 ◇ 산청형 농어촌 기본소득 시범사업 착'
+      span.basic_tag :: own='새소식' all='새소식'
+      span.basic_subject :: own='산청형 농어촌 기본소득 시범사업 착카드 홍보' all='산청형 농어촌 기본소득 시범사업 착카드 홍보'
+
+[LIST] li.board_item.n1.active > div.board_panel.basic > ul.basic_list  items=3
+   li: li.basic_item -> 새소식 산청박물관 한시적 사전예약제 운영 산청박물관 한시적 사전예약제 운영
+- 운영기간: 2026. 12. 8. ~ 2027. 1. 10.
+- 운영대상: 개인 및 단체 관람객
+- 
+      a.basic_anchor href=./selectBbsNttView.do?key=157&bbsNo=1&nttNo=167735 onclick= :: own='' all='새소식 산청박물관 한시적 사전예약제 운영 산청박물관 한시적 사전예약제 운영\n- 운영기간: '
+      span.basic_tag :: own='새소식' all='새소식'
+      span.basic_subject :: own='산청박물관 한시적 사전예약제 운영' all='산청박물관 한시적 사전예약제 운영'
+      span.basic_content :: own='산청박물관 한시적 사전예약제 운영\n- 운영기간: 2026. 12. 8. ' all='산청박물관 한시적 사전예약제 운영\n- 운영기간: 2026. 12. 8. ~ 2027. 1.'
+      span.basic_date :: own='2026-12-03' all='2026-12-03'
+
+[LIST] li.board_item.n2 > div.board_panel.basic > ul.basic_list  items=3
+   li: li.basic_item -> 보도자료 유성문화재단, 산청군향토장학금 1000만원 기탁 유성문화재단, 산청군향토장학금 1000만원 기탁
+-지역 인재 양성에 동참
+
+  산청군은 4일 유성문화재단이 군청을 찾아 향
+      a.basic_anchor href=/news/selectBbsNttView.do?key=1825&bbsNo=115&nttNo=167782 onclick= :: own='' all='보도자료 유성문화재단, 산청군향토장학금 1000만원 기탁 유성문화재단, 산청군향토장학금 1'
+      span.basic_tag :: own='보도자료' all='보도자료'
+      span.basic_subject :: own='유성문화재단, 산청군향토장학금 1000만원 기탁' all='유성문화재단, 산청군향토장학금 1000만원 기탁'
+      span.basic_content :: own='유성문화재단, 산청군향토장학금 1000만원 기탁\n-지역 인재 양성에 동참' all='유성문화재단, 산청군향토장학금 1000만원 기탁\n-지역 인재 양성에 동참\n\n  산청군은 4'
+      span.basic_date :: own='2026-12-04' all='2026-12-04'
+
+[LIST] li.board_item.n3 > div.board_panel.basic > ul.basic_list  items=3
+   li: li.basic_item -> 공고 2027년 문화예술담당 기간제근로자(기산국악당, 문화예술회관) 채용 연장 및 수정 공고 산청군에서 2027년 문화예술담당 기간제근로자를 다음과 같이 공개모집하오니, 많은 지원
+      a.basic_anchor href=./selectBbsNttView.do?key=158&bbsNo=118&nttNo=167789 onclick= :: own='' all='공고 2027년 문화예술담당 기간제근로자(기산국악당, 문화예술회관) 채용 연장 및 수정 공'
+      span.basic_tag :: own='공고' all='공고'
+      span.basic_subject :: own='2027년 문화예술담당 기간제근로자(기산국악당, 문화예술회관) 채용 연장' all='2027년 문화예술담당 기간제근로자(기산국악당, 문화예술회관) 채용 연장 및 수정 공고'
+      span.basic_content :: own='산청군에서 2027년 문화예술담당 기간제근로자를 다음과 같이 공개모집하오' all='산청군에서 2027년 문화예술담당 기간제근로자를 다음과 같이 공개모집하오니, 많은 지원 바'
+      span.basic_date :: own='2026-12-04' all='2026-12-04'
+
+[LIST] li.board_item.n4 > div.board_panel.basic > ul.basic_list  items=3
+   li: li.basic_item -> 채용 2026년 산엔청복지관 관장 채용공고 산청군의 장애인복지 향상과 지역사회 복지증진의 중심이 되어 사람을 잇고 삶을 세우며 촘촘히 누리는 복지산청을 실현하기 위하여 산엔청복지관
+      a.basic_anchor href=./selectBbsNttView.do?key=161&bbsNo=3&nttNo=167609 onclick= :: own='' all='채용 2026년 산엔청복지관 관장 채용공고 산청군의 장애인복지 향상과 지역사회 복지증진의 '
+      span.basic_tag :: own='채용' all='채용'
+      span.basic_subject :: own='2026년 산엔청복지관 관장 채용공고' all='2026년 산엔청복지관 관장 채용공고'
+      span.basic_content :: own='산청군의 장애인복지 향상과 지역사회 복지증진의 중심이 되어 사람을 잇고 ' all='산청군의 장애인복지 향상과 지역사회 복지증진의 중심이 되어 사람을 잇고 삶을 세우며 촘촘히'
+      span.basic_date :: own='2026-12-01' all='2026-12-01'
+
+[LIST] li.board_item.n5 > div.board_panel.basic > ul.basic_list  items=3
+   li: li.basic_item -> 모집 제4기 산청군 청년협의체 위원 공개모집 공고 「산청군 청년 기본 조례」제16조에 따라 산청군 청년 정책의 제안 및
+의견 수렴을 위한 『제4기 산청군 청년협의체』 활동위원을 아
+      a.basic_anchor href=./selectBbsNttView.do?key=162&bbsNo=23&nttNo=167331 onclick= :: own='' all='모집 제4기 산청군 청년협의체 위원 공개모집 공고 「산청군 청년 기본 조례」제16조에 따라'
+      span.basic_tag :: own='모집' all='모집'
+      span.basic_subject :: own='제4기 산청군 청년협의체 위원 공개모집 공고' all='제4기 산청군 청년협의체 위원 공개모집 공고'
+      span.basic_content :: own='「산청군 청년 기본 조례」제16조에 따라 산청군 청년 정책의 제안 및\n의' all='「산청군 청년 기본 조례」제16조에 따라 산청군 청년 정책의 제안 및\n의견 수렴을 위한 『'
+      span.basic_date :: own='2026-11-25' all='2026-11-25'
+
+[LIST] li.board_item.n8 > div.board_panel.basic > ul.basic_list  items=3
+   li: li.basic_item -> 행사 · 공연 [기획공연] 매직 프레젠트 콘서트 안내 눈앞에서 펼쳐지는 마법 같은 순간!
+올 겨울, 소중한 사람과 잊지못할 추억을 만들어보세요 ! 
+2026 산청군문화예술회관 기획
+      a.basic_anchor href=./selectBbsNttView.do?key=5057&bbsNo=251&nttNo=167059 onclick= :: own='' all='행사 · 공연 [기획공연] 매직 프레젠트 콘서트 안내 눈앞에서 펼쳐지는 마법 같은 순간!\n'
+      span.basic_tag :: own='행사·공연' all='행사 · 공연'
+      span.basic_subject :: own='[기획공연] 매직 프레젠트 콘서트 안내' all='[기획공연] 매직 프레젠트 콘서트 안내'
+      span.basic_content :: own='눈앞에서 펼쳐지는 마법 같은 순간!\n올 겨울, 소중한 사람과 잊지못할 추' all='눈앞에서 펼쳐지는 마법 같은 순간!\n올 겨울, 소중한 사람과 잊지못할 추억을 만들어보세요 '
+      span.basic_date :: own='2026-11-19' all='2026-11-19'
+
+[LIST] section.info.tabs.fade > div.info_wrap > ul.info_list  items=3
+   li: li.info_item.n1.active -> 민원정보 내가 원하는 정보를 한눈에 산청군청 민원정보입니다. 민원신청(정부24) 건축민원 자동차등록 여권발급 지적측량 지방세 민원편람 민원서식 이전보기 다음보기
+      button.info_open.tab_button :: own='민원정보' all='민원정보'
+      div.info_panel.basic :: own='' all='내가 원하는 정보를 한눈에 산청군청 민원정보입니다. 민원신청(정부24) 건축민원 자동차등록'
+      div.basic_text :: own='산청군청 민원정보입니다.' all='내가 원하는 정보를 한눈에 산청군청 민원정보입니다.'
+      span :: own='내가 원하는 정보를 한눈에' all='내가 원하는 정보를 한눈에'
+      div.basic_list :: own='' all='민원신청(정부24) 건축민원 자동차등록 여권발급 지적측량 지방세 민원편람 민원서식'
+      div.basic_item.n01 :: own='' all='민원신청(정부24)'
+      a.basic_anchor href=https://www.gov.kr/portal/main onclick= attrs={'target': '_blank', 'rel': "['noopener', 'noreferrer']"} :: own='민원신청(정부24)' all='민원신청(정부24)'
+      div.basic_item.n02 :: own='' all='건축민원'
+      a.basic_anchor href=https://cloud.eais.go.kr onclick= attrs={'target': '_blank', 'rel': "['noopener', 'noreferrer']"} :: own='건축민원' all='건축민원'
+      div.basic_item.n03 :: own='' all='자동차등록'
+      a.basic_anchor href=./sub.do?key=31 onclick= :: own='자동차등록' all='자동차등록'
+      div.basic_item.n04 :: own='' all='여권발급'
+      a.basic_anchor href=./sub.do?key=49 onclick= :: own='여권발급' all='여권발급'
+      div.basic_item.n05 :: own='' all='지적측량'
+
+[LIST] div.wrap > section.tour > ul.tour_list.tabs  items=3
+   li: li.tour_item.tab_item.n1.active -> 산청 9경 제1경 지리산 천왕봉 제2경 대원사 계곡 제3경 황매산 철쭉 제4경 전구형왕릉 제5경 경호강 비경 제6경 남사예담촌 제7경 남명조식유적지 제8경 정취암 조망 제9경 동의
+      button.tour_open.tab_button :: own='9경' all='산청 9경'
+      span :: own='산청' all='산청'
+      div.tour_panel.basic :: own='' all='제1경 지리산 천왕봉 제2경 대원사 계곡 제3경 황매산 철쭉 제4경 전구형왕릉 제5경 경호'
+      div.basic_list :: own='' all='제1경 지리산 천왕봉 제2경 대원사 계곡 제3경 황매산 철쭉 제4경 전구형왕릉 제5경 경호'
+      div.basic_item :: own='' all='제1경 지리산 천왕봉'
+      a.basic_anchor href=/tour/contents.do?key=1939 onclick= attrs={'target': '_blank', 'rel': "['noopener', 'noreferrer']"} :: own='' all='제1경 지리산 천왕봉'
+      span.basic_text :: own='지리산 천왕봉' all='제1경 지리산 천왕봉'
+      em :: own='제1경' all='제1경'
+      div.basic_item :: own='' all='제2경 대원사 계곡'
+      a.basic_anchor href=/tour/contents.do?key=1940 onclick= attrs={'target': '_blank', 'rel': "['noopener', 'noreferrer']"} :: own='' all='제2경 대원사 계곡'
+      span.basic_text :: own='대원사 계곡' all='제2경 대원사 계곡'
+      em :: own='제2경' all='제2경'
+      div.basic_item :: own='' all='제3경 황매산 철쭉'
+      a.basic_anchor href=/tour/contents.do?key=1941 onclick= attrs={'target': '_blank', 'rel': "['noopener', 'noreferrer']"} :: own='' all='제3경 황매산 철쭉'
+
+[PAGING] https://www.sancheong.go.kr/www/selectBbsNttView.do?key=157&bbsNo=1&nttNo=151990&searchCtgry=&searchCnd=SJ&searchKrwd=%EB%B0%94%EA%B0%80%EC%
+[DATES] sample: ['2026. 12. 8', '2027. 1. 10', '2026-12-03', '2026. 12. 7', '2027. 1. 22']
+
+[ANCHORS] most common link paths
+   x18 div.board_panel.basic > ul.basic_list > li.basic_item > a.basic_anchor  href=./selectBbsNttView.do?key=157&bbsNo=1&nttNo=167735  text='새소식 산청박물관 한시적 사전예약제 운영 산청박물관 한시적 사전예약제 운'
+      row? li.basic_item :: '새소식 산청박물관 한시적 사전예약제 운영 산청박물관 한시적 사전예약제 운영\n- 운영기간: 2026. 12. 8. ~ 2027. 1. 10.\n- 운영대상: 개인 및 단체 관람객\n- 운영방법: 전화 사전 예약을 통한 관'
+   x17 div.tour_panel.basic > div.basic_list > div.basic_item > a.basic_anchor  href=/tour/contents.do?key=1939 {'target': '_blank', 'title': '새창', 'rel': "['noopener', 'noreferrer']"} text='제1경 지리산 천왕봉'
+      row? div.basic_item :: '제1경 지리산 천왕봉'
+   x2 section.notice.fade > div.notice_list > div.notice_item > a.notice_anchor  href=https://sancheongtour.kr/ {'target': '_blank', 'title': '새창'} text='2026 산청 반값 플렉스 여행\n산청에서 쓴 여행비, 반값으로 돌아옵니다'
+      row? div.notice_item :: '2026 산청 반값 플렉스 여행\n산청에서 쓴 여행비, 반값으로 돌아옵니다!\n여행도 FLEX! 혜태도 FLEX!\n얼마나 받을 수 있나요?\n청년은 무려70% 일반 관광액은 50%환급!\n※ 최소 인정 관광소비액 10만원 '
+   x1 div.info_panel.basic > div.basic_list > div.basic_item.n01 > a.basic_anchor  href=https://www.gov.kr/portal/main {'target': '_blank', 'title': '새창', 'rel': "['noopener', 'noreferrer']"} text='민원신청(정부24)'
+      row? div.basic_item.n01 :: '민원신청(정부24)'
+
+[LINKS] board candidates (45)
+   '자유게시판' -> https://www.sancheong.go.kr/www/selectBbsNttList.do?bbsNo=13&key=83
+   '소식알림' -> https://www.sancheong.go.kr/www/selectBbsNttList.do?bbsNo=1&key=157
+   '고시/공고' -> https://www.sancheong.go.kr/www/selectBbsNttList.do?bbsNo=118&key=158
+   '알림창' -> https://www.sancheong.go.kr/www/selectPopupZoneItemList.do?key=6360&popupZoneNo=1&searchShowSe=always
+   '채용공고' -> https://www.sancheong.go.kr/www/selectBbsNttList.do?bbsNo=118&key=161&integrDeptCode=&searchBgnde=&searchEndde=&searchCn
+   '이전 채용공고' -> https://www.sancheong.go.kr/www/selectBbsNttList.do?bbsNo=3&key=6890
+   '모집' -> https://www.sancheong.go.kr/www/selectBbsNttList.do?bbsNo=118&key=162&integrDeptCode=&searchBgnde=&searchEndde=&searchCn
+   '알림/소식게시판' -> https://www.sancheong.go.kr/www/selectBbsNttList.do?bbsNo=261&key=5134
+   '입찰공고' -> https://www.g2b.go.kr/link/FIUA006_01/single/?untySrchSeCd=BK+BUK&rowCnt=&instCd=5450000&demaInstNm=&hghrkInstCd=&prcmBs
+   '공지사항' -> https://www.sancheong.go.kr/www/selectBbsNttList.do?bbsNo=1&key=1505&integrDeptCode=1008
+   '공지사항' -> https://www.sancheong.go.kr/www/selectBbsNttList.do?bbsNo=1&key=1517&integrDeptCode=1022
+   '공지사항' -> https://www.sancheong.go.kr/www/selectBbsNttList.do?bbsNo=1&key=1487&integrDeptCode=1005
+   '공지사항' -> https://www.sancheong.go.kr/www/selectBbsNttList.do?bbsNo=1&key=6114&integrDeptCode=2001
+   '공지사항' -> https://www.sancheong.go.kr/www/selectBbsNttList.do?bbsNo=1&key=6123&integrDeptCode=2002
+   '공지사항' -> https://www.sancheong.go.kr/www/selectBbsNttList.do?bbsNo=1&key=6132&integrDeptCode=2003
+   '공지사항' -> https://www.sancheong.go.kr/www/selectBbsNttList.do?bbsNo=1&key=6141&integrDeptCode=2004
+   '공지사항' -> https://www.sancheong.go.kr/www/selectBbsNttList.do?bbsNo=1&key=6150&integrDeptCode=2005
+   '공지사항' -> https://www.sancheong.go.kr/www/selectBbsNttList.do?bbsNo=1&key=6172&integrDeptCode=2006
+   '공지사항' -> https://www.sancheong.go.kr/www/selectBbsNttList.do?bbsNo=1&key=6181&integrDeptCode=2007
+   '공지사항' -> https://www.sancheong.go.kr/www/selectBbsNttList.do?bbsNo=1&key=6190&integrDeptCode=2008
+   '공지사항' -> https://www.sancheong.go.kr/www/selectBbsNttList.do?bbsNo=1&key=6199&integrDeptCode=2009
+   '공지사항' -> https://www.sancheong.go.kr/www/selectBbsNttList.do?bbsNo=1&key=6210&integrDeptCode=2010
+   '공지사항' -> https://www.sancheong.go.kr/www/selectBbsNttList.do?bbsNo=1&key=6223&integrDeptCode=2011
+   '자원봉사자 모집 안내' -> https://www.sancheong.go.kr/www/contents.do?key=6811
+   '자원봉사자 모집 안내' -> https://www.sancheong.go.kr/www/contents.do?key=6803
+   '공지사항' -> https://www.sancheong.go.kr/www/selectBbsNttList.do?bbsNo=311&key=6751
+   '소식지' -> https://www.sancheong.go.kr/www/selectBbsNttList.do?bbsNo=312&key=6752
+   '알림마당' -> https://www.sancheong.go.kr/www/selectBbsNttList.do?bbsNo=98&key=6034
+   '산청군 교육정보 카카오톡 채널 추가\n카캌오톡에서 "산청' -> https://pf.kakao.com/_Lxcbxgb
+   '새소식 산청박물관 한시적 사전예약제 운영 산청박물관 한' -> https://www.sancheong.go.kr/www/selectBbsNttView.do?key=157&bbsNo=1&nttNo=167735
+   '새소식 산청형 농어촌 기본소득 시범사업 착카드 홍보 ◇' -> https://www.sancheong.go.kr/www/selectBbsNttView.do?key=157&bbsNo=1&nttNo=167717
+   '새소식 중산관광지 숲체험시설 동절기 휴장 안내 - 문의' -> https://www.sancheong.go.kr/www/selectBbsNttView.do?key=157&bbsNo=1&nttNo=167659
+   '새소식 더보기' -> https://www.sancheong.go.kr/www/sub.do?key=157
+   '공고 2027년 문화예술담당 기간제근로자(기산국악당, ' -> https://www.sancheong.go.kr/www/selectBbsNttView.do?key=158&bbsNo=118&nttNo=167789
+   '공고 2027년도 산청우정학사 입사생 선발고사 정정공고' -> https://www.sancheong.go.kr/www/selectBbsNttView.do?key=158&bbsNo=118&nttNo=167783
+   '공고 2027년 산청군 청사 청소원(기간제 근로자) 채' -> https://www.sancheong.go.kr/www/selectBbsNttView.do?key=158&bbsNo=118&nttNo=167772
+   '공고 더보기' -> https://www.sancheong.go.kr/www/sub.do?key=158
+   '채용 2026년 산엔청복지관 관장 채용공고 산청군의 장' -> https://www.sancheong.go.kr/www/selectBbsNttView.do?key=161&bbsNo=3&nttNo=167609
+   '채용 2027년 문화예술담당 기간제근로자(기산국악당, ' -> https://www.sancheong.go.kr/www/selectBbsNttView.do?key=161&bbsNo=3&nttNo=167552
+   '채용 2027년 산청군 국가유산 안전경비원(율곡사, 단' -> https://www.sancheong.go.kr/www/selectBbsNttView.do?key=161&bbsNo=3&nttNo=167424
+====================================================================================================
+URL: https://www.hygn.go.kr/
+status=200 final=https://www.hygn.go.kr/ encoding=utf-8 bytes=9774
+title: 함양군 대표누리집
+
+[GREP] 청소년[^<]{0,12}(수련|센터|문화의집|수련원)
+   (없음)
+   [SCRIPT src] ['/_res/portal/share/js/jquery-3.4.1.min.js', 'https://www.googletagmanager.com/gtag/js?id=G-TGGVJQV2VV', '//wcs.naver.net/wcslog.js']
+[DATES] sample: []
+
+[RETRY without noise filter]
+[DATES] sample: []
+
+[ANCHORS] most common link paths
+   x1 div#wrap.init > div.container > div.intro > a  href=https://hytour.kr/ {'target': '_blank', 'title': '새창'} text='웰·컴 함양 반값여행'
+====================================================================================================
+URL: https://www.geochang.go.kr/
+status=200 final=https://www.geochang.go.kr/_res/intro/intro.jsp encoding=utf-8 bytes=4344
+title: 거창군청
+
+[GREP] 청소년[^<]{0,12}(수련|센터|문화의집|수련원)
+   (없음)
+   [SCRIPT src] ['/_res/portal/share/js/jquery-3.4.1.min.js', '/_res/portal/share/js/jquery.easing.1.3.js', '/_res/portal/share/js/script_base.js?ver=20260415', '/_res/portal/share/slick/slick.min.js?ver=20260415', '/_res/portal/share/js/script.js?ver=20260415', 'https://www.googletagmanager.com/gtag/js?id=G-JSNKG42M2Y']
+
+[LIST] div#intro.init > ul.lst  items=5
+   li: li.n1 -> 대표 누리집 군민과 함께하는 새로운 거창
+      a href=/main.web onclick= :: own='' all='대표 누리집 군민과 함께하는 새로운 거창'
+      strong.h1 :: own='대표' all='대표 누리집'
+      em :: own='누리집' all='누리집'
+      span.t1 :: own='군민과 함께하는 새로운 거창' all='군민과 함께하는 새로운 거창'
+[DATES] sample: []
+
+[ANCHORS] most common link paths
+   x1 div#intro.init > ul.lst > li.n1 > a  href=/main.web  text='대표 누리집 군민과 함께하는 새로운 거창'
+      row? li.n1 :: '대표 누리집 군민과 함께하는 새로운 거창'
+   x1 div#intro.init > ul.lst > li.n2 > a  href=/tour.web  text='거창 문화관광 아름다운 청정자연 거창'
+      row? li.n2 :: '거창 문화관광 아름다운 청정자연 거창'
+   x1 div#intro.init > ul.lst > li.n5 > a  href=https://geochangtour.kr/  text='거창한거창 반값치유여행 지역사랑 휴가지원 사업'
+      row? li.n5 :: '거창한거창 반값치유여행 지역사랑 휴가지원 사업'
+   x1 div#intro.init > ul.lst > li.n3 > a  href=/00049/02712.web  text='거창군 예약정보 거창군의 모든 예약을 한 곳에서'
+      row? li.n3 :: '거창군 예약정보 거창군의 모든 예약을 한 곳에서'
+====================================================================================================
+URL: https://www.hc.go.kr/
+status=200 final=https://www.hc.go.kr/_res/portal/intro/intro.jsp encoding=utf-8 bytes=9160
+title: 합천군 인트로
+
+[GREP] 청소년[^<]{0,12}(수련|센터|문화의집|수련원)
+   (없음)
+   [SCRIPT src] ['https://www.googletagmanager.com/gtag/js?id=G-46DJ2M0VRQ']
+[DATES] sample: []
+
+[RETRY without noise filter]
+[DATES] sample: []
+
+[ANCHORS] most common link paths
+   x1 li.list4 > div > div.txt.bg3 > a  href=http://www.hc.go.kr/04923/09234/09353.web {'target': '_blank', 'title': '새 창'} text='기부자 명예의 전당'
+      row? li.list4 :: '고향사랑기부제 영상 바로보기 한눈에 알아보기 온라인 기부하기 기부자 명예의 전당'
