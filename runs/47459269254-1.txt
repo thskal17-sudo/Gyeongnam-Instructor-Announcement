@@ -1,0 +1,61 @@
+====================================================================================================
+URL: https://www.jinju.go.kr/05786/05803.web
+status=200 final=https://www.jinju.go.kr/05786/05803.web encoding=UTF-8 bytes=55387
+title: 공지사항 | 청소년수련관
+
+[RAW HTML] div.list1f1t3i1.default.bbs-skin-default > ul.lst1 > li.li1
+<li class="li1">
+<div class="wrap1">
+<a class="a1" href="?gcode=4103&amp;idx=39623644&amp;amode=view&amp;">
+<span class="f1"><span class="f1p1">
+<img alt="" src="/board/image.do?idx=39623644&amp;fnum=1&amp;s=small&amp;gcode=4103&amp;q="/>
+<span class="f1p1v"></span></span></span>
+<span class="wrap1texts">
+<strong class="t1">
+<em class="em2">[공지]</em>
+									2026년 청소년활동 지도자(자원봉사자) 교육(1차) 안내
+										<img alt="jpg확장자를 가지는 첨부파일 포함" class="vam" src="/scms-static/img/board/default/icon/jpg.png"/>
+<img alt="hwpx확장자를 가지는 첨부파일 포함" class="vam" src="/scms-static/img/board/default/icon/hwpx.png"/>
+</strong>
+<i class="wrap1t3">
+<span class="t3">2026-11-19</span>
+<span class="t3 noprint">
+											청소년수련관
+								</span>
+<span class="t3">조회수 : 71</span>
+</i>
+</span>
+</a>
+</div>
+</li>
+
+[LIST] form#listForm > div.list1f1t3i1.default.bbs-skin-default > ul.lst1  items=10
+   li: li.li1 -> [공지] 2026년 청소년활동 지도자(자원봉사자) 교육(1차) 안내 2026-11-19 청소년수련관 조회수 : 71
+      div.wrap1 :: own='' all='[공지] 2026년 청소년활동 지도자(자원봉사자) 교육(1차) 안내 2026-11-19 청'
+      a.a1 href=?gcode=4103&idx=39623644&amode=view& onclick= :: own='' all='[공지] 2026년 청소년활동 지도자(자원봉사자) 교육(1차) 안내 2026-11-19 청'
+      span.wrap1texts :: own='' all='[공지] 2026년 청소년활동 지도자(자원봉사자) 교육(1차) 안내 2026-11-19 청'
+      strong.t1 :: own='2026년 청소년활동 지도자(자원봉사자) 교육(1차) 안내' all='[공지] 2026년 청소년활동 지도자(자원봉사자) 교육(1차) 안내'
+      em.em2 :: own='[공지]' all='[공지]'
+      i.wrap1t3 :: own='' all='2026-11-19 청소년수련관 조회수 : 71'
+      span.t3 :: own='2026-11-19' all='2026-11-19'
+      span.t3.noprint :: own='청소년수련관' all='청소년수련관'
+      span.t3 :: own='조회수 : 71' all='조회수 : 71'
+
+[PAGING] ?gcode=4103&cpage=2
+[DATES] sample: ['2026-11-19', '2026-11-02', '2026-09-15', '2026-03-03', '2025-06-23']
+
+[ANCHORS] most common link paths
+   x10 ul.lst1 > li.li1 > div.wrap1 > a.a1  href=?gcode=4103&idx=39623644&amode=view&  text='[공지] 2026년 청소년활동 지도자(자원봉사자) 교육(1차) 안내 20'
+      row? div.wrap1 :: '[공지] 2026년 청소년활동 지도자(자원봉사자) 교육(1차) 안내 2026-11-19 청소년수련관 조회수 : 71'
+
+[LINKS] board candidates (10)
+   '공지사항' -> https://www.jinju.go.kr/05786/05803.web
+   '활동소식' -> https://www.jinju.go.kr/05786/05805.web
+   '공지사항' -> https://www.jinju.go.kr/05803.web
+   '[공지] 2026년 청소년활동 지도자(자원봉사자) 교육' -> https://www.jinju.go.kr/05786/05803.web?gcode=4103&idx=39623644&amode=view&
+   '[공지] 2026 청소년수련관 소속동아리 성과발표회 안' -> https://www.jinju.go.kr/05786/05803.web?gcode=4103&idx=39622609&amode=view&
+   '[공지] 청소년수련관 사무실 이전 2026-09-15 ' -> https://www.jinju.go.kr/05786/05803.web?gcode=4103&idx=39619131&amode=view&
+   '[공지] 2026년 학교 ㆍ기관 연계 체험활동 프로그램' -> https://www.jinju.go.kr/05786/05803.web?gcode=4103&idx=39606088&amode=view&
+   '[공지] 청소년수련관 반환(감면)청구서 2025-06-' -> https://www.jinju.go.kr/05786/05803.web?gcode=4103&idx=39586450&amode=view&
+   '[공지] 청소년수련관 야외광장 공사 및 주차 안내 20' -> https://www.jinju.go.kr/05786/05803.web?gcode=4103&idx=39540643&amode=view&
+   '2026 진주시 암벽등반대회 공지사항 2026-11-0' -> https://www.jinju.go.kr/05786/05803.web?gcode=4103&idx=39622769&amode=view&
