@@ -61,6 +61,29 @@ def resolve_link(node, page_url: str, a: dict) -> str | None:
     return urljoin(page_url, value)
 
 
+_MD_RE = re.compile(r"^(\d{1,2})[-./](\d{1,2})$")
+_HM_RE = re.compile(r"^\d{1,2}:\d{2}$")
+
+
+def _short_date(text: str | None, today: date) -> date | None:
+    """그누보드 목록의 짧은 날짜: 'MM-DD'(올해, 앞날이면 작년), 'HH:MM'(오늘).
+
+    통영시청소년문화의집·청소년수련원 게시판(2026-12-05). 다른 칸의 '10-01' 같은 글자를 날짜로
+    오인하지 않게 date_year_optional 을 켠 소스에서 날짜 칸에만 쓴다.
+    """
+    t = (text or "").strip()
+    if _HM_RE.match(t):
+        return today
+    m = _MD_RE.match(t)
+    if not m:
+        return None
+    try:
+        d = date(today.year, int(m.group(1)), int(m.group(2)))
+    except ValueError:
+        return None
+    return d.replace(year=today.year - 1) if d > today else d
+
+
 def _other_region_title(title: str) -> bool:
     from ..classify.rules import OTHER_REGIONS
     from ..normalize import mentions_gyeongnam
@@ -86,7 +109,10 @@ def parse_list_html(html: str, page_url: str, a: dict, cfg, since: date) -> tupl
         posted = None
         if a.get("date_selector"):
             dn = row.css_first(a["date_selector"])
-            posted = parse_date_loose(dn.text(strip=True) if dn is not None else None, a.get("date_formats"))
+            dtext = dn.text(strip=True) if dn is not None else None
+            posted = parse_date_loose(dtext, a.get("date_formats"))
+            if posted is None and a.get("date_year_optional"):
+                posted = _short_date(dtext, date.today())
             if posted and (oldest_on_page is None or posted < oldest_on_page):
                 oldest_on_page = posted
         org = None

@@ -207,3 +207,34 @@ def test_exclude_other_region_titles_on_national_boards():
          "date_selector": "td[aria-label='등록일']", "exclude_other_region_titles": True}
     rows, _ = parse_list_html(html, "https://www.lh.or.kr/l", a, cfg, date(2026, 11, 1))
     assert [r.url[-1] for r in rows] == ["2", "3", "4"]
+
+
+def test_short_dates_on_gnuboard_lists():
+    """그누보드 목록의 'MM-DD'·'HH:MM' 날짜 (통영시청소년문화의집, 2026-12-05)."""
+    from datetime import date
+
+    from gia.collectors.html_list import _short_date
+    today = date(2026, 12, 5)
+    assert _short_date("12-04", today) == date(2026, 12, 4)
+    assert _short_date("15:08", today) == today
+    assert _short_date("12-25", today) == date(2025, 12, 25)  # 앞날이면 작년 글
+    assert _short_date("03-06", today) == date(2026, 3, 6)
+    assert _short_date("조회 11", today) is None and _short_date(None, today) is None
+
+
+def test_date_year_optional_only_when_enabled():
+    from datetime import date
+
+    from gia.collectors.html_list import parse_list_html
+    from tests.conftest import make_source
+
+    html = ('<form id="fboardlist"><table><tbody><tr><td class="td_subject"><div class="bo_tit">'
+            '<a href="/bbs/board.php?bo_table=notice&wr_id=440">외부강사모집</a></div></td>'
+            '<td class="td_datetime">12-04</td></tr></tbody></table></form>')
+    cfg = make_source("ty_yc", "local_public", type="html_list", list_url="https://www.tyyc.or.kr/l")
+    a = {"row_selector": "form#fboardlist tbody tr", "title_selector": "td.td_subject div.bo_tit a",
+         "date_selector": "td.td_datetime"}
+    rows, _ = parse_list_html(html, "https://www.tyyc.or.kr/l", a, cfg, date(2025, 1, 1))
+    assert rows[0].posted_at is None
+    rows, _ = parse_list_html(html, "https://www.tyyc.or.kr/l", dict(a, date_year_optional=True), cfg, date(2025, 1, 1))
+    assert rows[0].posted_at is not None and (rows[0].posted_at.month, rows[0].posted_at.day) == (12, 4)

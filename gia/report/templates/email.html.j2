@@ -1,130 +1,172 @@
 {#
-  본문은 오늘 볼 것만 표로 싣는다(신규·마감임박). 전체 목록과 수집 현황은 첨부 엑셀로
-  보낸다 — 본문에 다 넣으면 길어서 정작 급한 건을 놓친다.
+  강사잇다 데일리 리포트 (울산판 mailer.html_body 와 같은 꼴, 2026-12-06 사용자 요청).
 
-  메일은 웹이 아니다. 지메일은 <link> 웹폰트를 막으므로 Pretendard 는 기기에 깔려
-  있을 때만 잡히고, 아니면 시스템 한글 폰트로 떨어진다. flex·grid 는 아웃룩에서
-  깨지므로 표로 짠다. CSS 는 <style> 블록이 잘려 나가는 클라이언트가 있어 전부 인라인.
+  메일은 웹이 아니다. 지메일·네이버 메일은 웹 글꼴(<link>)을 막아 받는 사람 컴퓨터의 글꼴로
+  보이고, flex·grid 는 아웃룩에서 깨지므로 표로 짠다. <style> 블록이 잘려 나가는 클라이언트가
+  있어 꾸밈은 전부 인라인.
 #}
-{% set F = "'Pretendard Variable',Pretendard,-apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo','Malgun Gothic',system-ui,sans-serif" %}
-{% macro dcell(p) %}
-{% if p|dday %}{{ p|dday }}{% elif p.deadline_type.value == 'until_filled' %}채용시까지{% else %}원문확인{% endif %}
+{% set BRAND = "#173072" %}{% set ACCENT = "#e76310" %}{% set INK = "#191f28" %}
+{% set SUB = "#4e5968" %}{% set BG = "#f2f4f6" %}{% set LINE = "#e5e8eb" %}
+{% set F = "'NanumSquare Neo','NanumSquareNeo','NanumSquare','나눔스퀘어','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" %}
+{% set TD = "padding:9px 6px;border-bottom:1px solid " ~ LINE %}
+{% set TH = "padding:10px 6px;border-bottom:2px solid " ~ BRAND %}
+{% macro section(title, color=BRAND) %}
+<div style="background:{{ color }};color:#ffffff;font-size:15px;font-weight:700;padding:9px 14px;">{{ title }}</div>
 {% endmacro %}
-{% macro table(rows) %}
-<table role="presentation" cellpadding="0" cellspacing="0" border="0" width="100%" style="border-collapse:collapse;margin:0 0 4px;">
-  <tr>
-    {% for h, w in [("마감", "72"), ("분야", "88"), ("기관", "150"), ("제목", "")] %}
-    <th width="{{ w }}" style="background:#1b64da;color:#ffffff;font-size:12px;font-weight:700;text-align:left;padding:9px 10px;border:1px solid #1b64da;white-space:nowrap;">{{ h }}</th>
-    {% endfor %}
-  </tr>
+{% macro title_link(p) %}
+{% if p.primary_url %}<a href="{{ p.primary_url }}" target="_blank" style="color:{{ INK }};text-decoration:none;border-bottom:1px solid #c9d1e6;">{{ p.title }}</a> <span style="color:{{ ACCENT }};font-size:11px;">원문 ↗</span>{% else %}{{ p.title }}{% endif %}
+{% if '판별유보' in p.flags %}<div style="font-size:11px;color:#8b95a1;margin-top:3px;">⚠ 강사 공고인지 확인 필요</div>{% endif %}
+{% endmacro %}
+{% macro due(p) %}
+{% if p.deadline %}{{ p|md }}{% elif p.deadline_type.value == 'until_filled' %}<span style="color:#8b95a1;">채용 시까지</span>{% else %}<span style="color:#8b95a1;">원문 확인</span>{% endif %}
+{% endmacro %}
+{% macro posting_table(rows, empty_text) %}
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="font-size:13px;border-collapse:collapse;">
+  <tr style="color:{{ BRAND }};font-weight:700;"><td style="{{ TH }};">기관</td><td style="{{ TH }};">공고</td>
+    <td style="{{ TH }};white-space:nowrap;">지역</td><td style="{{ TH }};text-align:right;white-space:nowrap;">마감</td></tr>
   {% for p in rows %}
-  {% set hot = p|urgent %}
-  <tr style="background:{{ '#fff0f1' if hot else ('#ffffff' if loop.index is odd else '#f9fafb') }};">
-    <td style="font-size:13px;font-weight:700;color:{{ '#f04452' if hot else '#4e5968' }};padding:10px;border:1px solid #e5e8eb;white-space:nowrap;">{{ dcell(p)|trim }}</td>
-    <td style="font-size:12px;color:#4e5968;padding:10px;border:1px solid #e5e8eb;">{{ p.field|field_name }}</td>
-    <td style="font-size:12px;color:#4e5968;padding:10px;border:1px solid #e5e8eb;">{{ p.org_name }}</td>
-    <td style="font-size:13px;padding:10px;border:1px solid #e5e8eb;line-height:1.45;">
-      <a href="{{ p.primary_url }}" style="color:#1b64da;text-decoration:underline;font-weight:600;">{{ p.title }}</a>
-      {% if p.one_line_summary %}<div style="font-size:12px;color:#8b95a1;margin-top:4px;">{{ p.one_line_summary }}{% if p.pay %} · {{ p.pay }}{% endif %}</div>{% endif %}
-      {% if '판별유보' in p.flags %}<div style="font-size:11px;color:#8b95a1;margin-top:3px;">⚠ 강사 공고 여부 확인 필요</div>{% endif %}
-    </td>
-  </tr>
+  <tr><td style="{{ TD }};color:{{ SUB }};">{{ p.org_name }}</td>
+    <td style="{{ TD }};line-height:1.45;">{{ title_link(p)|trim }}</td>
+    <td style="{{ TD }};white-space:nowrap;">{{ p|place }}</td>
+    <td style="{{ TD }};text-align:right;white-space:nowrap;">{{ due(p)|trim }}</td></tr>
+  {% else %}
+  <tr><td colspan="4" style="{{ TD }};color:{{ SUB }};">{{ empty_text }}</td></tr>
   {% endfor %}
 </table>
 {% endmacro %}
-{% macro heading(text, n) %}
-<div style="font-size:15px;font-weight:700;color:#191f28;letter-spacing:-0.01em;margin:26px 0 10px;">{{ text }} ({{ n }})</div>
-{% endmacro %}
-{% macro empty() %}
-<div style="background:#f2f4f6;border-radius:10px;padding:22px;text-align:center;font-size:13px;color:#8b95a1;">없음</div>
+{% macro bars(title, counts, color, label_width) %}
+{% set top = (counts|map(attribute=1)|max) if counts else 1 %}
+<div style="font-weight:700;color:{{ BRAND }};margin-bottom:6px;">{{ title }}</div>
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0">
+  {% for name, n in counts %}
+  <tr><td style="width:{{ label_width }}px;padding:4px 6px 4px 0;font-size:13px;white-space:nowrap;">{{ name }}</td>
+    <td style="padding:4px 0;"><div style="background:{{ color }};height:14px;width:{{ [((n * 100 / top)|round|int), 3]|max }}%;"></div></td>
+    <td style="width:28px;text-align:right;font-size:13px;">{{ n }}</td></tr>
+  {% endfor %}
+</table>
 {% endmacro %}
 <!DOCTYPE html>
 <html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>경남 강사공고 {{ r.date_str }}</title></head>
-<body style="margin:0;padding:0;background:#f2f4f6;">
-<table role="presentation" cellpadding="0" cellspacing="0" border="0" width="100%" style="background:#f2f4f6;">
-<tr><td align="center" style="padding:20px 10px 36px;">
-<table role="presentation" cellpadding="0" cellspacing="0" border="0" width="820" style="width:100%;max-width:820px;background:#ffffff;border:1px solid #e5e8eb;border-radius:14px;font-family:{{ F }};">
+<link rel="stylesheet" href="https://hangeul.pstatic.net/hangeul_static/css/nanum-square-neo.css">
+<title>경남 강사 공고 데일리 리포트 {{ r.date_str }}</title></head>
+<body style="margin:0;padding:24px 12px;background:{{ BG }};font-family:{{ F }};color:{{ INK }};">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0"
+  style="max-width:680px;margin:0 auto;background:#ffffff;border-top:6px solid {{ ACCENT }};font-family:{{ F }};">
 
-  <tr><td style="padding:26px 26px 0;">
-    <div style="font-size:21px;font-weight:800;letter-spacing:-0.03em;color:#191f28;margin:0 0 8px;">
-      경남 지방 강사 구인공고 {{ r.date_str }}
-    </div>
-    <div style="font-size:13px;color:#4e5968;line-height:1.6;">
-      신규 <b style="color:#191f28;">{{ r.new|length }}건</b> ·
-      마감임박(D-{{ r.closing_days }}) <b style="color:#f04452;">{{ r.closing|length }}건</b> ·
-      진행중 전체 <b style="color:#191f28;">{{ active_total }}건</b>
-      {% if attached %}— 전체 목록은 첨부 엑셀을 확인하세요.{% endif %}
-    </div>
-    {% if gangsaitda %}
-    <div style="font-size:13px;color:#4e5968;line-height:1.6;margin-top:4px;">
-      강사잇다 양식 첨부: 바로 올릴 줄 <b style="color:#191f28;">{{ gangsaitda[0] }}</b> ·
-      보류 <b style="color:#191f28;">{{ gangsaitda[1] }}</b>
-      {% if gangsaitda[1] %}(보류 줄은 메모 칸을 보고 원문에서 빈칸을 채운 뒤 '보류'를 지우세요){% endif %}
-    </div>
-    {% endif %}
-    {% if r.overview %}
-    <div style="border-left:3px solid #3182f6;background:#f9fafb;border-radius:0 8px 8px 0;padding:11px 14px;margin:14px 0 0;font-size:13px;line-height:1.6;color:#4e5968;">{{ r.overview }}</div>
-    {% endif %}
+  <tr><td style="padding:28px 32px 8px;text-align:center;">
+    <div style="font-size:13px;font-weight:700;letter-spacing:2px;color:{{ ACCENT }};">강사잇다 · DAILY REPORT</div>
+    <div style="font-size:26px;font-weight:800;color:{{ BRAND }};margin-top:6px;">경남 강사 공고 데일리 리포트</div>
+    <div style="font-size:15px;font-weight:700;color:{{ SUB }};margin-top:6px;">{{ day_label }}</div>
   </td></tr>
 
-  <tr><td style="padding:0 26px;">
-    {{ heading("🆕 신규 공고", r.new|length) }}
-    {% if r.new %}{{ table(r.new) }}{% else %}{{ empty() }}{% endif %}
-
-    {{ heading("⏰ 마감임박", r.closing|length) }}
-    {% if r.closing %}{{ table(r.closing) }}{% else %}{{ empty() }}{% endif %}
-
-    {% if r.updated %}
-    {{ heading("🔄 변경 공고", r.updated|length) }}
-    {{ table(r.updated) }}
-    {% endif %}
+  <tr><td style="padding:16px 32px 8px;">
+    <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="border-top:3px solid {{ BRAND }};"><tr>
+      {% for label, n, color in [("신규 공고", r.new|length, ACCENT), ("모집 중 공고", active_total, BRAND), ("%d일 안 마감"|format(r.closing_days), r.closing|length, BRAND)] %}
+      <td width="33%" style="background:{{ BG }};padding:14px 16px;border-right:4px solid #ffffff;">
+        <div style="font-size:13px;color:{{ SUB }};">{{ label }}</div>
+        <div style="font-size:26px;font-weight:800;color:{{ color }};">{{ n }}<span style="font-size:15px;">건</span></div>
+      </td>
+      {% endfor %}
+    </tr></table>
   </td></tr>
+
+  {% if failed %}
+  <tr><td style="padding:8px 32px 0;">
+    <div style="background:#fdecea;border-left:4px solid #d93025;padding:10px 14px;font-size:13px;">
+      <b>⚠ 이번에 읽지 못한 사이트 {{ failed|length }}곳</b> — 다음 수집에서 다시 읽어요.
+      <div style="margin-top:4px;color:{{ SUB }};">{{ failed|join(' · ') }}</div>
+    </div>
+  </td></tr>
+  {% endif %}
+
+  {% if r.overview %}
+  <tr><td style="padding:12px 32px 0;">
+    <div style="border-left:4px solid {{ BRAND }};background:{{ BG }};padding:11px 14px;font-size:13px;line-height:1.6;color:{{ SUB }};">{{ r.overview }}</div>
+  </td></tr>
+  {% endif %}
+
+  <tr><td style="padding:18px 32px 0;">
+    {{ section("🆕 신규 공고 %d건"|format(r.new|length)) }}
+    {{ posting_table(r.new[:limit], "오늘은 새 공고가 없어요.") }}
+    {% if r.new|length > limit %}<div style="font-size:13px;color:{{ SUB }};padding:8px 6px;">…외 {{ r.new|length - limit }}건 (첨부 엑셀 참고)</div>{% endif %}
+  </td></tr>
+
+  {% if r.closing %}
+  <tr><td style="padding:22px 32px 0;">
+    {{ section("⏰ %d일 안에 마감 %d건"|format(r.closing_days, r.closing|length), ACCENT) }}
+    <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="font-size:13px;border-collapse:collapse;">
+      {% for p in r.closing[:limit] %}
+      {% set left = p|days_left %}
+      {% set pill = ("background:" ~ ACCENT ~ ";color:#ffffff") if left <= 1 else (("background:#fde3d2;color:" ~ ACCENT) if left == 2 else ("background:" ~ BG ~ ";color:" ~ SUB)) %}
+      <tr><td style="{{ TD }};width:62px;"><span style="{{ pill }};font-weight:700;padding:2px 7px;border-radius:10px;white-space:nowrap;">{{ p|dday }}</span></td>
+        <td style="{{ TD }};line-height:1.45;"><span style="color:{{ SUB }};">{{ p.org_name }}</span> · {{ title_link(p)|trim }}</td>
+        <td style="{{ TD }};text-align:right;white-space:nowrap;">{{ p|md }}</td></tr>
+      {% endfor %}
+    </table>
+    {% if r.closing|length > limit %}<div style="font-size:13px;color:{{ SUB }};padding:8px 6px;">…외 {{ r.closing|length - limit }}건 (첨부 엑셀 참고)</div>{% endif %}
+  </td></tr>
+  {% endif %}
+
+  {% if r.updated %}
+  <tr><td style="padding:22px 32px 0;">
+    {{ section("🔄 바뀐 공고 %d건"|format(r.updated|length)) }}
+    {{ posting_table(r.updated[:limit], "") }}
+  </td></tr>
+  {% endif %}
+
+  {% if by_region %}
+  <tr><td style="padding:22px 32px 0;">
+    {{ section("📊 모집 중 공고 %d건 한눈에 보기"|format(active_total)) }}
+    <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="font-size:13px;margin-top:10px;"><tr>
+      <td width="50%" valign="top" style="padding-right:12px;">{{ bars("지역별", by_region, BRAND, 58) }}</td>
+      <td width="50%" valign="top" style="padding-left:12px;">{{ bars("분야별", by_field, ACCENT, 84) }}</td>
+    </tr></table>
+  </td></tr>
+  {% endif %}
 
   {% if r.weekly %}
-  <tr><td style="padding:0 26px;">
-    {{ heading("📊 주간 통계", "%d일"|format(r.weekly.days)) }}
-    <div style="font-size:13px;color:#4e5968;line-height:1.7;margin:0 0 10px;">
-      최근 {{ r.weekly.days }}일 신규 <b style="color:#191f28;">{{ r.weekly.total }}건</b> ·
-      현재 활성 <b style="color:#191f28;">{{ r.weekly.active_total }}건</b> ·
-      7일 내 마감 <b style="color:#f04452;">{{ r.weekly.closing_next_week }}건</b>
+  <tr><td style="padding:22px 32px 0;">
+    {{ section("📈 주간 통계 (최근 %d일)"|format(r.weekly.days)) }}
+    <div style="font-size:13px;color:{{ SUB }};line-height:1.7;padding:10px 6px 0;">
+      최근 {{ r.weekly.days }}일 신규 <b style="color:{{ INK }};">{{ r.weekly.total }}건</b> ·
+      현재 모집 중 <b style="color:{{ INK }};">{{ r.weekly.active_total }}건</b> ·
+      7일 안 마감 <b style="color:{{ ACCENT }};">{{ r.weekly.closing_next_week }}건</b>
     </div>
-    <table role="presentation" cellpadding="0" cellspacing="0" border="0" width="100%" style="border-collapse:collapse;">
-      <tr>
-        {% for label, items in [("분야", r.weekly.by_field|dictsort(by='value', reverse=true)),
-                                ("지역", r.weekly.by_region|dictsort(by='value', reverse=true))] %}
-        <td width="50%" valign="top" style="padding:0 8px 0 0;">
-          <div style="font-size:12px;font-weight:700;color:#8b95a1;margin:0 0 6px;">{{ label }}</div>
-          {% for k, v in items[:5] %}
-          <div style="font-size:13px;color:#4e5968;padding:4px 0;border-bottom:1px solid #f2f4f6;">
-            {{ k|field_name if label == "분야" else k }}
-            <b style="color:#191f28;float:right;">{{ v }}</b>
-          </div>
-          {% endfor %}
-        </td>
-        {% endfor %}
-      </tr>
+  </td></tr>
+  {% endif %}
+
+  {% if status_rows %}
+  <tr><td style="padding:22px 32px 0;">
+    {{ section("🔎 수집 현황") }}
+    <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="font-size:13px;border-collapse:collapse;">
+      <tr style="color:{{ BRAND }};font-weight:700;"><td style="{{ TH }};">구분</td><td style="{{ TH }};text-align:right;">수집처</td>
+        <td style="{{ TH }};text-align:right;">정상</td><td style="{{ TH }};text-align:right;">신규</td></tr>
+      {% for name, total, ok, new in status_rows %}
+      <tr><td style="{{ TD }};">{{ name }}</td><td style="{{ TD }};text-align:right;">{{ total }}</td>
+        <td style="{{ TD }};text-align:right;{{ '' if ok == total else 'color:#d93025;font-weight:700;' }}">{{ ok }}</td>
+        <td style="{{ TD }};text-align:right;{{ ('color:' ~ ACCENT ~ ';font-weight:700;') if new else '' }}">{{ new }}</td></tr>
+      {% endfor %}
+      <tr style="font-weight:700;"><td style="padding:9px 6px;">합계</td><td style="padding:9px 6px;text-align:right;">{{ status_total[0] }}</td>
+        <td style="padding:9px 6px;text-align:right;color:{{ BRAND }};">{{ status_total[1] }}</td>
+        <td style="padding:9px 6px;text-align:right;color:{{ ACCENT }};">{{ status_total[2] }}</td></tr>
     </table>
   </td></tr>
   {% endif %}
 
-  <tr><td style="padding:22px 26px 26px;">
-    {% if r.run %}{% set c = r.run.counts() %}
-    <div style="font-size:12px;color:#8b95a1;line-height:1.7;border-top:1px solid #e5e8eb;padding-top:14px;">
-      수집 소스 정상 <b style="color:#4e5968;">{{ c.ok + c.empty }}</b> ·
-      실패 <b style="color:{{ '#f04452' if c.fail else '#4e5968' }};">{{ c.fail }}</b> ·
-      미설정 <b style="color:#4e5968;">{{ c.unconfigured }}</b>
-      {% if c.fail %}<br>실패 소스: {% for s in r.run.sources if s.status == 'fail' %}{{ s.source_id }}{% if not loop.last %}, {% endif %}{% endfor %}{% endif %}
-      <br>이 메일은 GitHub Actions 에서 매일 자동 발송됩니다.
+  <tr><td style="padding:22px 32px 28px;">
+    <div style="background:#fdf0e7;border-left:4px solid {{ ACCENT }};padding:14px 18px;font-size:13px;line-height:1.7;">
+      <div style="font-weight:800;color:{{ BRAND }};margin-bottom:4px;">오늘의 메모</div>
+      {% for m in memo %}<span style="font-family:Arial,sans-serif;color:{{ ACCENT }};">•</span> {{ m }}{% if not loop.last %}<br>{% endif %}{% endfor %}
     </div>
-    {% endif %}
     {% if site_url %}
-    <div style="margin:16px 0 0;">
-      <a href="{{ site_url }}" style="display:inline-block;background:#3182f6;color:#ffffff;font-size:14px;font-weight:700;text-decoration:none;padding:12px 24px;border-radius:10px;">전체 목록 보기</a>
+    <div style="margin:16px 0 0;text-align:center;">
+      <a href="{{ site_url }}" style="display:inline-block;background:{{ BRAND }};color:#ffffff;font-size:14px;font-weight:700;text-decoration:none;padding:12px 24px;border-radius:8px;">전체 목록 보기</a>
     </div>
     {% endif %}
   </td></tr>
 
+  <tr><td style="background:{{ BRAND }};color:#c9d1e6;font-size:12px;text-align:center;padding:14px;">
+    강사잇다 · gangsaitda.com &nbsp;|&nbsp; 매일 아침 자동 발송
+  </td></tr>
 </table>
-</td></tr></table>
 </body></html>

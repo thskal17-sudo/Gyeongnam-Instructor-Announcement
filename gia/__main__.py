@@ -191,13 +191,13 @@ def main(argv: list[str] | None = None) -> int:
                             print(f"[report] 강사잇다 양식: 올릴 줄 {ready} · 보류 {held}", file=sys.stderr)
                         except Exception as e:  # noqa: BLE001
                             print(f"[report] 강사잇다 양식 첨부 생략: {e}", file=sys.stderr)
-                        active_total = sum(1 for p in store.values()
-                                           if p.status.value != "expired"
-                                           and not (p.deadline and p.deadline < now)
-                                           and "피드백제외" not in p.flags)
+                        active = [p for p in store.values()
+                                  if p.status.value != "expired"
+                                  and not (p.deadline and p.deadline < now)
+                                  and "피드백제외" not in p.flags]
                         html = render_email(data, now, os.environ.get("SITE_URL", ""),
-                                            active_total=active_total, attached=bool(xlsx),
-                                            gangsaitda=gs_counts)
+                                            active_total=len(active), attached=bool(xlsx),
+                                            gangsaitda=gs_counts, active=active)
                         n = send_email(cfg, subject, html, md, attachments=xlsx)
                         print(f"[report] 이메일 {n}명에게 전송"
                               + (f" (첨부 {', '.join(name for name, _ in xlsx)})" if xlsx else " (첨부 없음)"), file=sys.stderr)
