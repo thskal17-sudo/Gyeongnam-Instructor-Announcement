@@ -26,28 +26,38 @@ def test_is_urgent_only_within_window():
     assert not is_urgent(_posting("마감없음", None), NOW)
 
 
-def test_email_uses_site_design_tokens():
+def test_email_uses_gangsaitda_daily_report_design():
+    """강사잇다 데일리 리포트 꼴(울산판과 같은 디자인, 2026-12-06)."""
     data = ReportData(date_str="2026-09-26 (토)", new=[_posting("신규 공고 하나", 9)], closing_days=3)
     html = render_email(data, NOW, "https://example.org/site/")
-    assert "#3182f6" in html and "#191f28" in html  # 토스 블루 / 잉크
-    assert "Pretendard" in html
+    assert "#173072" in html and "#e76310" in html  # 강사잇다 남색 / 주황
+    assert "DAILY REPORT" in html and "경남 강사 공고 데일리 리포트" in html
+    assert "2026년 9월 26일 (토)" in html
+    assert "NanumSquare" in html
     # 지메일은 웹폰트를 막는다. 시스템 한글 폰트로 떨어질 자리가 있어야 한다
     assert "Apple SD Gothic Neo" in html and "Malgun Gothic" in html
     # 본문은 표로 짠다. flex·grid 는 아웃룩에서 깨진다
     assert "<table" in html and "display:flex" not in html and "display:grid" not in html
     assert "https://example.org/site/" in html  # 전체 목록 버튼
+    assert "신규 공고 하나" in html and "원문 ↗" in html
+    assert "오늘의 메모" in html and "gangsaitda.com" in html
 
 
-def test_email_marks_closing_soon_red():
-    """마감 임박 줄만 빨간 바탕이어야 한다.
-
-    머리말의 마감임박 건수는 0건일 때도 빨간 글씨이므로, 색 이름만으로는 구별이
-    안 된다. 줄 바탕색(#fff0f1)을 본다.
-    """
+def test_email_marks_closing_soon_with_orange_pill():
+    """D-1 이내는 주황 바탕 흰 글씨, 그 밖의 줄에는 마감 임박 표가 없다."""
     urgent = ReportData(date_str="d", closing=[_posting("내일 마감", 1)], closing_days=3)
     calm = ReportData(date_str="d", new=[_posting("여유 있음", 30)], closing_days=3)
-    assert "#fff0f1" in render_email(urgent, NOW)
-    assert "#fff0f1" not in render_email(calm, NOW)
+    pill = "background:#e76310;color:#ffffff"
+    assert pill in render_email(urgent, NOW) and "3일 안에 마감 1건" in render_email(urgent, NOW)
+    calm_html = render_email(calm, NOW)
+    assert pill not in calm_html and "3일 안에 마감" not in calm_html  # 머리 상자는 '3일 안 마감'이라 겹치지 않는다
+
+
+def test_email_distribution_merges_other():
+    """분야 '기타'와 나머지 묶음이 막대 두 줄로 나오지 않는다."""
+    from gia.report.build import _top
+    rows = _top(["a"] * 5 + ["b"] * 4 + ["기타"] * 3 + ["c", "d", "e", "f", "g"])
+    assert [k for k, _ in rows].count("기타") == 1 and rows[-1] == ("기타", 5)
 
 
 def test_subject_marks_test_sends():
