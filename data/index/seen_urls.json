@@ -29,6 +29,7 @@
  "http://eminwon.geoje.go.kr/emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do?jndinm=OfrNotAncmtEJB&context=NTIS&method=selectOfrNotAncmt&methodnm=selectOfrNotAncmtRegst&homepage_pbs_yn=Y&subCheck=Y&not_ancmt_mgt_no=71446": "cf542e8f0373d1ad3e45a9835bd6edf7ba9826a7",
  "http://eminwon.geoje.go.kr/emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do?jndinm=OfrNotAncmtEJB&context=NTIS&method=selectOfrNotAncmt&methodnm=selectOfrNotAncmtRegst&homepage_pbs_yn=Y&subCheck=Y&not_ancmt_mgt_no=71453": "b0dbe668f2c293711ff2bc7d6ece67d73a206809",
  "http://eminwon.geoje.go.kr/emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do?jndinm=OfrNotAncmtEJB&context=NTIS&method=selectOfrNotAncmt&methodnm=selectOfrNotAncmtRegst&homepage_pbs_yn=Y&subCheck=Y&not_ancmt_mgt_no=71459": "1cfdcf095b9327225e1407a63c9666ffd1836b65",
+ "http://eminwon.geoje.go.kr/emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do?jndinm=OfrNotAncmtEJB&context=NTIS&method=selectOfrNotAncmt&methodnm=selectOfrNotAncmtRegst&homepage_pbs_yn=Y&subCheck=Y&not_ancmt_mgt_no=71633": "39aef053b47d2f5afa6b1f0a212120069c266ce1",
  "http://eminwon.geoje.go.kr/emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do?jndinm=OfrNotAncmtEJB&context=NTIS&method=selectOfrNotAncmt&methodnm=selectOfrNotAncmtRegst&homepage_pbs_yn=Y&subCheck=Y&not_ancmt_mgt_no=71637": "cf542e8f0373d1ad3e45a9835bd6edf7ba9826a7",
  "http://eminwon.goseong.go.kr/emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do?jndinm=OfrNotAncmtEJB&context=NTIS&method=selectOfrNotAncmt&methodnm=selectOfrNotAncmtRegst&homepage_pbs_yn=Y&subCheck=Y&not_ancmt_mgt_no=47112": "c0eaf4436be129d095f8516eae794af57b10dcd8",
  "http://eminwon.goseong.go.kr/emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do?jndinm=OfrNotAncmtEJB&context=NTIS&method=selectOfrNotAncmt&methodnm=selectOfrNotAncmtRegst&homepage_pbs_yn=Y&subCheck=Y&not_ancmt_mgt_no=47171": "c0eaf4436be129d095f8516eae794af57b10dcd8",
@@ -183,6 +184,7 @@
  "https://www.geochang.go.kr/00604/00609/02192.web?gcode=1030&idx=15036566&amode=view&cpage=1": "4f7a48719b8be58a7fbc950c14eff58ecee6100a",
  "https://www.geochang.go.kr/00604/00609/02192.web?gcode=1030&idx=15036566&amode=view&cpage=2": "4f7a48719b8be58a7fbc950c14eff58ecee6100a",
  "https://www.geochang.go.kr/00604/00609/02192.web?gcode=1030&idx=15036890&amode=view&cpage=1": "01378992bb61d1f706295fe3b2511e0acd68e656",
+ "https://www.geochang.go.kr/00604/00609/02192.web?gcode=1030&idx=15037021&amode=view&cpage=1": "918c71e83175276a63c18e9464a7914c0d513fc1",
  "https://www.gimhae.go.kr/03360/00023/00031.web?amode=view&not_ancmt_mgt_no=110069&cpage=1&section=05": "a3f628307e7529cb7a4308d7ef16cc1d11dcb8bf",
  "https://www.gimhae.go.kr/03360/00023/00031.web?amode=view&not_ancmt_mgt_no=110069&cpage=2&section=05": "a3f628307e7529cb7a4308d7ef16cc1d11dcb8bf",
  "https://www.gimhae.go.kr/03360/00023/00031.web?amode=view&not_ancmt_mgt_no=110243&cpage=1&section=05": "32c8affb8ccdc822b800cb78b028acf98eb6aa68",
@@ -941,6 +943,11 @@
  "https://www.gne.go.kr/works/user/recruitment/BD_recruitmentDetail.do?regSn=1816351": "87317a9fcd8fe83e95f2b371a7052b8ef68476c9",
  "https://www.gne.go.kr/works/user/recruitment/BD_recruitmentDetail.do?regSn=1816355": "aa647dfc98bdd57888940ad7d6a4f630573b1b82",
  "https://www.gne.go.kr/works/user/recruitment/BD_recruitmentDetail.do?regSn=1816359": "0c9f3b01c6dc40c45be6d46b582b33e01d3ca1ac",
+ "https://www.gne.go.kr/works/user/recruitment/BD_recruitmentDetail.do?regSn=1816361": "a829690ff1893c42287d3a07b5401c5b76434582",
+ "https://www.gne.go.kr/works/user/recruitment/BD_recruitmentDetail.do?regSn=1816377": "ee5e00daa7b012999f9f8fea8b7bf3b201946eda",
+ "https://www.gne.go.kr/works/user/recruitment/BD_recruitmentDetail.do?regSn=1816379": "e95b69c0ae322f79ece5267848842d895eea2044",
+ "https://www.gne.go.kr/works/user/recruitment/BD_recruitmentDetail.do?regSn=1816381": "bae98e874eafc809abcb03c6eaa59e7c7b9634f3",
+ "https://www.gne.go.kr/works/user/recruitment/BD_recruitmentDetail.do?regSn=1816389": "9d436e6810aebc051bbe0b6ef68a89a04e1c075c",
  "https://www.gojobs.go.kr/apmView.do?empmnsn=304663&searchJobsecode=020&menuNo=401&selMenuNo=400": "7473c184defeaf72a43b75659e1745ab35151d0e",
  "https://www.gojobs.go.kr/apmView.do?empmnsn=305600&searchJobsecode=020&menuNo=401&selMenuNo=400": "95a54c7acf93f5be9fa8b6fe8a17ac24abf2d906",
  "https://www.gojobs.go.kr/apmView.do?empmnsn=305802&searchJobsecode=020&menuNo=401&selMenuNo=400": "b3d420ac0f104338b84c4ada9923934f7db37601",
@@ -965,6 +972,7 @@
  "https://www.sacheon.go.kr/economy/00279/00281.web?amode=view&idx=121831&cpage=2": "49d0b345ba1b76af8178d76b91329977c8281efe",
  "https://www.sacheon.go.kr/economy/00279/00281.web?amode=view&idx=121902&cpage=1": "c7e476ef78cba51f74e9d430fae45221f0850110",
  "https://www.sacheon.go.kr/economy/00279/00281.web?amode=view&idx=121902&cpage=2": "c7e476ef78cba51f74e9d430fae45221f0850110",
+ "https://www.sacheon.go.kr/economy/00279/00281.web?amode=view&idx=122051&cpage=1": "8dad863b70b245b5e8991e89b143678a1e27fbfe",
  "https://www.tyyc.or.kr/bbs/board.php?bo_table=notice&wr_id=440&page=1": "78d8afdc22a1071de3d95447aa67100dd9320501",
  "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=K131112610070007&infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfoworknet": "51c223950cb20f37b6c7e378c85c26f8d4371d28",
  "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=K131112610120060&infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfoworknet": "862a2337f03b444ca5d54a8e779bd6333bc3b47e",
@@ -998,5 +1006,6 @@
  "https://www.yssisul.or.kr/sisul/board/BBSMSTR_G/article/12498": "e448a8586384439abc379c2fb5a185c30b47a29c",
  "https://www.yssisul.or.kr/sisul/board/BBSMSTR_G/article/12536": "03afb14d9e72e4ca23e5cc13ca852f67dd1b50c6",
  "https://www.yssisul.or.kr/sisul/board/BBSMSTR_G/article/12537": "7b571987ef67bdc553b25ff8fd6537754353305d",
- "https://www.yssisul.or.kr/sisul/board/BBSMSTR_G/article/12629": "b4b419bdf9afddbaec544b46aa6156737d8ebd91"
+ "https://www.yssisul.or.kr/sisul/board/BBSMSTR_G/article/12629": "b4b419bdf9afddbaec544b46aa6156737d8ebd91",
+ "https://www.yssisul.or.kr/sisul/board/BBSMSTR_G/article/12639": "abcc937a6fc8e42433c676998e3ad45d5186a30e"
 }
