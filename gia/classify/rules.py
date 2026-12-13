@@ -172,6 +172,20 @@ def score_posting(title: str, body: str = "", region_text: str | None = None, or
     return RuleResult(score=score, reasons=reasons, field=guess_field(t, b), employment_type=guess_employment(t, b))
 
 
+def vendor_contract(title: str) -> bool:
+    """위탁업체(계약) 공고 — 사용자에게만 메일로 따로 보내고 강사잇다·공개 사이트에는 올리지 않는다 (2026-12-13 요청).
+
+    '방과후학교 개인위탁 외부강사 모집'은 강사 한 사람을 뽑는 구인이라 그대로 강사잇다에 올린다.
+    위탁업체는 '업체위탁', '위탁 계약 공고', '특성화활동 위탁 공고'처럼 제목에 강사를 뽑는다는 말이 없는 위탁이다.
+    """
+    t = nfkc(title)
+    if "위탁" not in t or re.search(r"개인\s*위탁", t):
+        return False
+    if "업체" in t or "계약" in t:
+        return True
+    return not _core_hits(t)
+
+
 def title_veto(title: str) -> str | None:
     """제목만 보고 강사 공고가 아니라고 단정되면 그 사유를, 아니면 None 을 돌려준다.
 

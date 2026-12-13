@@ -91,3 +91,25 @@ def test_weekly_stats_reach_the_email_not_only_the_markdown():
     assert f"{weekly.total}건" in html
     # 통계가 없는 날에는 그 자리가 통째로 빠져야 한다
     assert "주간 통계" not in render_email(ReportData(date_str="d", new=[p], closing_days=3), NOW)
+
+
+def test_vendor_postings_only_in_email_not_in_markdown_or_sheet(tmp_path):
+    """위탁업체 공고는 메일의 '나만 보기' 칸에만. 마크다운(공개 이슈)·강사잇다 양식에는 없다."""
+    from gia.models import Status
+    from gia.report.build import render_markdown
+    from gia.report.gangsaitda import select_postings as sheet_rows
+    from gia.store import Store
+
+    vendor = _posting("2027학년도 김해합성초병설유치원 방과후과정 특성화활동 위탁 공고", 9)
+    person = _posting("2027학년도 방과후학교 개인위탁 외부강사 모집 공고", 9)
+    data = ReportData(date_str="d", new=[person], vendor=[vendor], closing_days=3)
+    html = render_email(data, NOW)
+    assert "위탁업체 공고 1건" in html and "특성화활동 위탁 공고" in html
+    md = render_markdown(data, NOW)
+    assert "특성화활동 위탁 공고" not in md and "개인위탁 외부강사" in md
+    st = Store(tmp_path)
+    for p in (vendor, person):
+        p.status = Status.active
+        st.upsert(p)
+    titles = [p.title for p in sheet_rows(st, NOW)]
+    assert person.title in titles and vendor.title not in titles
