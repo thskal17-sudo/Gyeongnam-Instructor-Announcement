@@ -164,3 +164,17 @@ def test_title_veto_school_support_staff():
     # 강사 자리는 그대로
     assert title_veto("2026학년도 가람초등학교 기초학력 전담강사 2차 채용 공고") is None
     assert title_veto("돌봄교실 특기 적성 개인 위탁 외부강사 모집 공고") is None
+
+
+def test_rules_2026_12_13_held_rows():
+    """강사잇다 보류 23줄 정리 (2026-12-13)."""
+    from gia.classify.rules import score_posting, title_veto
+    # 경남교육청 지역 칸의 맨 시군 이름도 경남 지역 점수, '위탁 공고'는 채용어
+    r = score_posting("2027학년도 김해합성초병설유치원 방과후과정 특성화활동 위탁 공고", "", "김해  ｜ 방과후학교강사")
+    assert r.score >= 70 and "+15 경남 지역" in r.reasons and any("위탁" in x for x in r.reasons)
+    assert score_posting("서하초등학교 겨울방학 중 돌봄·방과후학교 프로그램 강사 공고", "방과후학교 프로그램 운영", "함양  ｜ 기타각종강사").score >= 70
+    # 유치원 방과후교사
+    assert score_posting("2027학년도 살레시오성미유치원 방과후교사 모집", "", "진주  ｜ 기타").score >= 70
+    # 기관을 맡기는 위탁은 여전히 거른다
+    assert title_veto("의령군 청소년수련관 위탁운영자 모집 공고") == "기관 모집(위탁운영자)"
+    assert title_veto("장애인복지관 민간위탁 수탁자 모집") is not None

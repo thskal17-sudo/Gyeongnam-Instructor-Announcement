@@ -4,7 +4,7 @@ from __future__ import annotations
 import re
 from dataclasses import dataclass, field
 
-from ..normalize import mentions_gyeongnam, nfkc
+from ..normalize import mentions_gyeongnam, nfkc, regions_from_field
 
 CORE_WORDS = [
     "시간강사", "외래강사", "외래교수", "초빙강사", "초빙교수", "교강사", "훈련교사", "강사",
@@ -12,6 +12,8 @@ CORE_WORDS = [
     # 체육센터는 가르치는 자리를 '강사'가 아니라 '수영강습'처럼 강습으로만 적는 일이 잦다.
     # 수강생 쪽 글에도 이 말이 나오지만 그쪽 제목은 EXCLUDE_TITLE 에서 걸린다
     "강습",
+    # 유치원 방과후과정 교사 모집('살레시오성미유치원 방과후교사 모집', 2026-12-13)
+    "방과후교사",
 ]
 # 핵심어가 다른 낱말에 우연히 박힌 경우. 핵심어를 찾기 전에 지운다
 # (하동 '섬진강사랑의집' 의 '강사' → 강사 공고로 잡혔다, 2026-10-04)
@@ -38,7 +40,10 @@ NOT_HIRING_TITLE = ["합격자", "면접시험", "면접 시험", "면접심사"
 CATEGORY_CORE = ["결원대체강사", "기타각종강사", "방과후학교강사"]
 HIRE_WORDS = ["모집", "채용", "공모", "위촉", "공개채용", "인력풀", "선발", "공개모집", "구인", "채용공고", "위촉공고", "초빙",
               # 고용24 구인 제목('훈련교사를 찾습니다', '강사님 모십니다')과 방과후 '개인위탁 외부강사 공고' (2026-11-22)
-              "찾습니다", "모십니다", "구합니다", "개인위탁"]
+              "찾습니다", "모십니다", "구합니다", "개인위탁",
+              # 유치원·학교 방과후 '특성화활동 위탁 공고'·'외부강사 위탁' — 사람을 뽑는 위탁(기관 위탁은
+              # ORG_RECRUIT_WORDS 의 '민간위탁'·'위탁운영자' 등으로 따로 걸러진다) (2026-12-13)
+              "위탁"]
 LECTURE_WORDS = ["강의", "수업", "교육과정 운영", "프로그램 운영", "출강", "강좌", "교육 운영", "교육운영"]
 EXCLUDE_TITLE = [
     "수강생", "교육생", "학생 모집", "참가자", "참여자", "합격자", "발표", "강사료", "지급",
@@ -132,7 +137,9 @@ def score_posting(title: str, body: str = "", region_text: str | None = None, or
         reasons.append(f"+10 강의어({lect[0]})")
 
     region_blob = " ".join([t, r, nfkc(org_name or ""), b[:2000]])
-    if mentions_gyeongnam(region_blob):
+    # 지역 칸('김해 ｜ 방과후학교강사')의 맨 시군 이름도 경남으로 친다. 경남교육청 공고는 본문에 '경남'이
+    # 없을 때가 많아 지역 점수를 못 받고 판별 유보로 떨어졌다 (2026-12-13)
+    if mentions_gyeongnam(region_blob) or regions_from_field(r):
         score += 15
         reasons.append("+15 경남 지역")
 
