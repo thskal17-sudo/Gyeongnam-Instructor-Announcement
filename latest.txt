@@ -1,96 +1,189 @@
 ====================================================================================================
-URL: http://www.tycwc.or.kr/pbbs/bbs/board.php?bo_table=recruit
-status=200 final=http://www.tycwc.or.kr/pbbs/bbs/board.php?bo_table=recruit encoding=utf-8 bytes=48613
-title: 통영시종합사회복지관
-
-[GREP] Disallow|User-agent
-   (없음)
-   [SCRIPT src] ['http://www.tycwc.or.kr/js/jquery.min.js', 'http://www.tycwc.or.kr/js/gnb.js', 'http://www.tycwc.or.kr/js/jquery.easing.1.3.js', 'http://www.tycwc.or.kr/js/gnb_mobile.js', 'http://www.tycwc.or.kr/js/slick.js', 'http://www.tycwc.or.kr/js/sub.js?ver=20260614001', 'http://www.tycwc.or.kr/js/common.js?ver=20260614001', 'http://www.tycwc.or.kr/pbbs/js/common.js?ver=20260614001', 'http://www.tycwc.or.kr/js/jquery.rwdImageMaps.min.js']
-
-[RAW HTML] table.table_board > tbody > tr
-<tr class="">
-<td class="t_layout_tc bl">
-            466            </td>
-<td class="bl br tl">
-<a href="http://www.tycwc.or.kr/pbbs/bbs/board.php?bo_table=recruit&amp;wr_id=477">
-<span class="subject"> 통영시종합사회복지관 노인사회활동지원사업 직원 채용 최종합격자 공고                    
-					 </span>
-<span class="ico_sp">
-<img alt="인기글" src="http://www.tycwc.or.kr/pbbs/skin/board/basic/img/icon_hot.gif"/> </span>
-</a>
-<p class="m_con_b">
-<!--&nbsp;&nbsp;&nbsp;-->
-				 2026-12-09				 </p>
-</td>
-<td class="m_layout_tc br">통영시종합사회복지관</td>
-<td class="m_layout_tc br">2026-12-09</td>
-<td class="b_layout_tc br">107</td>
-<!-- -->
-</tr>
-
-[TABLE] form#fboardlist > div.table_wrap > table.table_board  rows=16
-   row: tr -> th.t_layout_tc.bl:번호 | th.bl:제목 | th.m_layout_tc.bl:작성자 | th.m_layout_tc.br:등록일 | th.b_layout_tc.br:조회
-   row: tr -> td.t_layout_tc.bl:466 | td.bl.br.tl:통영시종합사회복지관 노인사회활동지원사업 직원 채 | td.m_layout_tc.br:통영시종합사회복지관 | td.m_layout_tc.br:2026-12-09 | td.b_layout_tc.br:107
-      td.t_layout_tc.bl :: own='466' all='466'
-      td.bl.br.tl :: own='' all='통영시종합사회복지관 노인사회활동지원사업 직원 채용 최종합격자 공고 2026-12-09'
-      a href=http://www.tycwc.or.kr/pbbs/bbs/board.php?bo_table=recruit&wr_id=477 onclick= :: own='' all='통영시종합사회복지관 노인사회활동지원사업 직원 채용 최종합격자 공고'
-      span.subject :: own='통영시종합사회복지관 노인사회활동지원사업 직원 채용 최종합격자 공고' all='통영시종합사회복지관 노인사회활동지원사업 직원 채용 최종합격자 공고'
-      p.m_con_b :: own='&nbsp;&nbsp;&nbsp;\n\t\t\t\t 2026-12-09' all='2026-12-09'
-      td.m_layout_tc.br :: own='통영시종합사회복지관' all='통영시종합사회복지관'
-      td.m_layout_tc.br :: own='2026-12-09' all='2026-12-09'
-      td.b_layout_tc.br :: own='107' all='107'
-
-[PAGING] /pbbs/bbs/board.php?bo_table=recruit&sop=and&sst=wr_datetime&sod=desc&sfl=&stx=&sca=&page=1
-[DATES] sample: ['2026-12-09', '2026-12-09', '2026-12-09', '2026-12-09', '2026-12-03']
-
-[ANCHORS] most common link paths
-   x15 tbody > tr > td.bl.br.tl > a  href=http://www.tycwc.or.kr/pbbs/bbs/board.php?bo_table=recruit&wr_id=477  text='통영시종합사회복지관 노인사회활동지원사업 직원 채용 최종합격자 공고'
-      row? tr :: '466 통영시종합사회복지관 노인사회활동지원사업 직원 채용 최종합격자 공고 2026-12-09 통영시종합사회복지관 2026-12-09 107'
-
-[LINKS] board candidates (32)
-   '복지관소식' -> http://www.tycwc.or.kr/pbbs/bbs/board.php?bo_table=notice
-   '채용공고' -> http://www.tycwc.or.kr/pbbs/bbs/board.php?bo_table=recruit
-   '소식지' -> http://www.tycwc.or.kr/pbbs/bbs/board.php?bo_table=news
-   '등록일' -> http://www.tycwc.or.kr/pbbs/bbs/board.php?bo_table=recruit&sop=and&sst=wr_datetime&sod=desc&sfl=&stx=&sca=&page=1
-   '조회' -> http://www.tycwc.or.kr/pbbs/bbs/board.php?bo_table=recruit&sop=and&sst=wr_hit&sod=desc&sfl=&stx=&sca=&page=1
-   '통영시종합사회복지관 노인사회활동지원사업 직원 채용 최종' -> http://www.tycwc.or.kr/pbbs/bbs/board.php?bo_table=recruit&wr_id=477
-   '통영시종합사회복지관 직원 최종합격자 공고 [노인맞춤돌봄' -> http://www.tycwc.or.kr/pbbs/bbs/board.php?bo_table=recruit&wr_id=476
-   '통영시종합사회복지관 노인사회활동지원사업 직원 채용 서류' -> http://www.tycwc.or.kr/pbbs/bbs/board.php?bo_table=recruit&wr_id=475
-   '통영시종합사회복지관 직원 서류합격자 공고 [노인맞춤돌봄' -> http://www.tycwc.or.kr/pbbs/bbs/board.php?bo_table=recruit&wr_id=474
-   '통영시종합사회복지관 직원 채용 공고 [노인맞춤돌봄서비스' -> http://www.tycwc.or.kr/pbbs/bbs/board.php?bo_table=recruit&wr_id=473
-   '통영시종합사회복지관 그냥드림사업 전담인력 채용 공고 계' -> http://www.tycwc.or.kr/pbbs/bbs/board.php?bo_table=recruit&wr_id=472
-   '통영시종합사회복지관 노인사회활동지원사업  직원 채용 공' -> http://www.tycwc.or.kr/pbbs/bbs/board.php?bo_table=recruit&wr_id=471
-   '노인맞춤돌봄서비스 수행인력_생활지원사 채용공고' -> http://www.tycwc.or.kr/pbbs/bbs/board.php?bo_table=recruit&wr_id=470
-   '통영시종합사회복지관 직원(조리사) 최종합격자 공고' -> http://www.tycwc.or.kr/pbbs/bbs/board.php?bo_table=recruit&wr_id=469
-   '통영시종합사회복지관 직원(조리사) 서류합격자 공고' -> http://www.tycwc.or.kr/pbbs/bbs/board.php?bo_table=recruit&wr_id=468
-   '통영시종합사회복지관 직원(조리사) 채용 공고 계획' -> http://www.tycwc.or.kr/pbbs/bbs/board.php?bo_table=recruit&wr_id=467
-   '노인맞춤돌봄서비스 수행인력(생활지원사) 최종합격자 공고' -> http://www.tycwc.or.kr/pbbs/bbs/board.php?bo_table=recruit&wr_id=466
-   '노인맞춤돌봄서비스 수행인력(생활지원사) 서류합격자 공고' -> http://www.tycwc.or.kr/pbbs/bbs/board.php?bo_table=recruit&wr_id=465
-   '노인맞춤돌봄서비스 수행인력(생활지원사) 채용 공고' -> http://www.tycwc.or.kr/pbbs/bbs/board.php?bo_table=recruit&wr_id=464
-   '통영시종합사회복지관 노인사회활동지원사업 최종 합격자 공' -> http://www.tycwc.or.kr/pbbs/bbs/board.php?bo_table=recruit&wr_id=463
-   '글쓰기' -> http://www.tycwc.or.kr/pbbs/bbs/write.php?bo_table=recruit
-   '2' -> http://www.tycwc.or.kr/pbbs/bbs/board.php?bo_table=recruit&page=2
-   '3' -> http://www.tycwc.or.kr/pbbs/bbs/board.php?bo_table=recruit&page=3
-   '4' -> http://www.tycwc.or.kr/pbbs/bbs/board.php?bo_table=recruit&page=4
-   '5' -> http://www.tycwc.or.kr/pbbs/bbs/board.php?bo_table=recruit&page=5
-   '6' -> http://www.tycwc.or.kr/pbbs/bbs/board.php?bo_table=recruit&page=6
-   '7' -> http://www.tycwc.or.kr/pbbs/bbs/board.php?bo_table=recruit&page=7
-   '8' -> http://www.tycwc.or.kr/pbbs/bbs/board.php?bo_table=recruit&page=8
-   '9' -> http://www.tycwc.or.kr/pbbs/bbs/board.php?bo_table=recruit&page=9
-   '10' -> http://www.tycwc.or.kr/pbbs/bbs/board.php?bo_table=recruit&page=10
-   '' -> http://www.tycwc.or.kr/pbbs/bbs/board.php?bo_table=recruit&page=32
-   '통영시종합사회복지관' -> http://www.tycwc.or.kr/pbbs/bbs/board.php?bo_table=employee_notice
-====================================================================================================
 URL: https://sncwc.or.kr/%ec%95%8c%eb%a6%bc%eb%a7%88%eb%8b%b9/%ea%b3%b5%ec%a7%80%ec%82%ac%ed%95%ad/
 status=200 final=https://sncwc.or.kr/%EC%95%8C%EB%A6%BC%EB%A7%88%EB%8B%B9/%EA%B3%B5%EC%A7%80%EC%82%AC%ED%95%AD/ encoding=UTF-8 bytes=53637
 title: 산엔청복지관 » 공지사항 » 1페이지
 
-[GREP] Disallow|User-agent
-   (없음)
-   [SCRIPT src] ['https://sncwc.or.kr/wordpress/wp-includes/js/jquery/jquery.min.js?ver=3.7.1', 'https://sncwc.or.kr/wordpress/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1', '/iez14/js/ez_menu_151120/script.min.js', '/iez14/js/ez_submenu_160819/script.min.js', '/iez14/js/ez_slider_160323/script.min.js', '/iez14/js/ez_left_menu_140113/script.min.js', '/iez14/js/ez_link/script.min.js', '/iez14/js/ez_mmenu_210628/script.min.js', 'https://sncwc.or.kr/wordpress/wp-content/themes/ez_responsive/js/mmenu.js', 'https://sncwc.or.kr/wordpress/wp-content/themes/ez_responsive/js/menu_fixed.js', '/iez14/js/script.min.js', '/iez14/__tmp/restmp_a33feb8c33128a449af77cf19d6003fe.20220428164027.js']
+[BODY TEXT] 
+사업안내
+아동·청소년 프로그램
+성인 프로그램
+장애인가족 프로그램
+장애인·노인 프로그램
+노인 프로그램
+장애인·지역주민 프로그램
+전생애 프로그램
+이용안내
+복지관 이용안내
+층별시설안내
+복지관 프로그램 안내
+온라인상담
+개인정보보호지침
+알림마당
+공지사항
+보도자료
+복지관 갤러리
+협약단체소개
+복지관련정보
+인권자료실
+일정안내
+식단표
+본관
+분관
+소식지/관보
+홍보영상
+참여마당
+후원안내 및 신청
+자원봉사안내 및 신청
+대관안내 및 신청
+기관견학안내 및 신청
+복지관소개
+환영인사
+운영법인
+미션과 비전
+주요연혁
+윤리경영
+조직현황
+찾아오시는길
+순회차량노선
+직원전용방
+사업안내
+아동·청소년 프로그램
+성인 프로그램
+장애인가족 프로그램
+장애인·노인 프로그램
+노인 프로그램
+장애인·지역주민 프로그램
+전생애 프로그램
+이용안내
+복지관 이용안내
+층별시설안내
+복지관 프로그램 안내
+온라인상담
+개인정보보호지침
+알림마당
+공지사항
+보도자료
+복지관 갤러리
+협약단체소개
+복지관련정보
+인권자료실
+일정안내
+식단표
+본관
+분관
+소식지/관보
+홍보영상
+참여마당
+후원안내 및 신청
+자원봉사안내 및 신청
+대관안내 및 신청
+기관견학안내 및 신청
+복지관소개
+환영인사
+운영법인
+미션과 비전
+주요연혁
+윤리경영
+조직현황
+찾아오시는길
+순회차량노선
+직원전용방
+알림마당
+지역사회와 함께 소통하는
+사람 중심의 행복공동체 산엔청복지관
+공지사항
+보도자료
+복지관 갤러리
+협약단체소개
+복지관련정보
+인권자료실
+일정안내
+식단표
+본관
+분관
+소식지/관보
+홍보영상
+알림마당
+사업안내
+이용안내
+알림마당
+참여마당
+복지관소개
+공지사항
+공지사항
+보도자료
+복지관 갤러리
+협약단체소개
+복지관련정보
+인권자료실
+일정안내
+식단표
+소식지/관보
+홍보영상
+공지사항
+> 알림마당
+> 공지사항
+전체
+본관
+분관
+채용·공고
+전체
+본관
+분관
+채용·공고
+전체
+:
+1214
+기본게시판 게시글 리스트
+번호
+제목
+작성자
+등록일자
+조회
+검색어
+[공고 제2026-085호 ] 2026년 산엔청복지관 조리보조원 및 주간활동센터 전담관리인력(계약직) 채용 재연장 공고
+[공고 제2026-084호] 2027년 산엔청복지관 [분관]식자재 납품업체 선정 입찰 연장 공고
+[공고 제2026-083호] 2027년 산엔청복지관 식자재 납품업체 선정 입찰 연장 공고
+[공고제2026--82호] 2026년 산엔청복지관 주간활동센터 인력 채용 추가 재연장 공고
+2026년 12월 무료법률상담 안내
+2026년 산엔청복지관 조리보조원(계약직) 채용 공고
+2026 산엔청복지관 후원자.자원봉사자 감사행사에 초대합니다 !
+[공고 제2026-080호]2026년 김장행사 관련 식자재(절임배추,고춧가루,양념류)구입 수의계약 공개
+[채용공고 2026-079호] 2026년 산엔청 주간활동센터(계약직) 채용 최종합격자 및 임용등록 안내
+[공고 제2026-078호] 2027년 산엔청복지관 [분관] 식자재 납품업체 선정 입찰 공고
+«
+1
+2
+3
+4
+»
+비밀번호 입력
+본인 확인이 필요합니다.
+카테고리
+전체
+본관
+분관
+채용·공고
+이  름 *
+암  호 *
+제목
+복지관 소개
+이용안내
+개인정보보호지침
+사업안내
+오시는 길
+본관(산청읍) : 우) 52218 경남 산청군 산청읍 중앙로 67
+전화 : 055)974-4001~2
+팩스 : 055)974-4003
+분관(단성면) : 우) 52251 경남 산청군 단성면 사직단로440번길 7
+전화 : 055)974-4005~6
+팩스 : 055)974-4007
+Copyright by
+San&Cheong
+Community Welfare Center. All rights Reserved
 
-[RAW HTML] table.boardwrite > tbody > tr
-<tr><td class="line" colspan="2"></td></tr>
+[RAW HTML] div.div_board_contents.list.ajax_default > div.none > dl
+<dl> <dt><a href="?pg=1&amp;no=10981"></a></dt> <dd><a href="?pg=1&amp;no=10981">[공고 제2026-085호 ] 2026년 산엔청복지관 조리보조원 및 주간활동센터 전담관리인력(계약직) 채용 재연장 공고</a></dd> <dt><a href="?pg=1&amp;no=10970"></a></dt> <dd><a href="?pg=1&amp;no=10970">[공고 제2026-084호] 2027년 산엔청복지관 [분관]식자재 납품업체 선정 입찰 연장 공고</a></dd> <dt><a href="?pg=1&amp;no=10964"></a></dt> <dd><a href="?pg=1&amp;no=10964">[공고 제2026-083호] 2027년 산엔청복지관 식자재 납품업체 선정 입찰 연장 공고</a></dd> <dt><a href="?pg=1&amp;no=10952"></a></dt> <dd><a href="?pg=1&amp;no=10952">[공고제2026--82호] 2026년 산엔청복지관 주간활동센터 인력 채용 추가 재연장 공고</a></dd> <dt><a href="?pg=1&amp;no=10946"></a></dt> <dd><a href="?pg=1&amp;no=10946">2026년 12월 무료법률상담 안내</a></dd> <dt><a href="?pg=1&amp;no=10937"></a></dt> <dd><a href="?pg=1&amp;no=10937">2026년 산엔청복지관 조리보조원(계약직) 채용 공고</a></dd> <dt><a href="?pg=1&amp;no=10935"></a></dt> <dd><a href="?pg=1&amp;no=10935">2026 산엔청복지관 후원자.자원봉사자 감사행사에 초대합니다 !</a></dd> <dt><a href="?pg=1&amp;no=10934"></a></dt> <dd><a href="?pg=1&amp;no=10934">[공고 제2026-080호]2026년 김장행사 관련 식자재(절임배추,고춧가루,양념류)구입 수의계약 공개</a></dd> <dt><a href="?pg=1&amp;no=10930"></a></dt> <dd><a href="?pg=1&amp;no=10930">[채용공고 2026-079호] 2026년 산엔청 주간활동센터(계약직) 채용 최종합격자 및 임용등록 안내</a></dd> <dt><a href="?pg=1&amp;no=10928"></a></dt> <dd><a href="?pg=1&amp;no=10928">[공고 제2026-078호] 2027년 산엔청복지관 [분관] 식자재 납품업체 선정 입찰 공고</a></dd> </dl>
 
 [TABLE] form > div#write_tab > table.boardwrite  rows=11
    row: tr -> td.line:
@@ -136,256 +229,148 @@ title: 산엔청복지관 » 공지사항 » 1페이지
    '[채용공고 2026-079호] 2026년 산엔청 주간활' -> https://sncwc.or.kr/%EC%95%8C%EB%A6%BC%EB%A7%88%EB%8B%B9/%EA%B3%B5%EC%A7%80%EC%82%AC%ED%95%AD/?pg=1&no=10930
    '[공고 제2026-078호] 2027년 산엔청복지관 [' -> https://sncwc.or.kr/%EC%95%8C%EB%A6%BC%EB%A7%88%EB%8B%B9/%EA%B3%B5%EC%A7%80%EC%82%AC%ED%95%AD/?pg=1&no=10928
 ====================================================================================================
-URL: https://www.gngsw.or.kr/pbbs/bbs/board.php?bo_table=news
-status=200 final=https://www.gngsw.or.kr/pbbs/bbs/board.php?bo_table=news encoding=utf-8 bytes=36270
-title: 고성군종합사회복지관
-
-[GREP] Disallow|User-agent
-   (없음)
-   [SCRIPT src] ['https://www.gngsw.or.kr/js/jquery.min.js', 'https://www.gngsw.or.kr/js/slick.js', 'https://www.gngsw.or.kr/js/animation.js', 'https://www.gngsw.or.kr/js/jquery.easing.1.3.js', 'https://www.gngsw.or.kr/js/gnb.js', 'https://www.gngsw.or.kr/js/gnb_mobile.js', 'https://www.gngsw.or.kr/js/TweenMax.min.js?ver=1.18.2', 'https://www.gngsw.or.kr/js/sub.js?ver=20260614001', 'https://www.gngsw.or.kr/js/common.js?ver=20260614001', 'https://www.gngsw.or.kr/pbbs/js/common.js?ver=20260614001']
-
-[RAW HTML] table.table_board > tbody > tr.bo_notice
-<tr class="bo_notice">
-<td class="t_layout_tc bl">
-<img <="" alt="공지사항" src="/images/bbs/bbs_icon_noti.gif" td=""/>
-</td><td class="bl br tl">
-<a href="https://www.gngsw.or.kr/pbbs/bbs/board.php?bo_table=news&amp;wr_id=251">
-<span class="subject"> 주민특강 참여자 모집                    
-					 </span>
-<span class="ico_sp">
-<img alt="첨부파일" src="https://www.gngsw.or.kr/pbbs/skin/board/basic/img/icon_file.gif"/> </span>
-</a>
-<p class="m_con_b">
-<!--&nbsp;&nbsp;&nbsp;-->
-				 2026-11-18				 </p>
-</td>
-<td class="m_layout_tc br">관리자</td>
-<td class="m_layout_tc br">2026-11-18</td>
-<td class="b_layout_tc br">70</td>
-<!-- -->
-</tr>
-
-[PAGING] /pbbs/bbs/board.php?bo_table=news&sop=and&sst=wr_datetime&sod=desc&sfl=&stx=&sca=&page=1
-[DATES] sample: ['2026-11-18', '2026-11-18', '2026-11-11', '2026-11-11', '2026-11-03']
-
-[RETRY without noise filter]
-
-[TABLE] form#fboardlist > div.table_wrap > table.table_board  rows=16
-   row: tr -> th.t_layout_tc.bl:번호 | th.bl:제목 | th.m_layout_tc.bl:작성자 | th.m_layout_tc.br:등록일 | th.b_layout_tc.br:조회
-   row: tr.bo_notice -> td.t_layout_tc.bl: | td.bl.br.tl:주민특강 참여자 모집 2026-11-18 | td.m_layout_tc.br:관리자 | td.m_layout_tc.br:2026-11-18 | td.b_layout_tc.br:70
-      td.bl.br.tl :: own='' all='주민특강 참여자 모집 2026-11-18'
-      a href=https://www.gngsw.or.kr/pbbs/bbs/board.php?bo_table=news&wr_id=251 onclick= :: own='' all='주민특강 참여자 모집'
-      span.subject :: own='주민특강 참여자 모집' all='주민특강 참여자 모집'
-      p.m_con_b :: own='&nbsp;&nbsp;&nbsp;\n\t\t\t\t 2026-11-18' all='2026-11-18'
-      td.m_layout_tc.br :: own='관리자' all='관리자'
-      td.m_layout_tc.br :: own='2026-11-18' all='2026-11-18'
-      td.b_layout_tc.br :: own='70' all='70'
-
-[LIST] div.gnb_wrap > div.gnbArea > ul#gnb.gnb  items=5
-   li: li.menu1 -> 복지관 소개 인사말 미션과 비전 시설소개 조직현황 오시는 길
-      a href=https://www.gngsw.or.kr/intro/greet.php onclick= :: own='복지관 소개' all='복지관 소개'
-      div.dep2_wrap :: own='' all='인사말 미션과 비전 시설소개 조직현황 오시는 길'
-      div.dep2 :: own='' all='인사말 미션과 비전 시설소개 조직현황 오시는 길'
-      ul :: own='' all='인사말 미션과 비전 시설소개 조직현황 오시는 길'
-      li :: own='' all='인사말'
-      a href=https://www.gngsw.or.kr/intro/greet.php onclick= :: own='인사말' all='인사말'
-      li :: own='' all='미션과 비전'
-      a href=https://www.gngsw.or.kr/intro/mission.php onclick= :: own='미션과 비전' all='미션과 비전'
-      li :: own='' all='시설소개'
-      a href=https://www.gngsw.or.kr/intro/facility.php onclick= :: own='시설소개' all='시설소개'
-      li :: own='' all='조직현황'
-      a href=https://www.gngsw.or.kr/intro/staff.php onclick= :: own='조직현황' all='조직현황'
-      li :: own='' all='오시는 길'
-      a href=https://www.gngsw.or.kr/intro/loc.php onclick= :: own='오시는 길' all='오시는 길'
-
-[PAGING] /pbbs/bbs/board.php?bo_table=news&sop=and&sst=wr_datetime&sod=desc&sfl=&stx=&sca=&page=1
-[DATES] sample: ['2026-11-18', '2026-11-18', '2026-11-11', '2026-11-11', '2026-11-03']
-
-[LINKS] board candidates (12)
-   '사업소식' -> https://www.gngsw.or.kr/pbbs/bbs/board.php?bo_table=news
-   '소식지' -> https://www.gngsw.or.kr/pbbs/bbs/board.php?bo_table=ebook
-   '열린마당' -> https://www.gngsw.or.kr/pbbs/bbs/board.php?bo_table=notice
-   '주민특강 참여자 모집' -> https://www.gngsw.or.kr/pbbs/bbs/board.php?bo_table=news&wr_id=251
-   '전통의 멋 한지공예 참여자 모집' -> https://www.gngsw.or.kr/pbbs/bbs/board.php?bo_table=news&wr_id=239
-   '슬기로운 여름방학생활 참여자 모집' -> https://www.gngsw.or.kr/pbbs/bbs/board.php?bo_table=news&wr_id=238
-   '사랑의 목도리 만들기 자원봉사자 모집' -> https://www.gngsw.or.kr/pbbs/bbs/board.php?bo_table=news&wr_id=253
-   '아이들과 함께하는 세대연결 미술활동 프로그램 세대이음 ' -> https://www.gngsw.or.kr/pbbs/bbs/board.php?bo_table=news&wr_id=247
-   '건강증진실 자원봉사자 모집' -> https://www.gngsw.or.kr/pbbs/bbs/board.php?bo_table=news&wr_id=246
-   '건강증진실 치매예방프로그램 4회차 웃음치료 참여자 모집' -> https://www.gngsw.or.kr/pbbs/bbs/board.php?bo_table=news&wr_id=243
-   "2026년 청년사회관계형성 '청년 연극단(모여락)' 참" -> https://www.gngsw.or.kr/pbbs/bbs/board.php?bo_table=news&wr_id=242
-   '가족기능강화 가족캠프 참여자 모집' -> https://www.gngsw.or.kr/pbbs/bbs/board.php?bo_table=news&wr_id=241
-====================================================================================================
-URL: http://www.tyrc.or.kr/center-news/
-status=200 final=http://www.tyrc.or.kr/center-news/ encoding=UTF-8 bytes=129106
-title: 공지사항 – 통영시장애인종합복지관
-
-[GREP] Disallow|User-agent
-   (없음)
-   [SCRIPT src] ['http://www.tyrc.or.kr/wp-content/plugins/visitors-traffic-real-time-statistics/js/front.js?ver=6.0.1', 'http://www.tyrc.or.kr/wp-includes/js/jquery/jquery.min.js?ver=3.6.0', 'http://www.tyrc.or.kr/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.3.2', 'https://www.googletagmanager.com/gtag/js?id=G-GZ0N8JVH0E', 'http://www.tyrc.or.kr/wp-content/plugins/image-map-pro-wordpress/js/image-map-pro.min.js?ver=5.3.2', 'http://www.tyrc.or.kr/wp-content/plugins/kboard/template/js/script.js?ver=5.6', 'http://www.tyrc.or.kr/wp-content/plugins/elementor-pro/assets/lib/smartmenus/jquery.smartmenus.min.js?ver=1.0.1', 'http://www.tyrc.or.kr/wp-content/plugins/bdthemes-element-pack/assets/js/bdt-uikit.min.js?ver=3.5.5', 'http://www.tyrc.or.kr/wp-content/plugins/bdthemes-element-pack/assets/js/bdt-uikit-icons.min.js?ver=3.5.5', 'http://www.tyrc.or.kr/wp-content/plugins/elementor/assets/js/webpack.runtime.min.js?ver=3.6.8', 'http://www.tyrc.or.kr/wp-content/plugins/elementor/assets/js/frontend-modules.min.js?ver=3.6.8', 'http://www.tyrc.or.kr/wp-content/plugins/elementor/assets/lib/waypoints/waypoints.min.js?ver=4.0.2']
-
-[RAW HTML] table > tbody > tr.kboard-list-notice
-<tr class="kboard-list-notice">
-<td class="kboard-list-uid">공지사항</td>
-<td class="kboard-list-title">
-<a href="/center-news/?uid=6214&amp;mod=document&amp;pageid=1">
-<div class="kboard-default-cut-strings">
-																								[2026-66호]통영시장애인종합복지관 직원(사회복지사-정규직) 공개채용 공고								<span class="kboard-comments-count"></span>
-</div>
-</a>
-<div class="kboard-mobile-contents">
-<span class="contents-item kboard-user">통영시장애인종합복지관</span>
-<span class="contents-separator kboard-date">|</span>
-<span class="contents-item kboard-date">2026.11.27</span>
-<span class="contents-separator kboard-vote">|</span>
-<span class="contents-item kboard-vote">추천 0</span>
-<span class="contents-separator kboard-view">|</span>
-<span class="contents-item kboard-view">조회 227</span>
-</div>
-</td>
-<td class="kboard-list-user">통영시장애인종합복지관</td>
-<td class="kboard-list-date">2026.11.27</td>
-<td class="kboard-list-vote">0</td>
-<td class="kboard-list-view">227</td>
-</tr>
-
-[RAW HTML] table > tbody > tr
-<tr class="">
-<td class="kboard-list-uid">1142</td>
-<td class="kboard-list-title">
-<a href="/center-news/?uid=6233&amp;mod=document&amp;pageid=1">
-<div class="kboard-default-cut-strings">
-																								[2026-68호] I got everything 카페 통영시청점 직원 (바리스타-계약직) 최종 합격자 공고								<span class="kboard-comments-count"></span>
-</div>
-</a>
-<div class="kboard-mobile-contents">
-<span class="contents-item kboard-user">통영시장애인종합복지관</span>
-<span class="contents-separator kboard-date">|</span>
-<span class="contents-item kboard-date">2026.12.11</span>
-<span class="contents-separator kboard-vote">|</span>
-<span class="contents-item kboard-vote">추천 0</span>
-<span class="contents-separator kboard-view">|</span>
-<span class="contents-item kboard-view">조회 16</span>
-</div>
-</td>
-<td class="kboard-list-user">통영시장애인종합복지관</td>
-<td class="kboard-list-date">2026.12.11</td>
-<td class="kboard-list-vote">0</td>
-<td class="kboard-list-view">16</td>
-</tr>
-[DATES] sample: ['2026.11.27', '2026.11.27', '2026.12.11', '2026.12.11', '2026.12.07']
-
-[RETRY without noise filter]
-
-[TABLE] div#kboard-default-list > div.kboard-list > table  rows=12
-   row: tr -> td.kboard-list-uid:번호 | td.kboard-list-title:제목 | td.kboard-list-user:작성자 | td.kboard-list-date:작성일 | td.kboard-list-vote:추천 | td.kboard-list-view:조회
-   row: tr.kboard-list-notice -> td.kboard-list-uid:공지사항 | td.kboard-list-title:[2026-66호]통영시장애인종합복지관 직원(사 | td.kboard-list-user:통영시장애인종합복지관 | td.kboard-list-date:2026.11.27 | td.kboard-list-vote:0 | td.kboard-list-view:227
-      td.kboard-list-uid :: own='공지사항' all='공지사항'
-      td.kboard-list-title :: own='' all='[2026-66호]통영시장애인종합복지관 직원(사회복지사-정규직) 공개채용 공고 통영시장애인'
-      a href=/center-news/?uid=6214&mod=document&pageid=1 onclick= :: own='' all='[2026-66호]통영시장애인종합복지관 직원(사회복지사-정규직) 공개채용 공고'
-      div.kboard-default-cut-strings :: own='[2026-66호]통영시장애인종합복지관 직원(사회복지사-정규직) 공개채용' all='[2026-66호]통영시장애인종합복지관 직원(사회복지사-정규직) 공개채용 공고'
-      div.kboard-mobile-contents :: own='' all='통영시장애인종합복지관 | 2026.11.27 | 추천 0 | 조회 227'
-      span.contents-item.kboard-user :: own='통영시장애인종합복지관' all='통영시장애인종합복지관'
-      span.contents-separator.kboard-date :: own='|' all='|'
-      span.contents-item.kboard-date :: own='2026.11.27' all='2026.11.27'
-      span.contents-separator.kboard-vote :: own='|' all='|'
-      span.contents-item.kboard-vote :: own='추천 0' all='추천 0'
-      span.contents-separator.kboard-view :: own='|' all='|'
-      span.contents-item.kboard-view :: own='조회 227' all='조회 227'
-      td.kboard-list-user :: own='통영시장애인종합복지관' all='통영시장애인종합복지관'
-      td.kboard-list-date :: own='2026.11.27' all='2026.11.27'
-
-[LIST] div.elementor-widget-container > nav.elementor-nav-menu--main.elementor-nav-menu__container.elementor-nav-menu--layout-horizontal.e--pointer-text.e--animation-float > ul#menu-1-118045e0.elementor-nav-menu  items=4
-   li: li.menu-item.menu-item-type-custom.menu-item-object-custom.menu-item-has-children.menu-item-2250 -> 행복공유마을 행복공유마을 행복공유마을 소개 행복공유마을 나날들 행복공유마을 번지 후원 내역 행복나눔 챌린지 언론속의 행복공유마을 행복공유마을 간행물
-      a.elementor-item href=/happy-village onclick= :: own='행복공유마을' all='행복공유마을'
-      ul.sub-menu.elementor-nav-menu--dropdown :: own='' all='행복공유마을 행복공유마을 소개 행복공유마을 나날들 행복공유마을 번지 후원 내역 행복나눔 챌'
-      li.menu-item.menu-item-type-post_type.menu-item-object-page.menu-item-2433 :: own='' all='행복공유마을'
-      a.elementor-sub-item href=http://www.tyrc.or.kr/happy-village/ onclick= :: own='행복공유마을' all='행복공유마을'
-      li.menu-item.menu-item-type-post_type.menu-item-object-page.menu-item-2435 :: own='' all='행복공유마을 소개'
-      a.elementor-sub-item href=http://www.tyrc.or.kr/about-village/ onclick= :: own='행복공유마을 소개' all='행복공유마을 소개'
-      li.menu-item.menu-item-type-post_type.menu-item-object-page.menu-item-2445 :: own='' all='행복공유마을 나날들'
-      a.elementor-sub-item href=http://www.tyrc.or.kr/photo-gallery/ onclick= :: own='행복공유마을 나날들' all='행복공유마을 나날들'
-      li.menu-item.menu-item-type-post_type.menu-item-object-page.menu-item-2446 :: own='' all='행복공유마을 번지'
-      a.elementor-sub-item href=http://www.tyrc.or.kr/happy-villages/ onclick= :: own='행복공유마을 번지' all='행복공유마을 번지'
-      li.menu-item.menu-item-type-post_type.menu-item-object-page.menu-item-2449 :: own='' all='후원 내역'
-      a.elementor-sub-item href=http://www.tyrc.or.kr/support-history/ onclick= :: own='후원 내역' all='후원 내역'
-      li.menu-item.menu-item-type-post_type.menu-item-object-page.menu-item-2448 :: own='' all='행복나눔 챌린지'
-      a.elementor-sub-item href=http://www.tyrc.or.kr/challenge/ onclick= :: own='행복나눔 챌린지' all='행복나눔 챌린지'
-
-[LIST] div.elementor-widget-container > nav.elementor-nav-menu--dropdown.elementor-nav-menu__container > ul#menu-2-118045e0.elementor-nav-menu  items=4
-   li: li.menu-item.menu-item-type-custom.menu-item-object-custom.menu-item-has-children.menu-item-2250 -> 행복공유마을 행복공유마을 행복공유마을 소개 행복공유마을 나날들 행복공유마을 번지 후원 내역 행복나눔 챌린지 언론속의 행복공유마을 행복공유마을 간행물
-      a.elementor-item href=/happy-village onclick= attrs={'tabindex': '-1'} :: own='행복공유마을' all='행복공유마을'
-      ul.sub-menu.elementor-nav-menu--dropdown :: own='' all='행복공유마을 행복공유마을 소개 행복공유마을 나날들 행복공유마을 번지 후원 내역 행복나눔 챌'
-      li.menu-item.menu-item-type-post_type.menu-item-object-page.menu-item-2433 :: own='' all='행복공유마을'
-      a.elementor-sub-item href=http://www.tyrc.or.kr/happy-village/ onclick= attrs={'tabindex': '-1'} :: own='행복공유마을' all='행복공유마을'
-      li.menu-item.menu-item-type-post_type.menu-item-object-page.menu-item-2435 :: own='' all='행복공유마을 소개'
-      a.elementor-sub-item href=http://www.tyrc.or.kr/about-village/ onclick= attrs={'tabindex': '-1'} :: own='행복공유마을 소개' all='행복공유마을 소개'
-      li.menu-item.menu-item-type-post_type.menu-item-object-page.menu-item-2445 :: own='' all='행복공유마을 나날들'
-      a.elementor-sub-item href=http://www.tyrc.or.kr/photo-gallery/ onclick= attrs={'tabindex': '-1'} :: own='행복공유마을 나날들' all='행복공유마을 나날들'
-      li.menu-item.menu-item-type-post_type.menu-item-object-page.menu-item-2446 :: own='' all='행복공유마을 번지'
-      a.elementor-sub-item href=http://www.tyrc.or.kr/happy-villages/ onclick= attrs={'tabindex': '-1'} :: own='행복공유마을 번지' all='행복공유마을 번지'
-      li.menu-item.menu-item-type-post_type.menu-item-object-page.menu-item-2449 :: own='' all='후원 내역'
-      a.elementor-sub-item href=http://www.tyrc.or.kr/support-history/ onclick= attrs={'tabindex': '-1'} :: own='후원 내역' all='후원 내역'
-      li.menu-item.menu-item-type-post_type.menu-item-object-page.menu-item-2448 :: own='' all='행복나눔 챌린지'
-      a.elementor-sub-item href=http://www.tyrc.or.kr/challenge/ onclick= attrs={'tabindex': '-1'} :: own='행복나눔 챌린지' all='행복나눔 챌린지'
-[DATES] sample: ['2026.11.27', '2026.11.27', '2026.12.11', '2026.12.11', '2026.12.07']
-
-[LINKS] board candidates (15)
-   '공지사항' -> http://www.tyrc.or.kr/center-news/
-   '마을 게시판' -> http://www.tyrc.or.kr/village-news/
-   '공지사항' -> http://www.tyrc.or.kr/center-news
-   '마을 게시판' -> http://www.tyrc.or.kr/village-news
-   '공지사항' -> http://www.tyrc.or.kr/center-news/?category1=%EA%B3%B5%EC%A7%80%EC%82%AC%ED%95%AD&mod=list&pageid=1
-   '채용공고' -> http://www.tyrc.or.kr/center-news/?category1=%EC%B1%84%EC%9A%A9%EA%B3%B5%EA%B3%A0&mod=list&pageid=1
-   '[2026-66호]통영시장애인종합복지관 직원(사회복지사' -> http://www.tyrc.or.kr/center-news/?uid=6214&mod=document&pageid=1
-   '[2026-68호] I got everything 카페' -> http://www.tyrc.or.kr/center-news/?uid=6233&mod=document&pageid=1
-   '[2026-67호]카페 I got everything ' -> http://www.tyrc.or.kr/center-news/?uid=6226&mod=document&pageid=1
-   '[2026-64호] 카페 I got everything' -> http://www.tyrc.or.kr/center-news/?uid=6211&mod=document&pageid=1
-   '[2026-62호] 2027년 통영시장애인종합복지관 동' -> http://www.tyrc.or.kr/center-news/?uid=6197&mod=document&pageid=1
-   '[2026-61호]통영시장애인종합복지관 직원(언어재활사' -> http://www.tyrc.or.kr/center-news/?uid=6181&mod=document&pageid=1
-   '[2026-59호] 2026년 제10회 배리어프리축제 ' -> http://www.tyrc.or.kr/center-news/?uid=6185&mod=document&pageid=1
-   '[2026-58호]통영시장애인종합복지관 직원(언어재활사' -> http://www.tyrc.or.kr/center-news/?uid=6175&mod=document&pageid=1
-   '[2026-57호]통영시장애인종합복지관 직원(언어재활사' -> http://www.tyrc.or.kr/center-news/?uid=6162&mod=document&pageid=1
-====================================================================================================
 URL: http://www.tycwc.or.kr/robots.txt
 status=200 final=http://www.tycwc.or.kr/robots.txt encoding=UTF-8 bytes=4266
 title: 
 
-[GREP] Disallow|User-agent
-   ... # 네이버 검색/광고 크롤러 전체 대소문자 예외 처리 추가 SetEnvIfNoCase User-Agent "Yeti" !bad_bot SetEnvIfNoCase User-Agent "Naver" !bad_bot # ============================================= # [치명적] 무단 수집 및 트래픽 유발 봇 명시적 차단 # ============================================= User-agent: Amazonbot Disallow: / User-agent: Baiduspider Disallow: / User-agent: Yandex Disallow: / User-agent: SemrushBot Disallow: / User-agent: AhrefsBot Disallow: / User-agent: DotBot Disallow: / User
-   ... # 네이버 검색/광고 크롤러 전체 대소문자 예외 처리 추가 SetEnvIfNoCase User-Agent "Yeti" !bad_bot SetEnvIfNoCase User-Agent "Naver" !bad_bot # ============================================= # [치명적] 무단 수집 및 트래픽 유발 봇 명시적 차단 # ============================================= User-agent: Amazonbot Disallow: / User-agent: Baiduspider Disallow: / User-agent: Yandex Disallow: / User-agent: SemrushBot Disallow: / User-agent: AhrefsBot Disallow: / User-agent: DotBot Disallow: / User-agent: Rogerbot Disallow: / User-agent: 
-   ...  User-Agent "Yeti" !bad_bot SetEnvIfNoCase User-Agent "Naver" !bad_bot # ============================================= # [치명적] 무단 수집 및 트래픽 유발 봇 명시적 차단 # ============================================= User-agent: Amazonbot Disallow: / User-agent: Baiduspider Disallow: / User-agent: Yandex Disallow: / User-agent: SemrushBot Disallow: / User-agent: AhrefsBot Disallow: / User-agent: DotBot Disallow: / User-agent: Rogerbot Disallow: / User-agent: MJ12bot Disallow: / User-agent: GPTBot Disallow: / User-agent: ClaudeBot Disallow: / User-agent: Applebot Disallow: / # =================================
-   ... d_bot SetEnvIfNoCase User-Agent "Naver" !bad_bot # ============================================= # [치명적] 무단 수집 및 트래픽 유발 봇 명시적 차단 # ============================================= User-agent: Amazonbot Disallow: / User-agent: Baiduspider Disallow: / User-agent: Yandex Disallow: / User-agent: SemrushBot Disallow: / User-agent: AhrefsBot Disallow: / User-agent: DotBot Disallow: / User-agent: Rogerbot Disallow: / User-agent: MJ12bot Disallow: / User-agent: GPTBot Disallow: / User-agent: ClaudeBot Disallow: / User-agent: Applebot Disallow: / # ============================================= # 모든 봇 
-   ... fNoCase User-Agent "Naver" !bad_bot # ============================================= # [치명적] 무단 수집 및 트래픽 유발 봇 명시적 차단 # ============================================= User-agent: Amazonbot Disallow: / User-agent: Baiduspider Disallow: / User-agent: Yandex Disallow: / User-agent: SemrushBot Disallow: / User-agent: AhrefsBot Disallow: / User-agent: DotBot Disallow: / User-agent: Rogerbot Disallow: / User-agent: MJ12bot Disallow: / User-agent: GPTBot Disallow: / User-agent: ClaudeBot Disallow: / User-agent: Applebot Disallow: / # ============================================= # 모든 봇 기본 차단 (기타 잡다한 스
-   ... r" !bad_bot # ============================================= # [치명적] 무단 수집 및 트래픽 유발 봇 명시적 차단 # ============================================= User-agent: Amazonbot Disallow: / User-agent: Baiduspider Disallow: / User-agent: Yandex Disallow: / User-agent: SemrushBot Disallow: / User-agent: AhrefsBot Disallow: / User-agent: DotBot Disallow: / User-agent: Rogerbot Disallow: / User-agent: MJ12bot Disallow: / User-agent: GPTBot Disallow: / User-agent: ClaudeBot Disallow: / User-agent: Applebot Disallow: / # ============================================= # 모든 봇 기본 차단 (기타 잡다한 스크랩 봇 방어) # ===========
-   [SCRIPT src] []
+[BODY TEXT] 
+# 네이버 검색/광고 크롤러 전체 대소문자 예외 처리 추가
+SetEnvIfNoCase User-Agent "Yeti" !bad_bot
+SetEnvIfNoCase User-Agent "Naver" !bad_bot
+
+# =============================================
+# [치명적] 무단 수집 및 트래픽 유발 봇 명시적 차단
+# =============================================
+User-agent: Amazonbot
+Disallow: /
+
+User-agent: Baiduspider
+Disallow: /
+
+User-agent: Yandex
+Disallow: /
+
+User-agent: SemrushBot
+Disallow: /
+
+User-agent: AhrefsBot
+Disallow: /
+
+User-agent: DotBot
+Disallow: /
+
+User-agent: Rogerbot
+Disallow: /
+
+User-agent: MJ12bot
+Disallow: /
+
+User-agent: GPTBot
+Disallow: /
+
+User-agent: ClaudeBot
+Disallow: /
+
+User-agent: Applebot
+Disallow: /
+
+# =============================================
+# 모든 봇 기본 차단 (기타 잡다한 스크랩 봇 방어)
+# =============================================
+User-agent: *
+Disallow: /
+
+# =============================================
+# Googlebot - 검색 허용 + 트래픽 낭비 쿼리 차단
+# =============================================
+User-agent: Googlebot
+Crawl-delay: 10
+Disallow: /bbs/board.php
+Disallow: /bbs/login.php
+Disallow: /bbs/login_check.php
+Disallow: /bbs/logout.php
+Disallow: /bbs/register.php
+Disallow: /bbs/register_form.php
+Disallow: /bbs/password.php
+Disallow: /bbs/write.php
+Disallow: /bbs/write_update.php
+Disallow: /bbs/write_token.php
+Disallow: /bbs/delete.php
+Disallow: /bbs/delete_comment.php
+Disallow: /bbs/comment_update.php
+Disallow: /bbs/search.php
+Disallow: /bbs/download.php
+Disallow: /bbs/profile.php
+Disallow: /bbs/member_info.php
+Disallow: /bbs/point.php
+Disallow: /bbs/memo.php
+Disallow: /adm/
+Disallow: /admin/
+Disallow: /theme/
+Disallow: /plugin/
+Disallow: /extend/
+Disallow: /data/file/
+Disallow: /data/tmp/
+Disallow: /data/cache/
+Disallow: /*sort=
+Disallow: /*sfl=
+Disallow: /*sca=
+Disallow: /*stx=
+Disallow: /*sop=
+Disallow: /*sst=
+Disallow: /*sod=
+Disallow: /*c_id=
+Disallow: /*page=
+
+# =============================================
+# Googlebot-Image - 이미지 검색 허용
+# =============================================
+User-agent: Googlebot-Image
+Disallow: /data/tmp/
+Disallow: /data/cache/
+Disallow: /theme/
+
+# =============================================
+# Naverbot & Yeti - 네이버 검색 허용 + 쿼리 차단
+# =============================================
+User-agent: Naverbot
+User-agent: Yeti
+Crawl-delay: 10
+Disallow: /bbs/board.php
+Disallow: /bbs/login.php
+Disallow: /bbs/login_check.php
+Disallow: /bbs/logout.php
+Disallow: /bbs/register.php
+Disallow: /bbs/register_form.php
+Disallow: /bbs/password.php
+Disallow: /bbs/write.php
+Disallow: /bbs/write_update.php
+Disallow: /bbs/write_token.php
+Disallow: /bbs/delete.php
+Disallow: /bbs/delete_comment.php
+Disallow: /bbs/comment_update.php
+Disallow: /bbs/search.php
+Disallow: /bbs/download.php
+Disallow: /bbs/profile.php
+Disallow: /bbs/member_info.php
+Disallow: /bbs/point.php
+Disallow: /bbs/memo.php
+Disallow: /adm/
+Disallow: /admin/
+Disallow: /theme/
+Disallow: /plugin/
+Disallow: /extend/
+Disallow: /data/file/
+Disallow: /data/tmp/
+Disallow: /data/cache/
+Disallow: /*sort=
+Disallow: /*sfl=
+Disallow: /*sca=
+Disallow: /*stx=
+Disallow: /*sop=
+Disallow: /*sst=
+
 [DATES] sample: []
 
 [RETRY without noise filter]
 [DATES] sample: []
-====================================================================================================
-URL: https://sncwc.or.kr/robots.txt
-status=200 final=https://sncwc.or.kr/robots.txt encoding=utf-8 bytes=140
-title: 
-body (short):  User-agent: * Crawl-delay: 60 Disallow: /*.swf$ Disallow: /*.jpg$ Disallow: /*.gif$ Disallow: /*.png$ Disallow: /*.js$
-====================================================================================================
-URL: https://www.gngsw.or.kr/robots.txt
-status=200 final=https://www.gngsw.or.kr/robots.txt encoding=UTF-8 bytes=4266
-title: 
-
-[GREP] Disallow|User-agent
-   ... # 네이버 검색/광고 크롤러 전체 대소문자 예외 처리 추가 SetEnvIfNoCase User-Agent "Yeti" !bad_bot SetEnvIfNoCase User-Agent "Naver" !bad_bot # ============================================= # [치명적] 무단 수집 및 트래픽 유발 봇 명시적 차단 # ============================================= User-agent: Amazonbot Disallow: / User-agent: Baiduspider Disallow: / User-agent: Yandex Disallow: / User-agent: SemrushBot Disallow: / User-agent: AhrefsBot Disallow: / User-agent: DotBot Disallow: / User
-   ... # 네이버 검색/광고 크롤러 전체 대소문자 예외 처리 추가 SetEnvIfNoCase User-Agent "Yeti" !bad_bot SetEnvIfNoCase User-Agent "Naver" !bad_bot # ============================================= # [치명적] 무단 수집 및 트래픽 유발 봇 명시적 차단 # ============================================= User-agent: Amazonbot Disallow: / User-agent: Baiduspider Disallow: / User-agent: Yandex Disallow: / User-agent: SemrushBot Disallow: / User-agent: AhrefsBot Disallow: / User-agent: DotBot Disallow: / User-agent: Rogerbot Disallow: / User-agent: 
-   ...  User-Agent "Yeti" !bad_bot SetEnvIfNoCase User-Agent "Naver" !bad_bot # ============================================= # [치명적] 무단 수집 및 트래픽 유발 봇 명시적 차단 # ============================================= User-agent: Amazonbot Disallow: / User-agent: Baiduspider Disallow: / User-agent: Yandex Disallow: / User-agent: SemrushBot Disallow: / User-agent: AhrefsBot Disallow: / User-agent: DotBot Disallow: / User-agent: Rogerbot Disallow: / User-agent: MJ12bot Disallow: / User-agent: GPTBot Disallow: / User-agent: ClaudeBot Disallow: / User-agent: Applebot Disallow: / # =================================
-   ... d_bot SetEnvIfNoCase User-Agent "Naver" !bad_bot # ============================================= # [치명적] 무단 수집 및 트래픽 유발 봇 명시적 차단 # ============================================= User-agent: Amazonbot Disallow: / User-agent: Baiduspider Disallow: / User-agent: Yandex Disallow: / User-agent: SemrushBot Disallow: / User-agent: AhrefsBot Disallow: / User-agent: DotBot Disallow: / User-agent: Rogerbot Disallow: / User-agent: MJ12bot Disallow: / User-agent: GPTBot Disallow: / User-agent: ClaudeBot Disallow: / User-agent: Applebot Disallow: / # ============================================= # 모든 봇 
-   ... fNoCase User-Agent "Naver" !bad_bot # ============================================= # [치명적] 무단 수집 및 트래픽 유발 봇 명시적 차단 # ============================================= User-agent: Amazonbot Disallow: / User-agent: Baiduspider Disallow: / User-agent: Yandex Disallow: / User-agent: SemrushBot Disallow: / User-agent: AhrefsBot Disallow: / User-agent: DotBot Disallow: / User-agent: Rogerbot Disallow: / User-agent: MJ12bot Disallow: / User-agent: GPTBot Disallow: / User-agent: ClaudeBot Disallow: / User-agent: Applebot Disallow: / # ============================================= # 모든 봇 기본 차단 (기타 잡다한 스
-   ... r" !bad_bot # ============================================= # [치명적] 무단 수집 및 트래픽 유발 봇 명시적 차단 # ============================================= User-agent: Amazonbot Disallow: / User-agent: Baiduspider Disallow: / User-agent: Yandex Disallow: / User-agent: SemrushBot Disallow: / User-agent: AhrefsBot Disallow: / User-agent: DotBot Disallow: / User-agent: Rogerbot Disallow: / User-agent: MJ12bot Disallow: / User-agent: GPTBot Disallow: / User-agent: ClaudeBot Disallow: / User-agent: Applebot Disallow: / # ============================================= # 모든 봇 기본 차단 (기타 잡다한 스크랩 봇 방어) # ===========
-   [SCRIPT src] []
-[DATES] sample: []
-
-[RETRY without noise filter]
-[DATES] sample: []
-====================================================================================================
-URL: http://www.tyrc.or.kr/robots.txt
-status=200 final=http://www.tyrc.or.kr/robots.txt encoding=utf-8 bytes=114
-title: 
-body (short): User-agent: * Disallow: /wp-admin/ Allow: /wp-admin/admin-ajax.php Sitemap: http://www.tyrc.or.kr/wp-sitemap.xml 
