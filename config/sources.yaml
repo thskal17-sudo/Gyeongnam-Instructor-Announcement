@@ -1163,7 +1163,43 @@ sources:
       detail: { fetch: true, body_selector: "div#bo_v_con", attachment_selector: a.view_file_download }
     notes: >-
       그누보드. robots.txt 없음(404). '청소년방과후아카데미 청소년프로그램 외부강사모집'(2026-12-04)이 여기에만 올라왔다
-  - { id: gn_lifelong_centers, name: 시군 평생학습관·여성회관·청소년수련관 (묶음), org_type: local_public, tier: 3, enabled: false, homepage: TODO, adapter: { type: html_list, list_url: TODO }, notes: "사이트가 있는 곳만 개별 분리(cw_lll, gh_lll, gn_youth_notice). 2026-10-08 러너 확인: 김해시여성센터(ghwomencenter.or.kr) 연결 시간초과, 김해시 청소년센터는 김해시청 하위 메뉴뿐(게시판 없음), cwyouth.or.kr 은 응답이 깨져 확인 못 함. 2026-12-05 국내 중계로 18개 시군청 누리집을 훑어 진주·거창 청소년수련관, 통영 청소년수련원·청소년문화의집을 jj_youth·gc_youth·ty_youth·ty_yc 로 넣었다. 의령청소년문화의집(yuc.or.kr)은 robots.txt 가 /community/ 를 막고, 하동군청소년수련원(hadongyouth.or.kr)은 접속 안 됨(500), 고성군청소년센터 온(gsyon.or.kr)은 강좌·수강생 공지뿐이라 넣지 않는다" }
+  # --- 복지관 (2026-12-13, 18개 시군청 누리집에서 복지관 링크를 찾아 국내 중계로 열었다) ---
+  # 창원 노인종합복지관(성산·의창·마산합포 등)·하동 노인장애인종합복지관 강사 모집은 시군청 게시판에 함께 올라와 이미 들어온다
+  - id: ty_rc
+    name: 통영시장애인종합복지관 공지사항
+    org_type: private
+    tier: 3
+    homepage: http://www.tyrc.or.kr/
+    verified: true
+    adapter:
+      type: html_list
+      list_url: http://www.tyrc.or.kr/center-news/?pageid={page}
+      row_selector: div.kboard-list table tbody tr
+      title_selector: td.kboard-list-title a
+      date_selector: td.kboard-list-date     # '2026.11.27'
+      keywords: [강사, 강사진, 외부강사, 지도자, 지도사, 인력풀, 튜터, 코치]
+      paging: { max_pages: 1 }
+      detail: { fetch: true, body_selector: div.kboard-document-wrap }
+    notes: 워드프레스 kboard. robots.txt 는 /wp-admin/ 만 막는다. 국내 중계로 열린다(2026-12-13)
+  - id: sc_cwc
+    name: 산엔청복지관 공지사항
+    org_type: private
+    tier: 3
+    homepage: https://sncwc.or.kr/
+    verified: true
+    adapter:
+      type: html_list
+      list_url: "https://sncwc.or.kr/%EC%95%8C%EB%A6%BC%EB%A7%88%EB%8B%B9/%EA%B3%B5%EC%A7%80%EC%82%AC%ED%95%AD/?pg={page}"
+      # 목록에 날짜 칸이 없다(제목만). 키워드로 강사 모집만 고르고 상세를 연다
+      row_selector: div.none dl dd
+      title_selector: a
+      keywords: [강사, 강사진, 외부강사, 지도자, 지도사, 인력풀, 튜터, 코치]
+      paging: { max_pages: 1 }
+      detail: { fetch: true }
+    notes: >-
+      산청군 종합사회복지관. robots.txt 는 이미지·스크립트 파일만 막는다(Crawl-delay 60, 하루 몇 번 목록 한 쪽만 읽는다).
+      채용·공고(조리보조원·주간활동센터 인력·입찰)가 섞여 있어 키워드로 거른다
+  - { id: gn_lifelong_centers, name: 시군 평생학습관·여성회관·청소년수련관 (묶음), org_type: local_public, tier: 3, enabled: false, homepage: TODO, adapter: { type: html_list, list_url: TODO }, notes: "사이트가 있는 곳만 개별 분리(cw_lll, gh_lll, gn_youth_notice). 2026-10-08 러너 확인: 김해시여성센터(ghwomencenter.or.kr) 연결 시간초과, 김해시 청소년센터는 김해시청 하위 메뉴뿐(게시판 없음), cwyouth.or.kr 은 응답이 깨져 확인 못 함. 2026-12-05 국내 중계로 18개 시군청 누리집을 훑어 진주·거창 청소년수련관, 통영 청소년수련원·청소년문화의집을 jj_youth·gc_youth·ty_youth·ty_yc 로 넣었다. 의령청소년문화의집(yuc.or.kr)은 robots.txt 가 /community/ 를 막고, 하동군청소년수련원(hadongyouth.or.kr)은 접속 안 됨(500), 고성군청소년센터 온(gsyon.or.kr)은 강좌·수강생 공지뿐이라 넣지 않는다. 2026-12-13 복지관: 통영시장애인종합복지관(ty_rc)·산엔청복지관(sc_cwc)을 넣었다. 통영시종합사회복지관(tycwc.or.kr)·고성군종합사회복지관(gngsw.or.kr)은 robots.txt 가 User-agent * 를 막아 넣지 않고, 도남사회복지관(donamswc.or.kr)·하동 노인장애인종합복지관(hdwelfare.or.kr)은 첫 화면에 게시판 링크가 없다(하동은 군청 게시판으로 들어온다)" }
 
 # ---------------------------------------------------------------------------
 # Tier 3-B. 중앙정부 산하 공공기관 (경남 소재 본사·지사·캠퍼스)  — Phase 2~3
