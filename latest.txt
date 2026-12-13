@@ -1,97 +1,185 @@
 ====================================================================================================
-URL: http://www.donamswc.or.kr/
-status=200 final=http://www.donamswc.or.kr/ encoding=UTF-8 bytes=403
-title: 도남사회복지관
-body (short): <!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd"> <html xmlns="http://www.w3.org/1999/xhtml" lang="ko" xml:lang="ko"> <head> <meta http-equiv="Content-Type" content="text/html; charset=utf-8" /> <title>도남사회복지관</title> <script type="text/javascript">location.href="./main/main.php";</script> </head> <body> </body> </html>
-====================================================================================================
-URL: http://www.tyrc.or.kr/
-status=200 final=http://www.tyrc.or.kr/ encoding=UTF-8 bytes=168403
-title: 통영시장애인종합복지관 – 통영시장애인종합복지관
-
-[TABLE] div.elementor-shortcode > div#kboard-default-latest > table  rows=5
-   row: tr -> th.kboard-latest-title:제목 | th.kboard-latest-date:작성일
-   row: tr -> td.kboard-latest-title:통영시장애인종합복지관과 함께하는 「SNS 온라인 | td.kboard-latest-date:2026.11.10
-      td.kboard-latest-title :: own='' all='통영시장애인종합복지관과 함께하는 「SNS 온라인 이벤트 4탄」 당첨자 발표'
-      a href=http://www.tyrc.or.kr/?kboard_content_redirect=6199 onclick= :: own='' all='통영시장애인종합복지관과 함께하는 「SNS 온라인 이벤트 4탄」 당첨자 발표'
-      div.kboard-default-cut-strings :: own='통영시장애인종합복지관과 함께하는 「SNS 온라인 이벤트 4탄」 당첨자 발' all='통영시장애인종합복지관과 함께하는 「SNS 온라인 이벤트 4탄」 당첨자 발표'
-      td.kboard-latest-date :: own='2026.11.10' all='2026.11.10'
-
-[TABLE] div.elementor-shortcode > div#kboard-default-latest > table  rows=5
-   row: tr -> th.kboard-latest-title:제목 | th.kboard-latest-date:작성일
-   row: tr -> td.kboard-latest-title:[2026-68호] I got everythin | td.kboard-latest-date:2026.12.11
-      td.kboard-latest-title :: own='' all='[2026-68호] I got everything 카페 통영시청점 직원 (바리스타-계약직)'
-      a href=http://www.tyrc.or.kr/?kboard_content_redirect=6233 onclick= :: own='' all='[2026-68호] I got everything 카페 통영시청점 직원 (바리스타-계약직)'
-      div.kboard-default-cut-strings :: own='[2026-68호] I got everything 카페 통영시청점 직원 ' all='[2026-68호] I got everything 카페 통영시청점 직원 (바리스타-계약직)'
-      td.kboard-latest-date :: own='2026.12.11' all='2026.12.11'
-
-[LIST] div.elementor-shortcode > div#kboard-pure-gallery-list > ul.kboard-pure-gallery-list  items=4
-   li: li.kboard-list-item -> 통영시장애인종합복지관, 통영시광도면바르게살기위원회,  통영고려병원, 통영비전포럼과 함께하는 '2026년 사랑의 김장나눔 행사' 통영시장애인종합복지관
-      a href=/photo-gallery/?uid=6225&mod=document#kboard-document onclick= :: own='' all='통영시장애인종합복지관, 통영시광도면바르게살기위원회,  통영고려병원, 통영비전포럼과 함께하는'
-      div.kboard-list-title :: own='' all='통영시장애인종합복지관, 통영시광도면바르게살기위원회,  통영고려병원, 통영비전포럼과 함께하는'
-      div.kboard-pure-gallery-cut-strings :: own='통영시장애인종합복지관, 통영시광도면바르게살기위원회,  통영고려병원, 통영' all='통영시장애인종합복지관, 통영시광도면바르게살기위원회,  통영고려병원, 통영비전포럼과 함께하는'
-      div.kboard-list-user :: own='통영시장애인종합복지관' all='통영시장애인종합복지관'
-[DATES] sample: ['2026.11.10', '2026.11.02', '2026.10.27', '2026.10.19', '2026.12.11']
-
-[ANCHORS] most common link paths
-   x8 tbody > tr > td.kboard-latest-title > a  href=http://www.tyrc.or.kr/?kboard_content_redirect=6199  text='통영시장애인종합복지관과 함께하는 「SNS 온라인 이벤트 4탄」 당첨자 발'
-      row? tr :: '통영시장애인종합복지관과 함께하는 「SNS 온라인 이벤트 4탄」 당첨자 발표 2026.11.10'
-   x4 div#kboard-pure-gallery-list > ul.kboard-pure-gallery-list > li.kboard-list-item > a  href=/photo-gallery/?uid=6225&mod=document#kboard-document  text='통영시장애인종합복지관, 통영시광도면바르게살기위원회,  통영고려병원, 통영'
-      row? li.kboard-list-item :: "통영시장애인종합복지관, 통영시광도면바르게살기위원회,  통영고려병원, 통영비전포럼과 함께하는 '2026년 사랑의 김장나눔 행사' 통영시장애인종합복지관"
-
-[LINKS] board candidates (6)
-   '공지사항' -> http://www.tyrc.or.kr/center-news/
-   '마을 게시판' -> http://www.tyrc.or.kr/village-news/
-   '2026년 발달장애인가족휴식지원사업(2차힐링캠프)참여자' -> http://www.tyrc.or.kr/?kboard_content_redirect=6186
-   '[2026-68호] I got everything 카페' -> http://www.tyrc.or.kr/?kboard_content_redirect=6233
-   '[2026-67호]카페 I got everything ' -> http://www.tyrc.or.kr/?kboard_content_redirect=6226
-   '[2026-66호]통영시장애인종합복지관 직원(사회복지사' -> http://www.tyrc.or.kr/?kboard_content_redirect=6214
-====================================================================================================
-URL: http://www.tycwc.or.kr/
-status=200 final=http://www.tycwc.or.kr/main/main.php encoding=utf-8 bytes=44657
+URL: http://www.tycwc.or.kr/pbbs/bbs/board.php?bo_table=recruit
+status=200 final=http://www.tycwc.or.kr/pbbs/bbs/board.php?bo_table=recruit encoding=utf-8 bytes=48613
 title: 통영시종합사회복지관
 
-[LIST] div#bbs1c1.cont.on > div.w > ul.lst  items=3
-   li: li -> 통영 이주노동자 온라인 사진전시회(소감 이벤트 진행중입니다!) 12.11
-      span.tit :: own='' all='통영 이주노동자 온라인 사진전시회(소감 이벤트 진행중입니다!)'
-      a href=http://www.tycwc.or.kr/pbbs/bbs/board.php?bo_table=notice&wr_id=2798 onclick= :: own='통영 이주노동자 온라인 사진전시회(소감 이벤트 진행중입니다!)' all='통영 이주노동자 온라인 사진전시회(소감 이벤트 진행중입니다!)'
-      span.date :: own='12.11' all='12.11'
+[GREP] Disallow|User-agent
+   (없음)
+   [SCRIPT src] ['http://www.tycwc.or.kr/js/jquery.min.js', 'http://www.tycwc.or.kr/js/gnb.js', 'http://www.tycwc.or.kr/js/jquery.easing.1.3.js', 'http://www.tycwc.or.kr/js/gnb_mobile.js', 'http://www.tycwc.or.kr/js/slick.js', 'http://www.tycwc.or.kr/js/sub.js?ver=20260614001', 'http://www.tycwc.or.kr/js/common.js?ver=20260614001', 'http://www.tycwc.or.kr/pbbs/js/common.js?ver=20260614001', 'http://www.tycwc.or.kr/js/jquery.rwdImageMaps.min.js']
 
-[LIST] div#bbs1c2.cont > div.w > ul.lst  items=3
-   li: li -> 통영시종합사회복지관 노인사회활동지원사업 직원 채용 최종합격자 공고 12.09
-      span.tit :: own='' all='통영시종합사회복지관 노인사회활동지원사업 직원 채용 최종합격자 공고'
-      a href=http://www.tycwc.or.kr/pbbs/bbs/board.php?bo_table=recruit&wr_id=477 onclick= :: own='통영시종합사회복지관 노인사회활동지원사업 직원 채용 최종합격자 공고' all='통영시종합사회복지관 노인사회활동지원사업 직원 채용 최종합격자 공고'
-      span.date :: own='12.09' all='12.09'
+[RAW HTML] table.table_board > tbody > tr
+<tr class="">
+<td class="t_layout_tc bl">
+            466            </td>
+<td class="bl br tl">
+<a href="http://www.tycwc.or.kr/pbbs/bbs/board.php?bo_table=recruit&amp;wr_id=477">
+<span class="subject"> 통영시종합사회복지관 노인사회활동지원사업 직원 채용 최종합격자 공고                    
+					 </span>
+<span class="ico_sp">
+<img alt="인기글" src="http://www.tycwc.or.kr/pbbs/skin/board/basic/img/icon_hot.gif"/> </span>
+</a>
+<p class="m_con_b">
+<!--&nbsp;&nbsp;&nbsp;-->
+				 2026-12-09				 </p>
+</td>
+<td class="m_layout_tc br">통영시종합사회복지관</td>
+<td class="m_layout_tc br">2026-12-09</td>
+<td class="b_layout_tc br">107</td>
+<!-- -->
+</tr>
 
-[LIST] div#bbs1c3.cont > div.w > ul.lst  items=3
-   li: li -> 2026년 감사의밤 '별이 빛나는 밤' 12.09
-      span.tit :: own='' all="2026년 감사의밤 '별이 빛나는 밤'"
-      a href=http://www.tycwc.or.kr/pbbs/bbs/board.php?bo_table=press&wr_id=621 onclick= :: own="2026년 감사의밤 '별이 빛나는 밤'" all="2026년 감사의밤 '별이 빛나는 밤'"
-      span.date :: own='12.09' all='12.09'
-[DATES] sample: []
+[TABLE] form#fboardlist > div.table_wrap > table.table_board  rows=16
+   row: tr -> th.t_layout_tc.bl:번호 | th.bl:제목 | th.m_layout_tc.bl:작성자 | th.m_layout_tc.br:등록일 | th.b_layout_tc.br:조회
+   row: tr -> td.t_layout_tc.bl:466 | td.bl.br.tl:통영시종합사회복지관 노인사회활동지원사업 직원 채 | td.m_layout_tc.br:통영시종합사회복지관 | td.m_layout_tc.br:2026-12-09 | td.b_layout_tc.br:107
+      td.t_layout_tc.bl :: own='466' all='466'
+      td.bl.br.tl :: own='' all='통영시종합사회복지관 노인사회활동지원사업 직원 채용 최종합격자 공고 2026-12-09'
+      a href=http://www.tycwc.or.kr/pbbs/bbs/board.php?bo_table=recruit&wr_id=477 onclick= :: own='' all='통영시종합사회복지관 노인사회활동지원사업 직원 채용 최종합격자 공고'
+      span.subject :: own='통영시종합사회복지관 노인사회활동지원사업 직원 채용 최종합격자 공고' all='통영시종합사회복지관 노인사회활동지원사업 직원 채용 최종합격자 공고'
+      p.m_con_b :: own='&nbsp;&nbsp;&nbsp;\n\t\t\t\t 2026-12-09' all='2026-12-09'
+      td.m_layout_tc.br :: own='통영시종합사회복지관' all='통영시종합사회복지관'
+      td.m_layout_tc.br :: own='2026-12-09' all='2026-12-09'
+      td.b_layout_tc.br :: own='107' all='107'
+
+[PAGING] /pbbs/bbs/board.php?bo_table=recruit&sop=and&sst=wr_datetime&sod=desc&sfl=&stx=&sca=&page=1
+[DATES] sample: ['2026-12-09', '2026-12-09', '2026-12-09', '2026-12-09', '2026-12-03']
 
 [ANCHORS] most common link paths
-   x9 ul.lst > li > span.tit > a  href=http://www.tycwc.or.kr/pbbs/bbs/board.php?bo_table=notice&wr_id=2798  text='통영 이주노동자 온라인 사진전시회(소감 이벤트 진행중입니다!)'
-      row? li :: '통영 이주노동자 온라인 사진전시회(소감 이벤트 진행중입니다!) 12.11'
+   x15 tbody > tr > td.bl.br.tl > a  href=http://www.tycwc.or.kr/pbbs/bbs/board.php?bo_table=recruit&wr_id=477  text='통영시종합사회복지관 노인사회활동지원사업 직원 채용 최종합격자 공고'
+      row? tr :: '466 통영시종합사회복지관 노인사회활동지원사업 직원 채용 최종합격자 공고 2026-12-09 통영시종합사회복지관 2026-12-09 107'
 
-[LINKS] board candidates (11)
-   '' -> http://www.tycwc.or.kr/pbbs/bbs/board.php?bo_table=notice&wr_id=2789
+[LINKS] board candidates (32)
    '복지관소식' -> http://www.tycwc.or.kr/pbbs/bbs/board.php?bo_table=notice
    '채용공고' -> http://www.tycwc.or.kr/pbbs/bbs/board.php?bo_table=recruit
    '소식지' -> http://www.tycwc.or.kr/pbbs/bbs/board.php?bo_table=news
-   '통영 이주노동자 온라인 사진전시회(소감 이벤트 진행중입' -> http://www.tycwc.or.kr/pbbs/bbs/board.php?bo_table=notice&wr_id=2798
-   "[홍보] 통영실버연극단의 세번째 작품! '청춘일기' 공" -> http://www.tycwc.or.kr/pbbs/bbs/board.php?bo_table=notice&wr_id=2797
-   "2027년 청소년 자원봉사동아리 '레볼루션' 신규 참여" -> http://www.tycwc.or.kr/pbbs/bbs/board.php?bo_table=notice&wr_id=2796
+   '등록일' -> http://www.tycwc.or.kr/pbbs/bbs/board.php?bo_table=recruit&sop=and&sst=wr_datetime&sod=desc&sfl=&stx=&sca=&page=1
+   '조회' -> http://www.tycwc.or.kr/pbbs/bbs/board.php?bo_table=recruit&sop=and&sst=wr_hit&sod=desc&sfl=&stx=&sca=&page=1
    '통영시종합사회복지관 노인사회활동지원사업 직원 채용 최종' -> http://www.tycwc.or.kr/pbbs/bbs/board.php?bo_table=recruit&wr_id=477
    '통영시종합사회복지관 직원 최종합격자 공고 [노인맞춤돌봄' -> http://www.tycwc.or.kr/pbbs/bbs/board.php?bo_table=recruit&wr_id=476
    '통영시종합사회복지관 노인사회활동지원사업 직원 채용 서류' -> http://www.tycwc.or.kr/pbbs/bbs/board.php?bo_table=recruit&wr_id=475
+   '통영시종합사회복지관 직원 서류합격자 공고 [노인맞춤돌봄' -> http://www.tycwc.or.kr/pbbs/bbs/board.php?bo_table=recruit&wr_id=474
+   '통영시종합사회복지관 직원 채용 공고 [노인맞춤돌봄서비스' -> http://www.tycwc.or.kr/pbbs/bbs/board.php?bo_table=recruit&wr_id=473
+   '통영시종합사회복지관 그냥드림사업 전담인력 채용 공고 계' -> http://www.tycwc.or.kr/pbbs/bbs/board.php?bo_table=recruit&wr_id=472
+   '통영시종합사회복지관 노인사회활동지원사업  직원 채용 공' -> http://www.tycwc.or.kr/pbbs/bbs/board.php?bo_table=recruit&wr_id=471
+   '노인맞춤돌봄서비스 수행인력_생활지원사 채용공고' -> http://www.tycwc.or.kr/pbbs/bbs/board.php?bo_table=recruit&wr_id=470
+   '통영시종합사회복지관 직원(조리사) 최종합격자 공고' -> http://www.tycwc.or.kr/pbbs/bbs/board.php?bo_table=recruit&wr_id=469
+   '통영시종합사회복지관 직원(조리사) 서류합격자 공고' -> http://www.tycwc.or.kr/pbbs/bbs/board.php?bo_table=recruit&wr_id=468
+   '통영시종합사회복지관 직원(조리사) 채용 공고 계획' -> http://www.tycwc.or.kr/pbbs/bbs/board.php?bo_table=recruit&wr_id=467
+   '노인맞춤돌봄서비스 수행인력(생활지원사) 최종합격자 공고' -> http://www.tycwc.or.kr/pbbs/bbs/board.php?bo_table=recruit&wr_id=466
+   '노인맞춤돌봄서비스 수행인력(생활지원사) 서류합격자 공고' -> http://www.tycwc.or.kr/pbbs/bbs/board.php?bo_table=recruit&wr_id=465
+   '노인맞춤돌봄서비스 수행인력(생활지원사) 채용 공고' -> http://www.tycwc.or.kr/pbbs/bbs/board.php?bo_table=recruit&wr_id=464
+   '통영시종합사회복지관 노인사회활동지원사업 최종 합격자 공' -> http://www.tycwc.or.kr/pbbs/bbs/board.php?bo_table=recruit&wr_id=463
+   '글쓰기' -> http://www.tycwc.or.kr/pbbs/bbs/write.php?bo_table=recruit
+   '2' -> http://www.tycwc.or.kr/pbbs/bbs/board.php?bo_table=recruit&page=2
+   '3' -> http://www.tycwc.or.kr/pbbs/bbs/board.php?bo_table=recruit&page=3
+   '4' -> http://www.tycwc.or.kr/pbbs/bbs/board.php?bo_table=recruit&page=4
+   '5' -> http://www.tycwc.or.kr/pbbs/bbs/board.php?bo_table=recruit&page=5
+   '6' -> http://www.tycwc.or.kr/pbbs/bbs/board.php?bo_table=recruit&page=6
+   '7' -> http://www.tycwc.or.kr/pbbs/bbs/board.php?bo_table=recruit&page=7
+   '8' -> http://www.tycwc.or.kr/pbbs/bbs/board.php?bo_table=recruit&page=8
+   '9' -> http://www.tycwc.or.kr/pbbs/bbs/board.php?bo_table=recruit&page=9
+   '10' -> http://www.tycwc.or.kr/pbbs/bbs/board.php?bo_table=recruit&page=10
+   '' -> http://www.tycwc.or.kr/pbbs/bbs/board.php?bo_table=recruit&page=32
    '통영시종합사회복지관' -> http://www.tycwc.or.kr/pbbs/bbs/board.php?bo_table=employee_notice
 ====================================================================================================
-URL: http://www.gngsw.or.kr/main/main.php
-status=200 final=https://www.gngsw.or.kr/main/main.php encoding=utf-8 bytes=28733
+URL: https://sncwc.or.kr/%ec%95%8c%eb%a6%bc%eb%a7%88%eb%8b%b9/%ea%b3%b5%ec%a7%80%ec%82%ac%ed%95%ad/
+status=200 final=https://sncwc.or.kr/%EC%95%8C%EB%A6%BC%EB%A7%88%EB%8B%B9/%EA%B3%B5%EC%A7%80%EC%82%AC%ED%95%AD/ encoding=UTF-8 bytes=53637
+title: 산엔청복지관 » 공지사항 » 1페이지
+
+[GREP] Disallow|User-agent
+   (없음)
+   [SCRIPT src] ['https://sncwc.or.kr/wordpress/wp-includes/js/jquery/jquery.min.js?ver=3.7.1', 'https://sncwc.or.kr/wordpress/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1', '/iez14/js/ez_menu_151120/script.min.js', '/iez14/js/ez_submenu_160819/script.min.js', '/iez14/js/ez_slider_160323/script.min.js', '/iez14/js/ez_left_menu_140113/script.min.js', '/iez14/js/ez_link/script.min.js', '/iez14/js/ez_mmenu_210628/script.min.js', 'https://sncwc.or.kr/wordpress/wp-content/themes/ez_responsive/js/mmenu.js', 'https://sncwc.or.kr/wordpress/wp-content/themes/ez_responsive/js/menu_fixed.js', '/iez14/js/script.min.js', '/iez14/__tmp/restmp_a33feb8c33128a449af77cf19d6003fe.20220428164027.js']
+
+[RAW HTML] table.boardwrite > tbody > tr
+<tr><td class="line" colspan="2"></td></tr>
+
+[TABLE] form > div#write_tab > table.boardwrite  rows=11
+   row: tr -> td.line:
+   row: tr -> th:카테고리 | td.in:전체 본관 분관 채용·공고
+      th :: own='카테고리' all='카테고리'
+      td.in :: own='' all='전체 본관 분관 채용·공고'
+      select :: own='' all='전체 본관 분관 채용·공고'
+      option :: own='전체' all='전체'
+      option :: own='본관' all='본관'
+      option :: own='분관' all='분관'
+      option :: own='채용·공고' all='채용·공고'
+
+[LIST] div.copyright.clear-wrap > div.center-wrap > ul.lst.copy  items=3
+   li: li -> 본관(산청읍) : 우) 52218 경남 산청군 산청읍 중앙로 67 전화 : 055)974-4001~2 팩스 : 055)974-4003
+      span :: own='전화 : 055)974-4001~2' all='전화 : 055)974-4001~2'
+      span :: own='팩스 : 055)974-4003' all='팩스 : 055)974-4003'
+[DATES] sample: []
+
+[ANCHORS] most common link paths
+   x10 div.none > dl > dd > a  href=?pg=1&no=10981  text='[공고 제2026-085호 ] 2026년 산엔청복지관 조리보조원 및 주간'
+   x1 div.center-wrap > ul.lst.copy > li > a  href=/wp_login/ {'target': '_blank'} text='San&Cheong'
+      row? li :: 'Copyright by San&Cheong Community Welfare Center. All rights Reserved'
+
+[LINKS] board candidates (20)
+   '알림마당' -> https://sncwc.or.kr/알림마당/공지사항/
+   '보도자료' -> https://sncwc.or.kr/알림마당/보도자료/
+   '복지관 갤러리' -> https://sncwc.or.kr/알림마당/복지관-갤러리/
+   '협약단체소개' -> https://sncwc.or.kr/알림마당/협약단체소개/
+   '복지관련정보' -> https://sncwc.or.kr/알림마당/복지관련정보/
+   '인권자료실' -> https://sncwc.or.kr/알림마당/인권자료실/
+   '일정안내' -> https://sncwc.or.kr/알림마당/일정안내/
+   '식단표' -> https://sncwc.or.kr/알림마당/식단표/본관/
+   '분관' -> https://sncwc.or.kr/알림마당/식단표/분관/
+   '소식지/관보' -> https://sncwc.or.kr/알림마당/소식지-관보/
+   '홍보영상' -> https://sncwc.or.kr/알림마당/홍보영상/
+   '직원전용방' -> https://sncwc.or.kr/employee/e_notice/
+   '[공고 제2026-085호 ] 2026년 산엔청복지관 ' -> https://sncwc.or.kr/%EC%95%8C%EB%A6%BC%EB%A7%88%EB%8B%B9/%EA%B3%B5%EC%A7%80%EC%82%AC%ED%95%AD/?pg=1&no=10981
+   '[공고 제2026-084호] 2027년 산엔청복지관 [' -> https://sncwc.or.kr/%EC%95%8C%EB%A6%BC%EB%A7%88%EB%8B%B9/%EA%B3%B5%EC%A7%80%EC%82%AC%ED%95%AD/?pg=1&no=10970
+   '[공고 제2026-083호] 2027년 산엔청복지관 식' -> https://sncwc.or.kr/%EC%95%8C%EB%A6%BC%EB%A7%88%EB%8B%B9/%EA%B3%B5%EC%A7%80%EC%82%AC%ED%95%AD/?pg=1&no=10964
+   '[공고제2026--82호] 2026년 산엔청복지관 주간' -> https://sncwc.or.kr/%EC%95%8C%EB%A6%BC%EB%A7%88%EB%8B%B9/%EA%B3%B5%EC%A7%80%EC%82%AC%ED%95%AD/?pg=1&no=10952
+   '2026년 산엔청복지관 조리보조원(계약직) 채용 공고' -> https://sncwc.or.kr/%EC%95%8C%EB%A6%BC%EB%A7%88%EB%8B%B9/%EA%B3%B5%EC%A7%80%EC%82%AC%ED%95%AD/?pg=1&no=10937
+   '[공고 제2026-080호]2026년 김장행사 관련 식' -> https://sncwc.or.kr/%EC%95%8C%EB%A6%BC%EB%A7%88%EB%8B%B9/%EA%B3%B5%EC%A7%80%EC%82%AC%ED%95%AD/?pg=1&no=10934
+   '[채용공고 2026-079호] 2026년 산엔청 주간활' -> https://sncwc.or.kr/%EC%95%8C%EB%A6%BC%EB%A7%88%EB%8B%B9/%EA%B3%B5%EC%A7%80%EC%82%AC%ED%95%AD/?pg=1&no=10930
+   '[공고 제2026-078호] 2027년 산엔청복지관 [' -> https://sncwc.or.kr/%EC%95%8C%EB%A6%BC%EB%A7%88%EB%8B%B9/%EA%B3%B5%EC%A7%80%EC%82%AC%ED%95%AD/?pg=1&no=10928
+====================================================================================================
+URL: https://www.gngsw.or.kr/pbbs/bbs/board.php?bo_table=news
+status=200 final=https://www.gngsw.or.kr/pbbs/bbs/board.php?bo_table=news encoding=utf-8 bytes=36270
 title: 고성군종합사회복지관
-[DATES] sample: ['2026. 11. 23']
+
+[GREP] Disallow|User-agent
+   (없음)
+   [SCRIPT src] ['https://www.gngsw.or.kr/js/jquery.min.js', 'https://www.gngsw.or.kr/js/slick.js', 'https://www.gngsw.or.kr/js/animation.js', 'https://www.gngsw.or.kr/js/jquery.easing.1.3.js', 'https://www.gngsw.or.kr/js/gnb.js', 'https://www.gngsw.or.kr/js/gnb_mobile.js', 'https://www.gngsw.or.kr/js/TweenMax.min.js?ver=1.18.2', 'https://www.gngsw.or.kr/js/sub.js?ver=20260614001', 'https://www.gngsw.or.kr/js/common.js?ver=20260614001', 'https://www.gngsw.or.kr/pbbs/js/common.js?ver=20260614001']
+
+[RAW HTML] table.table_board > tbody > tr.bo_notice
+<tr class="bo_notice">
+<td class="t_layout_tc bl">
+<img <="" alt="공지사항" src="/images/bbs/bbs_icon_noti.gif" td=""/>
+</td><td class="bl br tl">
+<a href="https://www.gngsw.or.kr/pbbs/bbs/board.php?bo_table=news&amp;wr_id=251">
+<span class="subject"> 주민특강 참여자 모집                    
+					 </span>
+<span class="ico_sp">
+<img alt="첨부파일" src="https://www.gngsw.or.kr/pbbs/skin/board/basic/img/icon_file.gif"/> </span>
+</a>
+<p class="m_con_b">
+<!--&nbsp;&nbsp;&nbsp;-->
+				 2026-11-18				 </p>
+</td>
+<td class="m_layout_tc br">관리자</td>
+<td class="m_layout_tc br">2026-11-18</td>
+<td class="b_layout_tc br">70</td>
+<!-- -->
+</tr>
+
+[PAGING] /pbbs/bbs/board.php?bo_table=news&sop=and&sst=wr_datetime&sod=desc&sfl=&stx=&sca=&page=1
+[DATES] sample: ['2026-11-18', '2026-11-18', '2026-11-11', '2026-11-11', '2026-11-03']
 
 [RETRY without noise filter]
+
+[TABLE] form#fboardlist > div.table_wrap > table.table_board  rows=16
+   row: tr -> th.t_layout_tc.bl:번호 | th.bl:제목 | th.m_layout_tc.bl:작성자 | th.m_layout_tc.br:등록일 | th.b_layout_tc.br:조회
+   row: tr.bo_notice -> td.t_layout_tc.bl: | td.bl.br.tl:주민특강 참여자 모집 2026-11-18 | td.m_layout_tc.br:관리자 | td.m_layout_tc.br:2026-11-18 | td.b_layout_tc.br:70
+      td.bl.br.tl :: own='' all='주민특강 참여자 모집 2026-11-18'
+      a href=https://www.gngsw.or.kr/pbbs/bbs/board.php?bo_table=news&wr_id=251 onclick= :: own='' all='주민특강 참여자 모집'
+      span.subject :: own='주민특강 참여자 모집' all='주민특강 참여자 모집'
+      p.m_con_b :: own='&nbsp;&nbsp;&nbsp;\n\t\t\t\t 2026-11-18' all='2026-11-18'
+      td.m_layout_tc.br :: own='관리자' all='관리자'
+      td.m_layout_tc.br :: own='2026-11-18' all='2026-11-18'
+      td.b_layout_tc.br :: own='70' all='70'
 
 [LIST] div.gnb_wrap > div.gnbArea > ul#gnb.gnb  items=5
    li: li.menu1 -> 복지관 소개 인사말 미션과 비전 시설소개 조직현황 오시는 길
@@ -110,366 +198,194 @@ title: 고성군종합사회복지관
       li :: own='' all='오시는 길'
       a href=https://www.gngsw.or.kr/intro/loc.php onclick= :: own='오시는 길' all='오시는 길'
 
-[LIST] div.bbsArea > div.cont > ul.courseList  items=3
-   li: li -> 모집완료 매주 화요일 14:00~16:00 취약계층 일상행복 '당당한 일상자립' 참여자 모집
-      div.item :: own='' all="모집완료 매주 화요일 14:00~16:00 취약계층 일상행복 '당당한 일상자립' 참여자 모"
-      div.tagArea :: own='' all='모집완료'
-      span.tag.end :: own='모집완료' all='모집완료'
-      div.cont :: own='' all="매주 화요일 14:00~16:00 취약계층 일상행복 '당당한 일상자립' 참여자 모집"
-      p.class :: own='매주 화요일 14:00~16:00' all='매주 화요일 14:00~16:00'
-      p.subject :: own="취약계층 일상행복 '당당한 일상자립' 참여자 모집" all="취약계층 일상행복 '당당한 일상자립' 참여자 모집"
-[DATES] sample: ['2026. 11. 23']
+[PAGING] /pbbs/bbs/board.php?bo_table=news&sop=and&sst=wr_datetime&sod=desc&sfl=&stx=&sca=&page=1
+[DATES] sample: ['2026-11-18', '2026-11-18', '2026-11-11', '2026-11-11', '2026-11-03']
 
-[LINKS] board candidates (5)
+[LINKS] board candidates (12)
    '사업소식' -> https://www.gngsw.or.kr/pbbs/bbs/board.php?bo_table=news
    '소식지' -> https://www.gngsw.or.kr/pbbs/bbs/board.php?bo_table=ebook
    '열린마당' -> https://www.gngsw.or.kr/pbbs/bbs/board.php?bo_table=notice
-   '사랑의 목도리 만들기 자원봉사자 모집 고성군종합사회복지' -> https://gngsw.or.kr/pbbs/bbs/board.php?bo_table=news&wr_id=253
-   '주민특강 참여자 모집 고성군종합사회복지관에서 알려드립니' -> https://gngsw.or.kr/pbbs/bbs/board.php?bo_table=news&wr_id=251
+   '주민특강 참여자 모집' -> https://www.gngsw.or.kr/pbbs/bbs/board.php?bo_table=news&wr_id=251
+   '전통의 멋 한지공예 참여자 모집' -> https://www.gngsw.or.kr/pbbs/bbs/board.php?bo_table=news&wr_id=239
+   '슬기로운 여름방학생활 참여자 모집' -> https://www.gngsw.or.kr/pbbs/bbs/board.php?bo_table=news&wr_id=238
+   '사랑의 목도리 만들기 자원봉사자 모집' -> https://www.gngsw.or.kr/pbbs/bbs/board.php?bo_table=news&wr_id=253
+   '아이들과 함께하는 세대연결 미술활동 프로그램 세대이음 ' -> https://www.gngsw.or.kr/pbbs/bbs/board.php?bo_table=news&wr_id=247
+   '건강증진실 자원봉사자 모집' -> https://www.gngsw.or.kr/pbbs/bbs/board.php?bo_table=news&wr_id=246
+   '건강증진실 치매예방프로그램 4회차 웃음치료 참여자 모집' -> https://www.gngsw.or.kr/pbbs/bbs/board.php?bo_table=news&wr_id=243
+   "2026년 청년사회관계형성 '청년 연극단(모여락)' 참" -> https://www.gngsw.or.kr/pbbs/bbs/board.php?bo_table=news&wr_id=242
+   '가족기능강화 가족캠프 참여자 모집' -> https://www.gngsw.or.kr/pbbs/bbs/board.php?bo_table=news&wr_id=241
 ====================================================================================================
-URL: http://www.hdwelfare.or.kr/
-status=200 final=http://www.hdwelfare.or.kr/ encoding=ascii bytes=56
+URL: http://www.tyrc.or.kr/center-news/
+status=200 final=http://www.tyrc.or.kr/center-news/ encoding=UTF-8 bytes=129106
+title: 공지사항 – 통영시장애인종합복지관
+
+[GREP] Disallow|User-agent
+   (없음)
+   [SCRIPT src] ['http://www.tyrc.or.kr/wp-content/plugins/visitors-traffic-real-time-statistics/js/front.js?ver=6.0.1', 'http://www.tyrc.or.kr/wp-includes/js/jquery/jquery.min.js?ver=3.6.0', 'http://www.tyrc.or.kr/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.3.2', 'https://www.googletagmanager.com/gtag/js?id=G-GZ0N8JVH0E', 'http://www.tyrc.or.kr/wp-content/plugins/image-map-pro-wordpress/js/image-map-pro.min.js?ver=5.3.2', 'http://www.tyrc.or.kr/wp-content/plugins/kboard/template/js/script.js?ver=5.6', 'http://www.tyrc.or.kr/wp-content/plugins/elementor-pro/assets/lib/smartmenus/jquery.smartmenus.min.js?ver=1.0.1', 'http://www.tyrc.or.kr/wp-content/plugins/bdthemes-element-pack/assets/js/bdt-uikit.min.js?ver=3.5.5', 'http://www.tyrc.or.kr/wp-content/plugins/bdthemes-element-pack/assets/js/bdt-uikit-icons.min.js?ver=3.5.5', 'http://www.tyrc.or.kr/wp-content/plugins/elementor/assets/js/webpack.runtime.min.js?ver=3.6.8', 'http://www.tyrc.or.kr/wp-content/plugins/elementor/assets/js/frontend-modules.min.js?ver=3.6.8', 'http://www.tyrc.or.kr/wp-content/plugins/elementor/assets/lib/waypoints/waypoints.min.js?ver=4.0.2']
+
+[RAW HTML] table > tbody > tr.kboard-list-notice
+<tr class="kboard-list-notice">
+<td class="kboard-list-uid">공지사항</td>
+<td class="kboard-list-title">
+<a href="/center-news/?uid=6214&amp;mod=document&amp;pageid=1">
+<div class="kboard-default-cut-strings">
+																								[2026-66호]통영시장애인종합복지관 직원(사회복지사-정규직) 공개채용 공고								<span class="kboard-comments-count"></span>
+</div>
+</a>
+<div class="kboard-mobile-contents">
+<span class="contents-item kboard-user">통영시장애인종합복지관</span>
+<span class="contents-separator kboard-date">|</span>
+<span class="contents-item kboard-date">2026.11.27</span>
+<span class="contents-separator kboard-vote">|</span>
+<span class="contents-item kboard-vote">추천 0</span>
+<span class="contents-separator kboard-view">|</span>
+<span class="contents-item kboard-view">조회 227</span>
+</div>
+</td>
+<td class="kboard-list-user">통영시장애인종합복지관</td>
+<td class="kboard-list-date">2026.11.27</td>
+<td class="kboard-list-vote">0</td>
+<td class="kboard-list-view">227</td>
+</tr>
+
+[RAW HTML] table > tbody > tr
+<tr class="">
+<td class="kboard-list-uid">1142</td>
+<td class="kboard-list-title">
+<a href="/center-news/?uid=6233&amp;mod=document&amp;pageid=1">
+<div class="kboard-default-cut-strings">
+																								[2026-68호] I got everything 카페 통영시청점 직원 (바리스타-계약직) 최종 합격자 공고								<span class="kboard-comments-count"></span>
+</div>
+</a>
+<div class="kboard-mobile-contents">
+<span class="contents-item kboard-user">통영시장애인종합복지관</span>
+<span class="contents-separator kboard-date">|</span>
+<span class="contents-item kboard-date">2026.12.11</span>
+<span class="contents-separator kboard-vote">|</span>
+<span class="contents-item kboard-vote">추천 0</span>
+<span class="contents-separator kboard-view">|</span>
+<span class="contents-item kboard-view">조회 16</span>
+</div>
+</td>
+<td class="kboard-list-user">통영시장애인종합복지관</td>
+<td class="kboard-list-date">2026.12.11</td>
+<td class="kboard-list-vote">0</td>
+<td class="kboard-list-view">16</td>
+</tr>
+[DATES] sample: ['2026.11.27', '2026.11.27', '2026.12.11', '2026.12.11', '2026.12.07']
+
+[RETRY without noise filter]
+
+[TABLE] div#kboard-default-list > div.kboard-list > table  rows=12
+   row: tr -> td.kboard-list-uid:번호 | td.kboard-list-title:제목 | td.kboard-list-user:작성자 | td.kboard-list-date:작성일 | td.kboard-list-vote:추천 | td.kboard-list-view:조회
+   row: tr.kboard-list-notice -> td.kboard-list-uid:공지사항 | td.kboard-list-title:[2026-66호]통영시장애인종합복지관 직원(사 | td.kboard-list-user:통영시장애인종합복지관 | td.kboard-list-date:2026.11.27 | td.kboard-list-vote:0 | td.kboard-list-view:227
+      td.kboard-list-uid :: own='공지사항' all='공지사항'
+      td.kboard-list-title :: own='' all='[2026-66호]통영시장애인종합복지관 직원(사회복지사-정규직) 공개채용 공고 통영시장애인'
+      a href=/center-news/?uid=6214&mod=document&pageid=1 onclick= :: own='' all='[2026-66호]통영시장애인종합복지관 직원(사회복지사-정규직) 공개채용 공고'
+      div.kboard-default-cut-strings :: own='[2026-66호]통영시장애인종합복지관 직원(사회복지사-정규직) 공개채용' all='[2026-66호]통영시장애인종합복지관 직원(사회복지사-정규직) 공개채용 공고'
+      div.kboard-mobile-contents :: own='' all='통영시장애인종합복지관 | 2026.11.27 | 추천 0 | 조회 227'
+      span.contents-item.kboard-user :: own='통영시장애인종합복지관' all='통영시장애인종합복지관'
+      span.contents-separator.kboard-date :: own='|' all='|'
+      span.contents-item.kboard-date :: own='2026.11.27' all='2026.11.27'
+      span.contents-separator.kboard-vote :: own='|' all='|'
+      span.contents-item.kboard-vote :: own='추천 0' all='추천 0'
+      span.contents-separator.kboard-view :: own='|' all='|'
+      span.contents-item.kboard-view :: own='조회 227' all='조회 227'
+      td.kboard-list-user :: own='통영시장애인종합복지관' all='통영시장애인종합복지관'
+      td.kboard-list-date :: own='2026.11.27' all='2026.11.27'
+
+[LIST] div.elementor-widget-container > nav.elementor-nav-menu--main.elementor-nav-menu__container.elementor-nav-menu--layout-horizontal.e--pointer-text.e--animation-float > ul#menu-1-118045e0.elementor-nav-menu  items=4
+   li: li.menu-item.menu-item-type-custom.menu-item-object-custom.menu-item-has-children.menu-item-2250 -> 행복공유마을 행복공유마을 행복공유마을 소개 행복공유마을 나날들 행복공유마을 번지 후원 내역 행복나눔 챌린지 언론속의 행복공유마을 행복공유마을 간행물
+      a.elementor-item href=/happy-village onclick= :: own='행복공유마을' all='행복공유마을'
+      ul.sub-menu.elementor-nav-menu--dropdown :: own='' all='행복공유마을 행복공유마을 소개 행복공유마을 나날들 행복공유마을 번지 후원 내역 행복나눔 챌'
+      li.menu-item.menu-item-type-post_type.menu-item-object-page.menu-item-2433 :: own='' all='행복공유마을'
+      a.elementor-sub-item href=http://www.tyrc.or.kr/happy-village/ onclick= :: own='행복공유마을' all='행복공유마을'
+      li.menu-item.menu-item-type-post_type.menu-item-object-page.menu-item-2435 :: own='' all='행복공유마을 소개'
+      a.elementor-sub-item href=http://www.tyrc.or.kr/about-village/ onclick= :: own='행복공유마을 소개' all='행복공유마을 소개'
+      li.menu-item.menu-item-type-post_type.menu-item-object-page.menu-item-2445 :: own='' all='행복공유마을 나날들'
+      a.elementor-sub-item href=http://www.tyrc.or.kr/photo-gallery/ onclick= :: own='행복공유마을 나날들' all='행복공유마을 나날들'
+      li.menu-item.menu-item-type-post_type.menu-item-object-page.menu-item-2446 :: own='' all='행복공유마을 번지'
+      a.elementor-sub-item href=http://www.tyrc.or.kr/happy-villages/ onclick= :: own='행복공유마을 번지' all='행복공유마을 번지'
+      li.menu-item.menu-item-type-post_type.menu-item-object-page.menu-item-2449 :: own='' all='후원 내역'
+      a.elementor-sub-item href=http://www.tyrc.or.kr/support-history/ onclick= :: own='후원 내역' all='후원 내역'
+      li.menu-item.menu-item-type-post_type.menu-item-object-page.menu-item-2448 :: own='' all='행복나눔 챌린지'
+      a.elementor-sub-item href=http://www.tyrc.or.kr/challenge/ onclick= :: own='행복나눔 챌린지' all='행복나눔 챌린지'
+
+[LIST] div.elementor-widget-container > nav.elementor-nav-menu--dropdown.elementor-nav-menu__container > ul#menu-2-118045e0.elementor-nav-menu  items=4
+   li: li.menu-item.menu-item-type-custom.menu-item-object-custom.menu-item-has-children.menu-item-2250 -> 행복공유마을 행복공유마을 행복공유마을 소개 행복공유마을 나날들 행복공유마을 번지 후원 내역 행복나눔 챌린지 언론속의 행복공유마을 행복공유마을 간행물
+      a.elementor-item href=/happy-village onclick= attrs={'tabindex': '-1'} :: own='행복공유마을' all='행복공유마을'
+      ul.sub-menu.elementor-nav-menu--dropdown :: own='' all='행복공유마을 행복공유마을 소개 행복공유마을 나날들 행복공유마을 번지 후원 내역 행복나눔 챌'
+      li.menu-item.menu-item-type-post_type.menu-item-object-page.menu-item-2433 :: own='' all='행복공유마을'
+      a.elementor-sub-item href=http://www.tyrc.or.kr/happy-village/ onclick= attrs={'tabindex': '-1'} :: own='행복공유마을' all='행복공유마을'
+      li.menu-item.menu-item-type-post_type.menu-item-object-page.menu-item-2435 :: own='' all='행복공유마을 소개'
+      a.elementor-sub-item href=http://www.tyrc.or.kr/about-village/ onclick= attrs={'tabindex': '-1'} :: own='행복공유마을 소개' all='행복공유마을 소개'
+      li.menu-item.menu-item-type-post_type.menu-item-object-page.menu-item-2445 :: own='' all='행복공유마을 나날들'
+      a.elementor-sub-item href=http://www.tyrc.or.kr/photo-gallery/ onclick= attrs={'tabindex': '-1'} :: own='행복공유마을 나날들' all='행복공유마을 나날들'
+      li.menu-item.menu-item-type-post_type.menu-item-object-page.menu-item-2446 :: own='' all='행복공유마을 번지'
+      a.elementor-sub-item href=http://www.tyrc.or.kr/happy-villages/ onclick= attrs={'tabindex': '-1'} :: own='행복공유마을 번지' all='행복공유마을 번지'
+      li.menu-item.menu-item-type-post_type.menu-item-object-page.menu-item-2449 :: own='' all='후원 내역'
+      a.elementor-sub-item href=http://www.tyrc.or.kr/support-history/ onclick= attrs={'tabindex': '-1'} :: own='후원 내역' all='후원 내역'
+      li.menu-item.menu-item-type-post_type.menu-item-object-page.menu-item-2448 :: own='' all='행복나눔 챌린지'
+      a.elementor-sub-item href=http://www.tyrc.or.kr/challenge/ onclick= attrs={'tabindex': '-1'} :: own='행복나눔 챌린지' all='행복나눔 챌린지'
+[DATES] sample: ['2026.11.27', '2026.11.27', '2026.12.11', '2026.12.11', '2026.12.07']
+
+[LINKS] board candidates (15)
+   '공지사항' -> http://www.tyrc.or.kr/center-news/
+   '마을 게시판' -> http://www.tyrc.or.kr/village-news/
+   '공지사항' -> http://www.tyrc.or.kr/center-news
+   '마을 게시판' -> http://www.tyrc.or.kr/village-news
+   '공지사항' -> http://www.tyrc.or.kr/center-news/?category1=%EA%B3%B5%EC%A7%80%EC%82%AC%ED%95%AD&mod=list&pageid=1
+   '채용공고' -> http://www.tyrc.or.kr/center-news/?category1=%EC%B1%84%EC%9A%A9%EA%B3%B5%EA%B3%A0&mod=list&pageid=1
+   '[2026-66호]통영시장애인종합복지관 직원(사회복지사' -> http://www.tyrc.or.kr/center-news/?uid=6214&mod=document&pageid=1
+   '[2026-68호] I got everything 카페' -> http://www.tyrc.or.kr/center-news/?uid=6233&mod=document&pageid=1
+   '[2026-67호]카페 I got everything ' -> http://www.tyrc.or.kr/center-news/?uid=6226&mod=document&pageid=1
+   '[2026-64호] 카페 I got everything' -> http://www.tyrc.or.kr/center-news/?uid=6211&mod=document&pageid=1
+   '[2026-62호] 2027년 통영시장애인종합복지관 동' -> http://www.tyrc.or.kr/center-news/?uid=6197&mod=document&pageid=1
+   '[2026-61호]통영시장애인종합복지관 직원(언어재활사' -> http://www.tyrc.or.kr/center-news/?uid=6181&mod=document&pageid=1
+   '[2026-59호] 2026년 제10회 배리어프리축제 ' -> http://www.tyrc.or.kr/center-news/?uid=6185&mod=document&pageid=1
+   '[2026-58호]통영시장애인종합복지관 직원(언어재활사' -> http://www.tyrc.or.kr/center-news/?uid=6175&mod=document&pageid=1
+   '[2026-57호]통영시장애인종합복지관 직원(언어재활사' -> http://www.tyrc.or.kr/center-news/?uid=6162&mod=document&pageid=1
+====================================================================================================
+URL: http://www.tycwc.or.kr/robots.txt
+status=200 final=http://www.tycwc.or.kr/robots.txt encoding=UTF-8 bytes=4266
 title: 
-body (short): <meta http-equiv="Refresh" content="0; url=/hdwelfare/">
+
+[GREP] Disallow|User-agent
+   ... # 네이버 검색/광고 크롤러 전체 대소문자 예외 처리 추가 SetEnvIfNoCase User-Agent "Yeti" !bad_bot SetEnvIfNoCase User-Agent "Naver" !bad_bot # ============================================= # [치명적] 무단 수집 및 트래픽 유발 봇 명시적 차단 # ============================================= User-agent: Amazonbot Disallow: / User-agent: Baiduspider Disallow: / User-agent: Yandex Disallow: / User-agent: SemrushBot Disallow: / User-agent: AhrefsBot Disallow: / User-agent: DotBot Disallow: / User
+   ... # 네이버 검색/광고 크롤러 전체 대소문자 예외 처리 추가 SetEnvIfNoCase User-Agent "Yeti" !bad_bot SetEnvIfNoCase User-Agent "Naver" !bad_bot # ============================================= # [치명적] 무단 수집 및 트래픽 유발 봇 명시적 차단 # ============================================= User-agent: Amazonbot Disallow: / User-agent: Baiduspider Disallow: / User-agent: Yandex Disallow: / User-agent: SemrushBot Disallow: / User-agent: AhrefsBot Disallow: / User-agent: DotBot Disallow: / User-agent: Rogerbot Disallow: / User-agent: 
+   ...  User-Agent "Yeti" !bad_bot SetEnvIfNoCase User-Agent "Naver" !bad_bot # ============================================= # [치명적] 무단 수집 및 트래픽 유발 봇 명시적 차단 # ============================================= User-agent: Amazonbot Disallow: / User-agent: Baiduspider Disallow: / User-agent: Yandex Disallow: / User-agent: SemrushBot Disallow: / User-agent: AhrefsBot Disallow: / User-agent: DotBot Disallow: / User-agent: Rogerbot Disallow: / User-agent: MJ12bot Disallow: / User-agent: GPTBot Disallow: / User-agent: ClaudeBot Disallow: / User-agent: Applebot Disallow: / # =================================
+   ... d_bot SetEnvIfNoCase User-Agent "Naver" !bad_bot # ============================================= # [치명적] 무단 수집 및 트래픽 유발 봇 명시적 차단 # ============================================= User-agent: Amazonbot Disallow: / User-agent: Baiduspider Disallow: / User-agent: Yandex Disallow: / User-agent: SemrushBot Disallow: / User-agent: AhrefsBot Disallow: / User-agent: DotBot Disallow: / User-agent: Rogerbot Disallow: / User-agent: MJ12bot Disallow: / User-agent: GPTBot Disallow: / User-agent: ClaudeBot Disallow: / User-agent: Applebot Disallow: / # ============================================= # 모든 봇 
+   ... fNoCase User-Agent "Naver" !bad_bot # ============================================= # [치명적] 무단 수집 및 트래픽 유발 봇 명시적 차단 # ============================================= User-agent: Amazonbot Disallow: / User-agent: Baiduspider Disallow: / User-agent: Yandex Disallow: / User-agent: SemrushBot Disallow: / User-agent: AhrefsBot Disallow: / User-agent: DotBot Disallow: / User-agent: Rogerbot Disallow: / User-agent: MJ12bot Disallow: / User-agent: GPTBot Disallow: / User-agent: ClaudeBot Disallow: / User-agent: Applebot Disallow: / # ============================================= # 모든 봇 기본 차단 (기타 잡다한 스
+   ... r" !bad_bot # ============================================= # [치명적] 무단 수집 및 트래픽 유발 봇 명시적 차단 # ============================================= User-agent: Amazonbot Disallow: / User-agent: Baiduspider Disallow: / User-agent: Yandex Disallow: / User-agent: SemrushBot Disallow: / User-agent: AhrefsBot Disallow: / User-agent: DotBot Disallow: / User-agent: Rogerbot Disallow: / User-agent: MJ12bot Disallow: / User-agent: GPTBot Disallow: / User-agent: ClaudeBot Disallow: / User-agent: Applebot Disallow: / # ============================================= # 모든 봇 기본 차단 (기타 잡다한 스크랩 봇 방어) # ===========
+   [SCRIPT src] []
+[DATES] sample: []
+
+[RETRY without noise filter]
+[DATES] sample: []
 ====================================================================================================
-URL: http://sncwc.or.kr/
-status=200 final=https://sncwc.or.kr/ encoding=UTF-8 bytes=121892
-title: 산엔청복지관
-
-[LIST] div.wrap.skin-kor > div.contentsWrap.center-wrap.clear-wrap > ul.flex-wrap.contents  items=3
-   li: li.con-box.program.overflow-hidden -> 장애아동 방과 후 교실 다양한 활동을 통한 방과 후 돌봄 지원 및 또래관계 향상 활동 지원 장애청소년 전환교육 성인전환기의 장애청소년의 직업상담 및 평가, 직무교육을 통한 진로탐색
-      div.contentsProgram :: own='' all='장애아동 방과 후 교실 다양한 활동을 통한 방과 후 돌봄 지원 및 또래관계 향상 활동 지원'
-      div#imgSlider.ezSliderContainer :: own='' all='장애아동 방과 후 교실 다양한 활동을 통한 방과 후 돌봄 지원 및 또래관계 향상 활동 지원'
-      ul :: own='' all='장애아동 방과 후 교실 다양한 활동을 통한 방과 후 돌봄 지원 및 또래관계 향상 활동 지원'
-      li.h100 :: own='' all='장애아동 방과 후 교실 다양한 활동을 통한 방과 후 돌봄 지원 및 또래관계 향상 활동 지원'
-      a.program href=# onclick= :: own='' all='장애아동 방과 후 교실 다양한 활동을 통한 방과 후 돌봄 지원 및 또래관계 향상 활동 지원'
-      div.program-ti-wrap :: own='' all='장애아동 방과 후 교실 다양한 활동을 통한 방과 후 돌봄 지원 및 또래관계 향상 활동 지원'
-      p.con-ti.con-ti4 :: own='장애아동 방과 후 교실' all='장애아동 방과 후 교실'
-      p.con-txt :: own='다양한 활동을 통한 방과 후 돌봄 지원 및 또래관계 향상 활동 지원' all='다양한 활동을 통한 방과 후 돌봄 지원 및 또래관계 향상 활동 지원'
-      li.h100 :: own='' all='장애청소년 전환교육 성인전환기의 장애청소년의 직업상담 및 평가, 직무교육을 통한 진로탐색 '
-      a.program href=# onclick= :: own='' all='장애청소년 전환교육 성인전환기의 장애청소년의 직업상담 및 평가, 직무교육을 통한 진로탐색 '
-      div.program-ti-wrap :: own='' all='장애청소년 전환교육 성인전환기의 장애청소년의 직업상담 및 평가, 직무교육을 통한 진로탐색 '
-      p.con-ti.con-ti4 :: own='장애청소년 전환교육' all='장애청소년 전환교육'
-      p.con-txt :: own='성인전환기의 장애청소년의 직업상담 및 평가, 직무교육을 통한 진로탐색 기' all='성인전환기의 장애청소년의 직업상담 및 평가, 직무교육을 통한 진로탐색 기회 지원'
-      li.h100 :: own='' all='성인장애인 평생프로그램 「요가, 원예, 댄스 등」 전문강사의 지도에 따른 활동'
-
-[LIST] div.contentsProgram > div#imgSlider.ezSliderContainer > ul  items=4
-   li: li.h100 -> 장애아동 방과 후 교실 다양한 활동을 통한 방과 후 돌봄 지원 및 또래관계 향상 활동 지원
-      a.program href=# onclick= :: own='' all='장애아동 방과 후 교실 다양한 활동을 통한 방과 후 돌봄 지원 및 또래관계 향상 활동 지원'
-      div.program-ti-wrap :: own='' all='장애아동 방과 후 교실 다양한 활동을 통한 방과 후 돌봄 지원 및 또래관계 향상 활동 지원'
-      p.con-ti.con-ti4 :: own='장애아동 방과 후 교실' all='장애아동 방과 후 교실'
-      p.con-txt :: own='다양한 활동을 통한 방과 후 돌봄 지원 및 또래관계 향상 활동 지원' all='다양한 활동을 통한 방과 후 돌봄 지원 및 또래관계 향상 활동 지원'
-
-[LIST] div.contentsBoard > div.con-wrap > ul.board-list  items=5
-   li: li -> [채용·공고] [공고 제2026-085호 ] 2026년 산엔청복지관 조리보조원 및 주간활동센터 전담관리인력(계약직) 채용 재연장 공고 2026.12.11
-      a href=https://sncwc.or.kr/%ec%95%8c%eb%a6%bc%eb%a7%88%eb%8b%b9/%ea%b3%b5%ec%a7%80%ec%82%ac%ed%95 onclick= :: own='' all='[채용·공고] [공고 제2026-085호 ] 2026년 산엔청복지관 조리보조원 및 주간활동'
-      p.cls_ellipsis_subjct :: own='[공고 제2026-085호 ] 2026년 산엔청복지관 조리보조원 및 주간' all='[채용·공고] [공고 제2026-085호 ] 2026년 산엔청복지관 조리보조원 및 주간활동'
-      span.cate_채용·공고 :: own='[채용·공고]' all='[채용·공고]'
-      span.date :: own='2026.12.11' all='2026.12.11'
-
-[LIST] div#content0.none > div#content-slider0.for-pc > ul  items=3
-   li: li -> 2026년 산청군 장애인 복지시설 운영 실태 지도·점검 실시 2026.12.11 제6차 이용인교육(응급상황 대처) 실시 2026.12.10 통합 2026년 12월 생일지원사업 진행
-      dl.flex-wrap.gallery :: own='' all='2026년 산청군 장애인 복지시설 운영 실태 지도·점검 실시 2026.12.11 제6차 이'
-      dd :: own='' all='2026년 산청군 장애인 복지시설 운영 실태 지도·점검 실시 2026.12.11'
-      a href=https://sncwc.or.kr/%ec%95%8c%eb%a6%bc%eb%a7%88%eb%8b%b9/%eb%b3%b5%ec%a7%80%ea%b4%80-%ea%b onclick= :: own='' all='2026년 산청군 장애인 복지시설 운영 실태 지도·점검 실시 2026.12.11'
-      div.gallery-ti-wrap :: own='' all='2026년 산청군 장애인 복지시설 운영 실태 지도·점검 실시 2026.12.11'
-      p.cls_ellipsis_subjct :: own='2026년 산청군 장애인 복지시설 운영 실태 지도·점검 실시' all='2026년 산청군 장애인 복지시설 운영 실태 지도·점검 실시'
-      p.date :: own='2026.12.11' all='2026.12.11'
-      dd :: own='' all='제6차 이용인교육(응급상황 대처) 실시 2026.12.10 통합'
-      a href=https://sncwc.or.kr/%ec%95%8c%eb%a6%bc%eb%a7%88%eb%8b%b9/%eb%b3%b5%ec%a7%80%ea%b4%80-%ea%b onclick= :: own='' all='제6차 이용인교육(응급상황 대처) 실시 2026.12.10 통합'
-      div.gallery-ti-wrap :: own='' all='제6차 이용인교육(응급상황 대처) 실시 2026.12.10'
-      p.cls_ellipsis_subjct :: own='제6차 이용인교육(응급상황 대처) 실시' all='제6차 이용인교육(응급상황 대처) 실시'
-      p.date :: own='2026.12.10' all='2026.12.10'
-      div.img :: own='' all='통합'
-      span.cate_name._통합 :: own='통합' all='통합'
-      dd :: own='' all='2026년 12월 생일지원사업 진행 2026.12.10'
-
-[LIST] div#content0.none > div#content-slider-mobile0.for-mobile > ul  items=8
-   li: li -> 2026년 산청군 장애인 복지시설 운영 실태 지도·점검 실시 2026.12.11 제6차 이용인교육(응급상황 대처) 실시 2026.12.10 통합
-      dl.flex-wrap.gallery :: own='' all='2026년 산청군 장애인 복지시설 운영 실태 지도·점검 실시 2026.12.11 제6차 이'
-      dd :: own='' all='2026년 산청군 장애인 복지시설 운영 실태 지도·점검 실시 2026.12.11'
-      a href=https://sncwc.or.kr/%ec%95%8c%eb%a6%bc%eb%a7%88%eb%8b%b9/%eb%b3%b5%ec%a7%80%ea%b4%80-%ea%b onclick= :: own='' all='2026년 산청군 장애인 복지시설 운영 실태 지도·점검 실시 2026.12.11'
-      div.gallery-ti-wrap :: own='' all='2026년 산청군 장애인 복지시설 운영 실태 지도·점검 실시 2026.12.11'
-      p.cls_ellipsis_subjct :: own='2026년 산청군 장애인 복지시설 운영 실태 지도·점검 실시' all='2026년 산청군 장애인 복지시설 운영 실태 지도·점검 실시'
-      p.date :: own='2026.12.11' all='2026.12.11'
-      dd :: own='' all='제6차 이용인교육(응급상황 대처) 실시 2026.12.10 통합'
-      a href=https://sncwc.or.kr/%ec%95%8c%eb%a6%bc%eb%a7%88%eb%8b%b9/%eb%b3%b5%ec%a7%80%ea%b4%80-%ea%b onclick= :: own='' all='제6차 이용인교육(응급상황 대처) 실시 2026.12.10 통합'
-      div.gallery-ti-wrap :: own='' all='제6차 이용인교육(응급상황 대처) 실시 2026.12.10'
-      p.cls_ellipsis_subjct :: own='제6차 이용인교육(응급상황 대처) 실시' all='제6차 이용인교육(응급상황 대처) 실시'
-      p.date :: own='2026.12.10' all='2026.12.10'
-      div.img :: own='' all='통합'
-      span.cate_name._통합 :: own='통합' all='통합'
-
-[LIST] div#content1.none > div#content-slider1.for-pc > ul  items=3
-   li: li -> 제6차 이용인교육(응급상황 대처) 실시 2026.12.10 통합 제3차 자원봉사자 간담회 실시 2026.12.03 통합 찾아가는 우리마을교실 4차 진행 2026.12.02 통합 4
-      dl.flex-wrap.gallery :: own='' all='제6차 이용인교육(응급상황 대처) 실시 2026.12.10 통합 제3차 자원봉사자 간담회 '
-      dd :: own='' all='제6차 이용인교육(응급상황 대처) 실시 2026.12.10 통합'
-      a href=https://sncwc.or.kr/%ec%95%8c%eb%a6%bc%eb%a7%88%eb%8b%b9/%eb%b3%b5%ec%a7%80%ea%b4%80-%ea%b onclick= :: own='' all='제6차 이용인교육(응급상황 대처) 실시 2026.12.10 통합'
-      div.gallery-ti-wrap :: own='' all='제6차 이용인교육(응급상황 대처) 실시 2026.12.10'
-      p.cls_ellipsis_subjct :: own='제6차 이용인교육(응급상황 대처) 실시' all='제6차 이용인교육(응급상황 대처) 실시'
-      p.date :: own='2026.12.10' all='2026.12.10'
-      div.img :: own='' all='통합'
-      span.cate_name._통합 :: own='통합' all='통합'
-      dd :: own='' all='제3차 자원봉사자 간담회 실시 2026.12.03 통합'
-      a href=https://sncwc.or.kr/%ec%95%8c%eb%a6%bc%eb%a7%88%eb%8b%b9/%eb%b3%b5%ec%a7%80%ea%b4%80-%ea%b onclick= :: own='' all='제3차 자원봉사자 간담회 실시 2026.12.03 통합'
-      div.gallery-ti-wrap :: own='' all='제3차 자원봉사자 간담회 실시 2026.12.03'
-      p.cls_ellipsis_subjct :: own='제3차 자원봉사자 간담회 실시' all='제3차 자원봉사자 간담회 실시'
-      p.date :: own='2026.12.03' all='2026.12.03'
-      div.img :: own='' all='통합'
-
-[LIST] div#content1.none > div#content-slider-mobile1.for-mobile > ul  items=8
-   li: li -> 제6차 이용인교육(응급상황 대처) 실시 2026.12.10 통합 제3차 자원봉사자 간담회 실시 2026.12.03 통합
-      dl.flex-wrap.gallery :: own='' all='제6차 이용인교육(응급상황 대처) 실시 2026.12.10 통합 제3차 자원봉사자 간담회 '
-      dd :: own='' all='제6차 이용인교육(응급상황 대처) 실시 2026.12.10 통합'
-      a href=https://sncwc.or.kr/%ec%95%8c%eb%a6%bc%eb%a7%88%eb%8b%b9/%eb%b3%b5%ec%a7%80%ea%b4%80-%ea%b onclick= :: own='' all='제6차 이용인교육(응급상황 대처) 실시 2026.12.10 통합'
-      div.gallery-ti-wrap :: own='' all='제6차 이용인교육(응급상황 대처) 실시 2026.12.10'
-      p.cls_ellipsis_subjct :: own='제6차 이용인교육(응급상황 대처) 실시' all='제6차 이용인교육(응급상황 대처) 실시'
-      p.date :: own='2026.12.10' all='2026.12.10'
-      div.img :: own='' all='통합'
-      span.cate_name._통합 :: own='통합' all='통합'
-      dd :: own='' all='제3차 자원봉사자 간담회 실시 2026.12.03 통합'
-      a href=https://sncwc.or.kr/%ec%95%8c%eb%a6%bc%eb%a7%88%eb%8b%b9/%eb%b3%b5%ec%a7%80%ea%b4%80-%ea%b onclick= :: own='' all='제3차 자원봉사자 간담회 실시 2026.12.03 통합'
-      div.gallery-ti-wrap :: own='' all='제3차 자원봉사자 간담회 실시 2026.12.03'
-      p.cls_ellipsis_subjct :: own='제3차 자원봉사자 간담회 실시' all='제3차 자원봉사자 간담회 실시'
-      p.date :: own='2026.12.03' all='2026.12.03'
-      div.img :: own='' all='통합'
-
-[LIST] div#content2.none > div#content-slider2.for-pc > ul  items=3
-   li: li -> 2026년 요가교실 종강 2026.11.30 본관 2026년 11월 외식지원사업 진행 2026.11.27 본관 2026년 댄스교실 종강 2026.11.27 본관 2026년 문화예술
-      dl.flex-wrap.gallery :: own='' all='2026년 요가교실 종강 2026.11.30 본관 2026년 11월 외식지원사업 진행 20'
-      dd :: own='' all='2026년 요가교실 종강 2026.11.30 본관'
-      a href=https://sncwc.or.kr/%ec%95%8c%eb%a6%bc%eb%a7%88%eb%8b%b9/%eb%b3%b5%ec%a7%80%ea%b4%80-%ea%b onclick= :: own='' all='2026년 요가교실 종강 2026.11.30 본관'
-      div.gallery-ti-wrap :: own='' all='2026년 요가교실 종강 2026.11.30'
-      p.cls_ellipsis_subjct :: own='2026년 요가교실 종강' all='2026년 요가교실 종강'
-      p.date :: own='2026.11.30' all='2026.11.30'
-      div.img :: own='' all='본관'
-      span.cate_name._본관 :: own='본관' all='본관'
-      dd :: own='' all='2026년 11월 외식지원사업 진행 2026.11.27 본관'
-      a href=https://sncwc.or.kr/%ec%95%8c%eb%a6%bc%eb%a7%88%eb%8b%b9/%eb%b3%b5%ec%a7%80%ea%b4%80-%ea%b onclick= :: own='' all='2026년 11월 외식지원사업 진행 2026.11.27 본관'
-      div.gallery-ti-wrap :: own='' all='2026년 11월 외식지원사업 진행 2026.11.27'
-      p.cls_ellipsis_subjct :: own='2026년 11월 외식지원사업 진행' all='2026년 11월 외식지원사업 진행'
-      p.date :: own='2026.11.27' all='2026.11.27'
-      div.img :: own='' all='본관'
-
-[LIST] div#content2.none > div#content-slider-mobile2.for-mobile > ul  items=8
-   li: li -> 2026년 요가교실 종강 2026.11.30 본관 2026년 11월 외식지원사업 진행 2026.11.27 본관
-      dl.flex-wrap.gallery :: own='' all='2026년 요가교실 종강 2026.11.30 본관 2026년 11월 외식지원사업 진행 20'
-      dd :: own='' all='2026년 요가교실 종강 2026.11.30 본관'
-      a href=https://sncwc.or.kr/%ec%95%8c%eb%a6%bc%eb%a7%88%eb%8b%b9/%eb%b3%b5%ec%a7%80%ea%b4%80-%ea%b onclick= :: own='' all='2026년 요가교실 종강 2026.11.30 본관'
-      div.gallery-ti-wrap :: own='' all='2026년 요가교실 종강 2026.11.30'
-      p.cls_ellipsis_subjct :: own='2026년 요가교실 종강' all='2026년 요가교실 종강'
-      p.date :: own='2026.11.30' all='2026.11.30'
-      div.img :: own='' all='본관'
-      span.cate_name._본관 :: own='본관' all='본관'
-      dd :: own='' all='2026년 11월 외식지원사업 진행 2026.11.27 본관'
-      a href=https://sncwc.or.kr/%ec%95%8c%eb%a6%bc%eb%a7%88%eb%8b%b9/%eb%b3%b5%ec%a7%80%ea%b4%80-%ea%b onclick= :: own='' all='2026년 11월 외식지원사업 진행 2026.11.27 본관'
-      div.gallery-ti-wrap :: own='' all='2026년 11월 외식지원사업 진행 2026.11.27'
-      p.cls_ellipsis_subjct :: own='2026년 11월 외식지원사업 진행' all='2026년 11월 외식지원사업 진행'
-      p.date :: own='2026.11.27' all='2026.11.27'
-      div.img :: own='' all='본관'
-
-[LIST] div#content3.none > div#content-slider3.for-pc > ul  items=3
-   li: li -> [분관] 장애인 파크골프 교실 종강 2026.11.20 분관 2026년 장애인식개선교육 실시 2026.11.19 분관 [분관]따뜻한 손글씨로 전하는 이야기, 캘리그라피 전시회 안내
-      dl.flex-wrap.gallery :: own='' all='[분관] 장애인 파크골프 교실 종강 2026.11.20 분관 2026년 장애인식개선교육 실'
-      dd :: own='' all='[분관] 장애인 파크골프 교실 종강 2026.11.20 분관'
-      a href=https://sncwc.or.kr/%ec%95%8c%eb%a6%bc%eb%a7%88%eb%8b%b9/%eb%b3%b5%ec%a7%80%ea%b4%80-%ea%b onclick= :: own='' all='[분관] 장애인 파크골프 교실 종강 2026.11.20 분관'
-      div.gallery-ti-wrap :: own='' all='[분관] 장애인 파크골프 교실 종강 2026.11.20'
-      p.cls_ellipsis_subjct :: own='[분관] 장애인 파크골프 교실 종강' all='[분관] 장애인 파크골프 교실 종강'
-      p.date :: own='2026.11.20' all='2026.11.20'
-      div.img :: own='' all='분관'
-      span.cate_name._분관 :: own='분관' all='분관'
-      dd :: own='' all='2026년 장애인식개선교육 실시 2026.11.19 분관'
-      a href=https://sncwc.or.kr/%ec%95%8c%eb%a6%bc%eb%a7%88%eb%8b%b9/%eb%b3%b5%ec%a7%80%ea%b4%80-%ea%b onclick= :: own='' all='2026년 장애인식개선교육 실시 2026.11.19 분관'
-      div.gallery-ti-wrap :: own='' all='2026년 장애인식개선교육 실시 2026.11.19'
-      p.cls_ellipsis_subjct :: own='2026년 장애인식개선교육 실시' all='2026년 장애인식개선교육 실시'
-      p.date :: own='2026.11.19' all='2026.11.19'
-      div.img :: own='' all='분관'
-
-[LIST] div#content3.none > div#content-slider-mobile3.for-mobile > ul  items=8
-   li: li -> [분관] 장애인 파크골프 교실 종강 2026.11.20 분관 2026년 장애인식개선교육 실시 2026.11.19 분관
-      dl.flex-wrap.gallery :: own='' all='[분관] 장애인 파크골프 교실 종강 2026.11.20 분관 2026년 장애인식개선교육 실'
-      dd :: own='' all='[분관] 장애인 파크골프 교실 종강 2026.11.20 분관'
-      a href=https://sncwc.or.kr/%ec%95%8c%eb%a6%bc%eb%a7%88%eb%8b%b9/%eb%b3%b5%ec%a7%80%ea%b4%80-%ea%b onclick= :: own='' all='[분관] 장애인 파크골프 교실 종강 2026.11.20 분관'
-      div.gallery-ti-wrap :: own='' all='[분관] 장애인 파크골프 교실 종강 2026.11.20'
-      p.cls_ellipsis_subjct :: own='[분관] 장애인 파크골프 교실 종강' all='[분관] 장애인 파크골프 교실 종강'
-      p.date :: own='2026.11.20' all='2026.11.20'
-      div.img :: own='' all='분관'
-      span.cate_name._분관 :: own='분관' all='분관'
-      dd :: own='' all='2026년 장애인식개선교육 실시 2026.11.19 분관'
-      a href=https://sncwc.or.kr/%ec%95%8c%eb%a6%bc%eb%a7%88%eb%8b%b9/%eb%b3%b5%ec%a7%80%ea%b4%80-%ea%b onclick= :: own='' all='2026년 장애인식개선교육 실시 2026.11.19 분관'
-      div.gallery-ti-wrap :: own='' all='2026년 장애인식개선교육 실시 2026.11.19'
-      p.cls_ellipsis_subjct :: own='2026년 장애인식개선교육 실시' all='2026년 장애인식개선교육 실시'
-      p.date :: own='2026.11.19' all='2026.11.19'
-      div.img :: own='' all='분관'
-
-[LIST] div.wrap.skin-kor > div.contentsWrap.center-wrap.clear-wrap > ul.flex-wrap.contents  items=3
-   li: li -> 이용안내 문의전화 본관(산청읍) 055-974-4001~2 분관(단성면) 055)974-4005~6 월요일~금요일 / 오전 9시~오후 6시 토, 일, 정부가 정한 공휴일 휴무
-      div.contentsInfo :: own='' all='이용안내 문의전화 본관(산청읍) 055-974-4001~2 분관(단성면) 055)974-4'
-      div.con-ti.con-ti2.center :: own='이용안내' all='이용안내'
-      div.con-box.con-wrap.margin-t25 :: own='' all='문의전화 본관(산청읍) 055-974-4001~2 분관(단성면) 055)974-4005~6'
-      ul.flex-wrap.main.col-1.info.tel :: own='' all='문의전화 본관(산청읍) 055-974-4001~2 분관(단성면) 055)974-4005~6'
-      li :: own='' all='문의전화 본관(산청읍) 055-974-4001~2 분관(단성면) 055)974-4005~6'
-      div.bold :: own='문의전화' all='문의전화'
-      div.tel-num.blue :: own='055-974-4001~2' all='본관(산청읍) 055-974-4001~2'
-      span :: own='본관(산청읍)' all='본관(산청읍)'
-      div.tel-num.green :: own='055)974-4005~6' all='분관(단성면) 055)974-4005~6'
-      span :: own='분관(단성면)' all='분관(단성면)'
-      li.margin-t20 :: own='월요일~금요일 / 오전 9시~오후 6시' all='월요일~금요일 / 오전 9시~오후 6시'
-      li.red :: own='토, 일, 정부가 정한 공휴일 휴무' all='토, 일, 정부가 정한 공휴일 휴무'
-
-[LIST] div.copyright.clear-wrap > div.center-wrap > ul.lst.copy  items=3
-   li: li -> 본관(산청읍) : 우) 52218 경남 산청군 산청읍 중앙로 67 전화 : 055)974-4001~2 팩스 : 055)974-4003
-      span :: own='전화 : 055)974-4001~2' all='전화 : 055)974-4001~2'
-      span :: own='팩스 : 055)974-4003' all='팩스 : 055)974-4003'
-[DATES] sample: ['2026.12.11', '2026.12.09', '2026.12.07', '2026.11.30', '2026.11.27']
-
-[ANCHORS] most common link paths
-   x120 li > dl.flex-wrap.gallery > dd > a  href=https://sncwc.or.kr/%ec%95%8c%eb%a6%bc%eb%a7%88%eb%8b%b9/%eb%b3%b5%ec%a7%80%ea%b4%80-%ea%b  text='2026년 산청군 장애인 복지시설 운영 실태 지도·점검 실시 2026.1'
-      row? li :: '2026년 산청군 장애인 복지시설 운영 실태 지도·점검 실시 2026.12.11 제6차 이용인교육(응급상황 대처) 실시 2026.12.10 통합 2026년 12월 생일지원사업 진행 2026.12.10 2026년 4차'
-   x5 div.con-wrap > ul.board-list > li > a  href=https://sncwc.or.kr/%ec%95%8c%eb%a6%bc%eb%a7%88%eb%8b%b9/%ea%b3%b5%ec%a7%80%ec%82%ac%ed%95  text='[채용·공고] [공고 제2026-085호 ] 2026년 산엔청복지관 조리'
-      row? li :: '[채용·공고] [공고 제2026-085호 ] 2026년 산엔청복지관 조리보조원 및 주간활동센터 전담관리인력(계약직) 채용 재연장 공고 2026.12.11'
-   x4 div#imgSlider.ezSliderContainer > ul > li.h100 > a.program  href=#  text='장애아동 방과 후 교실 다양한 활동을 통한 방과 후 돌봄 지원 및 또래관'
-      row? li.h100 :: '장애아동 방과 후 교실 다양한 활동을 통한 방과 후 돌봄 지원 및 또래관계 향상 활동 지원'
-   x1 div.contentsSns > ul.lst.sns-link > li > a  href=https://blog.naver.com/sncwc {'target': '_blank', 'alt': '새창열림'} text='네이버블로그 바로가기'
-      row? li :: '네이버블로그 바로가기'
-
-[LINKS] board candidates (17)
-   '알림마당' -> https://sncwc.or.kr/알림마당/공지사항/
-   '보도자료' -> https://sncwc.or.kr/알림마당/보도자료/
-   '복지관 갤러리' -> https://sncwc.or.kr/알림마당/복지관-갤러리/
-   '협약단체소개' -> https://sncwc.or.kr/알림마당/협약단체소개/
-   '복지관련정보' -> https://sncwc.or.kr/알림마당/복지관련정보/
-   '인권자료실' -> https://sncwc.or.kr/알림마당/인권자료실/
-   '일정안내' -> https://sncwc.or.kr/알림마당/일정안내/
-   '식단표' -> https://sncwc.or.kr/알림마당/식단표/본관/
-   '분관' -> https://sncwc.or.kr/알림마당/식단표/분관/
-   '소식지/관보' -> https://sncwc.or.kr/알림마당/소식지-관보/
-   '홍보영상' -> https://sncwc.or.kr/알림마당/홍보영상/
-   '직원전용방' -> https://sncwc.or.kr/employee/e_notice/
-   '공지사항' -> https://sncwc.or.kr/%ec%95%8c%eb%a6%bc%eb%a7%88%eb%8b%b9/%ea%b3%b5%ec%a7%80%ec%82%ac%ed%95%ad/
-   '[채용·공고] [공고 제2026-085호 ] 2026년' -> https://sncwc.or.kr/%ec%95%8c%eb%a6%bc%eb%a7%88%eb%8b%b9/%ea%b3%b5%ec%a7%80%ec%82%ac%ed%95%ad/?view=10981
-   '[채용·공고] [공고 제2026-084호] 2027년 ' -> https://sncwc.or.kr/%ec%95%8c%eb%a6%bc%eb%a7%88%eb%8b%b9/%ea%b3%b5%ec%a7%80%ec%82%ac%ed%95%ad/?view=10970
-   '[채용·공고] [공고 제2026-083호] 2027년 ' -> https://sncwc.or.kr/%ec%95%8c%eb%a6%bc%eb%a7%88%eb%8b%b9/%ea%b3%b5%ec%a7%80%ec%82%ac%ed%95%ad/?view=10964
-   '[채용·공고] [공고제2026--82호] 2026년 산' -> https://sncwc.or.kr/%ec%95%8c%eb%a6%bc%eb%a7%88%eb%8b%b9/%ea%b3%b5%ec%a7%80%ec%82%ac%ed%95%ad/?view=10952
+URL: https://sncwc.or.kr/robots.txt
+status=200 final=https://sncwc.or.kr/robots.txt encoding=utf-8 bytes=140
+title: 
+body (short):  User-agent: * Crawl-delay: 60 Disallow: /*.swf$ Disallow: /*.jpg$ Disallow: /*.gif$ Disallow: /*.png$ Disallow: /*.js$
 ====================================================================================================
-URL: https://www.jinju.go.kr/00134/00614/05088.web
-status=200 final=https://www.jinju.go.kr/00134/00614/05088.web encoding=UTF-8 bytes=263500
-title: 사회복지관 |
-진주시청
+URL: https://www.gngsw.or.kr/robots.txt
+status=200 final=https://www.gngsw.or.kr/robots.txt encoding=UTF-8 bytes=4266
+title: 
 
-[TABLE] div.scroll1wrap > div.scroll1cont > table.t3.ttvam.thtac.tdtac  rows=3
-   row: tr -> th:시설명 | th:주요기능 | th:소재지 | th:정원 | th:연락처
-   row: tr -> th:진주시평거종합 사회복지관 | td:사례관리 및 복지서비스 제공 | td:진양호로125번길 4-1(평거동) | td:- | td:055-746-5480
-      th :: own='진주시평거종합\n\t\t\t  사회복지관' all='진주시평거종합 사회복지관'
-      td :: own='사례관리 및 복지서비스 제공' all='사례관리 및 복지서비스 제공'
-      td :: own='진양호로125번길 4-1(평거동)' all='진양호로125번길 4-1(평거동)'
-      td :: own='-' all='-'
-      td :: own='' all='055-746-5480'
-      a href=tel:055-746-5480 onclick= :: own='055-746-5480' all='055-746-5480'
-[DATES] sample: ['2026/12/13']
+[GREP] Disallow|User-agent
+   ... # 네이버 검색/광고 크롤러 전체 대소문자 예외 처리 추가 SetEnvIfNoCase User-Agent "Yeti" !bad_bot SetEnvIfNoCase User-Agent "Naver" !bad_bot # ============================================= # [치명적] 무단 수집 및 트래픽 유발 봇 명시적 차단 # ============================================= User-agent: Amazonbot Disallow: / User-agent: Baiduspider Disallow: / User-agent: Yandex Disallow: / User-agent: SemrushBot Disallow: / User-agent: AhrefsBot Disallow: / User-agent: DotBot Disallow: / User
+   ... # 네이버 검색/광고 크롤러 전체 대소문자 예외 처리 추가 SetEnvIfNoCase User-Agent "Yeti" !bad_bot SetEnvIfNoCase User-Agent "Naver" !bad_bot # ============================================= # [치명적] 무단 수집 및 트래픽 유발 봇 명시적 차단 # ============================================= User-agent: Amazonbot Disallow: / User-agent: Baiduspider Disallow: / User-agent: Yandex Disallow: / User-agent: SemrushBot Disallow: / User-agent: AhrefsBot Disallow: / User-agent: DotBot Disallow: / User-agent: Rogerbot Disallow: / User-agent: 
+   ...  User-Agent "Yeti" !bad_bot SetEnvIfNoCase User-Agent "Naver" !bad_bot # ============================================= # [치명적] 무단 수집 및 트래픽 유발 봇 명시적 차단 # ============================================= User-agent: Amazonbot Disallow: / User-agent: Baiduspider Disallow: / User-agent: Yandex Disallow: / User-agent: SemrushBot Disallow: / User-agent: AhrefsBot Disallow: / User-agent: DotBot Disallow: / User-agent: Rogerbot Disallow: / User-agent: MJ12bot Disallow: / User-agent: GPTBot Disallow: / User-agent: ClaudeBot Disallow: / User-agent: Applebot Disallow: / # =================================
+   ... d_bot SetEnvIfNoCase User-Agent "Naver" !bad_bot # ============================================= # [치명적] 무단 수집 및 트래픽 유발 봇 명시적 차단 # ============================================= User-agent: Amazonbot Disallow: / User-agent: Baiduspider Disallow: / User-agent: Yandex Disallow: / User-agent: SemrushBot Disallow: / User-agent: AhrefsBot Disallow: / User-agent: DotBot Disallow: / User-agent: Rogerbot Disallow: / User-agent: MJ12bot Disallow: / User-agent: GPTBot Disallow: / User-agent: ClaudeBot Disallow: / User-agent: Applebot Disallow: / # ============================================= # 모든 봇 
+   ... fNoCase User-Agent "Naver" !bad_bot # ============================================= # [치명적] 무단 수집 및 트래픽 유발 봇 명시적 차단 # ============================================= User-agent: Amazonbot Disallow: / User-agent: Baiduspider Disallow: / User-agent: Yandex Disallow: / User-agent: SemrushBot Disallow: / User-agent: AhrefsBot Disallow: / User-agent: DotBot Disallow: / User-agent: Rogerbot Disallow: / User-agent: MJ12bot Disallow: / User-agent: GPTBot Disallow: / User-agent: ClaudeBot Disallow: / User-agent: Applebot Disallow: / # ============================================= # 모든 봇 기본 차단 (기타 잡다한 스
+   ... r" !bad_bot # ============================================= # [치명적] 무단 수집 및 트래픽 유발 봇 명시적 차단 # ============================================= User-agent: Amazonbot Disallow: / User-agent: Baiduspider Disallow: / User-agent: Yandex Disallow: / User-agent: SemrushBot Disallow: / User-agent: AhrefsBot Disallow: / User-agent: DotBot Disallow: / User-agent: Rogerbot Disallow: / User-agent: MJ12bot Disallow: / User-agent: GPTBot Disallow: / User-agent: ClaudeBot Disallow: / User-agent: Applebot Disallow: / # ============================================= # 모든 봇 기본 차단 (기타 잡다한 스크랩 봇 방어) # ===========
+   [SCRIPT src] []
+[DATES] sample: []
 
-[ANCHORS] most common link paths
-   x2 tbody > tr > td > a  href=tel:055-746-5480 {'title': '전화걸기'} text='055-746-5480'
-      row? tr :: '진주시평거종합 사회복지관 사례관리 및 복지서비스 제공 진양호로125번길 4-1(평거동) - 055-746-5480'
-   x1 div#container > div#wrap > a.b1.sajeon.noprint  href=https://www.jinju.go.kr/00131/00169/05110.web {'target': '_blank', 'title': '새창열림'} text='사전심사 청구제 안내 자세히보기'
-   x1 div#container > div#wrap > a.b1.talktalk1.noprint  href=https://www.jinju.go.kr/ennabot/index.html {'target': '_blank', 'title': '새창열림'} text='물어보세요!진주톡포유'
-   x1 div#container > div#wrap > div#quick1.init > a.b1.toggle.switch  href=#quick1c  text='참진주 Today 닫기 보기'
-
-[LINKS] board candidates (47)
-   '시정소식' -> https://www.jinju.go.kr/00130.web
-   '알림마당' -> https://www.jinju.go.kr/00130/02730.web
-   '새소식' -> https://www.jinju.go.kr/00130/02730/00136.web
-   '알림창' -> https://www.jinju.go.kr/00130/02730/06464.web
-   '고시/공고' -> https://www.jinju.go.kr/00130/02730/05586.web
-   '채용공고' -> https://www.jinju.go.kr/00130/02730/06660.web
-   '타기관소식' -> https://www.jinju.go.kr/00130/02730/00147.web
-   '캘린더로 보는 소식' -> https://www.jinju.go.kr/00130/02730/06993.web
-   '시정소식지(촉석루)' -> https://www.jinju.go.kr/00130/00148/00157.web
-   '시정소식지(촉석루)' -> https://www.jinju.go.kr/00130/00148/00158.web
-   '시정소식지(촉석루) 구독신청' -> https://www.jinju.go.kr/00130/00148/00159.web
-   '나의 관심분야 & 알림톡 설정' -> https://www.jinju.go.kr/06996.web?amode=update_favorite
-   '제안모집 안내' -> https://www.jinju.go.kr/00132/00381/00438.web
-   '공지사항' -> https://www.jinju.go.kr/00132/05089/05092.web
-   '분과회원(8기) 모집 신청' -> https://www.jinju.go.kr/00132/05089/06783.web
-   '자유게시판' -> https://www.jinju.go.kr/00132/02751/00383.web
-   '사진게시판' -> https://www.jinju.go.kr/00132/02751/00384.web
-   '알림/소식' -> https://www.jinju.go.kr/00132/05626/05632.web
-   '행정처분(불이익처분) 기준 설정 공고' -> https://www.jinju.go.kr/00133/00442/00483.web
-   '입찰공고' -> https://www.jinju.go.kr/04964.web
-   '입찰공고' -> https://www.jinju.go.kr/00133/04958/04964.web
-   '알림마당' -> https://www.jinju.go.kr/04987.web
-   '공지사항' -> https://www.jinju.go.kr/00133/04958/04987.web
-   '구인/구직' -> https://www.jinju.go.kr/00134/00610/00620.web
-   '구인신청절차' -> https://gyeongnam.work.go.kr/jinju/regionBoard/boardData/retrieveBoardContList.do?lwknetBoardNo=1814
-   '구인' -> https://gyeongnam.work.go.kr/jinju/regionBoard/boardData/retrieveBoardContList.do?lwknetBoardNo=1632
-   '잡코리아(경남)' -> http://055.jobkorea.co.kr/
-   '인크루트(경남)' -> http://job.incruit.com/jobdb_list/searchjob.asp?ct=3&ty=3&cd=2522
-   '분묘개장 공고' -> https://www.jinju.go.kr/00134/00614/00754.web
-   '새소식' -> https://www.jinju.go.kr/00134/00614/06453.web
-   '공지사항' -> https://www.jinju.go.kr/00134/00614/07171.web
-   '공지사항' -> https://www.jinju.go.kr/00134/00611/05414.web
-   '주정차 단속 알림서비스(휘슬)' -> https://www.jinju.go.kr/00134/00612/07135.web
-   '알림마당' -> https://www.jinju.go.kr/00134/00618/01026.web
-   '개별주택가격 열람' -> https://www.realtyprice.kr/notice/hpindividual/search.htm;jsessionid=367293672688FF8CDF011D65620ED0BB#menu02
-   '강사프로필' -> https://www.jinju.go.kr/00134/00616/00917.web
-   '공지사항' -> https://www.jinju.go.kr/00134/04991/05059.web
-   '벽보게시판' -> https://www.jinju.go.kr/00134/05705/06600.web
-   '공지사항' -> https://www.jinju.go.kr/00135/01112/07191.web
-   '공지사항' -> https://www.jinju.go.kr/00135/01112/01546.web
+[RETRY without noise filter]
+[DATES] sample: []
 ====================================================================================================
-URL: https://www.sacheon.go.kr/life/03979/03981.web
-status=200 final=https://www.sacheon.go.kr/life/03979/03981.web encoding=UTF-8 bytes=170941
-title: 사천시 : 대한민국 우주항공 수도
-
-[TABLE] div#forPrint > div#body_content.body_content > table.t3.w100  rows=10
-   row: tr -> th:구분 | th:사용료 | th:비고
-   row: tr -> th:기준 | th:금액(원)
-      th :: own='기준' all='기준'
-      th :: own='금액(원)' all='금액(원)'
-
-[PAGING] https://www.scfmc.or.kr/fmcs/www/2?page=1&lecture_type=R&center=SCFMC02&event=1000000000&class=1000010000&subject=
-[DATES] sample: ['2026-02-12']
-
-[ANCHORS] most common link paths
-   x1 div.container.clearfix > div#sidebar.init > h2#side_title.h2plus3 > a  href=/03981.web  text='사천시종합사회복지관'
-   x1 div.d4 > ul > li.m1 > a  href=/life/03979/03985.web  text='서비스 제공(교육 프로그램)'
-      row? li.m1 :: '서비스 제공(교육 프로그램)'
-   x1 div.location1info1 > dl > dd > a  href=tel:055-831-2362  text='055) 831-2362'
-      row? div.location1info1 :: '사용신청 사천시종합사회복지관 방문 신청 문의전화 055) 831-2362 ※ 일요일·법정 공휴일 시설 사용 불가, 시설 장비 사용 시 사전협의'
-
-[LINKS] board candidates (35)
-   '알림마당' -> https://www.sacheon.go.kr/01605.web
-   '과학관소식' -> https://www.sacheon.go.kr/aerospace/00399/01605.web
-   '소식마당' -> https://www.sacheon.go.kr/01084.web
-   '계약 관련 공지 및 서식' -> https://www.sacheon.go.kr/minwon/00086/03426.web
-   '자유게시판' -> https://www.sacheon.go.kr/minwon/00229/00253.web
-   '시민알림' -> https://www.sacheon.go.kr/minwon/00229/03975.web
-   '대중교통 불편신고 및 기사 칭찬 게시판' -> https://www.sacheon.go.kr/minwon/00229/04881.web
-   '공지사항' -> https://www.sacheon.go.kr/minwon/02900/02925.web
-   '환경신문고 게시판' -> https://www.sacheon.go.kr/minwon/00237/00242.web
-   '시정소식' -> https://www.sacheon.go.kr/00010.web
-   '공지사항' -> https://www.sacheon.go.kr/news/00009/00010.web
-   '공고/고시/시험' -> https://www.sacheon.go.kr/news/00009/00014.web
-   '타기관 공고/고시' -> https://www.sacheon.go.kr/news/00009/04130.web
-   '타기관 소식' -> https://www.sacheon.go.kr/news/00009/00011.web
-   '사천소식지(사천N)' -> https://www.sacheon.go.kr/news/00013/00015.web
-   '사천소식지 구독신청' -> https://www.sacheon.go.kr/news/00013/04551.web
-   '구인게시판' -> https://www.sacheon.go.kr/economy/00279/00281.web
-   '구직게시판' -> https://www.sacheon.go.kr/economy/00279/00282.web
-   '공지사항' -> https://www.sacheon.go.kr/economy/04371/04461.web
-   '자원봉사자모집안내' -> https://www.sacheon.go.kr/life/00321/00435.web
-   '의견게시판' -> https://www.sacheon.go.kr/life/04180/04183.web
-   '의견게시판' -> https://www.sacheon.go.kr/life/03795/03815.web
-   '공지사항' -> https://www.sacheon.go.kr/life/00326/04616.web
-   '주정차단속 문자알림서비스 가입' -> https://pw.010car.kr/?areaCode=5514
-   '공지사항' -> https://www.sacheon.go.kr/life/00326/00554.web
-   '공지사항' -> https://www.sacheon.go.kr/life/03979/03989.web
-   '공지사항' -> https://www.sacheon.go.kr/life/00327/00661.web
-   '공지사항' -> https://www.sacheon.go.kr/life/04952/04959.web
-   '작품게시판' -> https://www.sacheon.go.kr/life/04063/04074.web
-   '알림마당' -> https://www.sacheon.go.kr/life/04063/04078.web
-   '공지사항' -> https://www.sacheon.go.kr/life/05209/05215.web
-   '소식/참여' -> https://www.sacheon.go.kr/01040.web
-   '공지사항' -> https://www.sacheon.go.kr/agriculture/01035/01040.web
-   '사천시정 소식' -> https://www.sacheon.go.kr/00003.web
-   '사천시가족센터' -> https://www.familynet.or.kr/web/lay1/program/S1T304C450/recruitReceipt/list.do
+URL: http://www.tyrc.or.kr/robots.txt
+status=200 final=http://www.tyrc.or.kr/robots.txt encoding=utf-8 bytes=114
+title: 
+body (short): User-agent: * Disallow: /wp-admin/ Allow: /wp-admin/admin-ajax.php Sitemap: http://www.tyrc.or.kr/wp-sitemap.xml 
