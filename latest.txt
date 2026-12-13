@@ -1,33 +1,33 @@
-24:  default_days: 90
-::group::probe ty_rc
-INFO gia.http: [http] 나가는 경로: 한국 사이트(.kr)는 국내 중계(KR_PROXY_URL), 나머지는 러너 IP 직접
-INFO httpx: HTTP Request: GET http://www.tyrc.or.kr/robots.txt "HTTP/1.1 200 OK"
-INFO httpx: HTTP Request: GET http://www.tyrc.or.kr/center-news/?pageid=1 "HTTP/1.1 200 OK"
-INFO httpx: HTTP Request: GET http://www.tyrc.or.kr/center-news/?pageid=1&uid=6214&mod=document "HTTP/1.1 200 OK"
-[probe] 통영시장애인종합복지관 공지사항: 목록 11건
-  - 2026-11-27 | 통영시장애인종합복지관 공지사항 | [2026-66호]통영시장애인종합복지관 직원(사회복지사-정규직) 공개채용 공고 | http://www.tyrc.or.kr/center-news/?pageid=1&uid=6214&mod=document
-  - 2026-12-11 | 통영시장애인종합복지관 공지사항 | [2026-68호] I got everything 카페 통영시청점 직원 (바리스타-계약직) 최종 합격자 공고 | http://www.tyrc.or.kr/center-news/?pageid=1&uid=6233&mod=document
-  - 2026-12-07 | 통영시장애인종합복지관 공지사항 | [2026-67호]카페 I got everything 통영시청점 직원 (바리스타-계약직) 공개 채용 서류전형 합격자 발표 및 면접 전형 계획 공고 | http://www.tyrc.or.kr/center-news/?pageid=1&uid=6226&mod=document
-  - 2026-11-23 | 통영시장애인종합복지관 공지사항 | [2026-65호] 2026년 지역사회단체연계기획사업(한국가스공사 통영기지본부와 함께하는 장애인 가정 방역 지역사업) 수의계약 및 시행보고 | http://www.tyrc.or.kr/center-news/?pageid=1&uid=6212&mod=document
-  - 2026-11-20 | 통영시장애인종합복지관 공지사항 | [2026-64호] 카페 I got everything 통영시청점 직원 (바리스타-계약직) 공개채용 | http://www.tyrc.or.kr/center-news/?pageid=1&uid=6211&mod=document
-[detail] 본문 380자 · 마감 None (unknown, 'None') · 점수 5 ['-30 핵심어 없음', '+20 채용어(채용)', '+15 경남 지역'] · 분야 counsel_welfare
-  [date?] [2026-66호]통영시장애인종합복지관 직원(사회복지사-정규직) 공개채용 공고
-  [date?] 2026-11-27 09:49
-  [date?] [2026-65호] 2026년 지역사회단체연계기획사업(한국가스공사 통영기지본부와 함께하는 장애인 가정 방역 지역사업) 수의계약 및 시행보고
-  [date?] [2026-67호]카페 I got everything 통영시청점 직원 (바리스타-계약직) 공개 채용 서류전형 합격자 발표 및 면접 전형 계획 공고
-[posting] 제외: 
-::endgroup::
-::group::probe sc_cwc
-INFO gia.http: [http] 나가는 경로: 한국 사이트(.kr)는 국내 중계(KR_PROXY_URL), 나머지는 러너 IP 직접
-INFO httpx: HTTP Request: GET https://sncwc.or.kr/robots.txt "HTTP/1.1 200 OK"
-INFO httpx: HTTP Request: GET https://sncwc.or.kr/%EC%95%8C%EB%A6%BC%EB%A7%88%EB%8B%B9/%EA%B3%B5%EC%A7%80%EC%82%AC%ED%95%AD/?pg=1 "HTTP/1.1 200 OK"
-INFO httpx: HTTP Request: GET https://sncwc.or.kr/%EC%95%8C%EB%A6%BC%EB%A7%88%EB%8B%B9/%EA%B3%B5%EC%A7%80%EC%82%AC%ED%95%AD/?pg=1&no=10981 "HTTP/1.1 200 OK"
-[probe] 산엔청복지관 공지사항: 목록 10건
-  - ????-??-?? | 산엔청복지관 공지사항 | [공고 제2026-085호 ] 2026년 산엔청복지관 조리보조원 및 주간활동센터 전담관리인력(계약직) 채용 재연장 공고 | https://sncwc.or.kr/%EC%95%8C%EB%A6%BC%EB%A7%88%EB%8B%B9/%EA%B3%B5%EC%A7%80%EC%82%AC%ED%95%AD/?pg=1&no=10981
-  - ????-??-?? | 산엔청복지관 공지사항 | [공고 제2026-084호] 2027년 산엔청복지관 [분관]식자재 납품업체 선정 입찰 연장 공고 | https://sncwc.or.kr/%EC%95%8C%EB%A6%BC%EB%A7%88%EB%8B%B9/%EA%B3%B5%EC%A7%80%EC%82%AC%ED%95%AD/?pg=1&no=10970
-  - ????-??-?? | 산엔청복지관 공지사항 | [공고 제2026-083호] 2027년 산엔청복지관 식자재 납품업체 선정 입찰 연장 공고 | https://sncwc.or.kr/%EC%95%8C%EB%A6%BC%EB%A7%88%EB%8B%B9/%EA%B3%B5%EC%A7%80%EC%82%AC%ED%95%AD/?pg=1&no=10964
-  - ????-??-?? | 산엔청복지관 공지사항 | [공고제2026--82호] 2026년 산엔청복지관 주간활동센터 인력 채용 추가 재연장 공고 | https://sncwc.or.kr/%EC%95%8C%EB%A6%BC%EB%A7%88%EB%8B%B9/%EA%B3%B5%EC%A7%80%EC%82%AC%ED%95%AD/?pg=1&no=10952
-  - ????-??-?? | 산엔청복지관 공지사항 | 2026년 12월 무료법률상담 안내 | https://sncwc.or.kr/%EC%95%8C%EB%A6%BC%EB%A7%88%EB%8B%B9/%EA%B3%B5%EC%A7%80%EC%82%AC%ED%95%AD/?pg=1&no=10946
-[detail] 본문 1627자 · 마감 2026-12-11 18:18:00+09:00 (fixed, '2026-12-11 18:18') · 점수 5 ['-30 핵심어 없음', '+20 채용어(채용)', '+15 경남 지역'] · 분야 counsel_welfare
-[posting] 제외: 
-::endgroup::
+====================================================================================================
+URL: https://www.ghct.or.kr/board/detail/board02/1760
+status=200 final=https://www.ghct.or.kr/board/detail/board02/1760 encoding=UTF-8 bytes=72969
+title: 김해문화관광재단 > 채용공고 상세화면
+
+[GREP] download|첨부|file
+   ... ="/resources/custom/css/ghcf/sub_header_b.css?ver=1.0" rel="stylesheet" type="text/css"/> <!--<link href="/resources/css/common/site_board.css" rel="stylesheet" type="text/css"/>--> <!-- 캘린더 뷰 및 첨부파일 뷰 sw --> <!-- <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.1.1/jquery.min.js"></script> --> <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.1.1/jquery.min.js" integrity="sha512-U6K1YLIFUWcvuw5ucmMtT9HH4t0uz3M366qrF5y4vnyH6dgDzndlcGvH/Lz5k8NFh80SN95aJ5rqGZEdaQZ7ZQ==" crossorigin="anonymous" referrerpolicy="no-referrer"></script> <script src
+   ... " href="/resources/custom/css/ie10-viewport-bug-workaround.css"> <link rel="stylesheet" href="/resources/custom/css/bootstrap-datetimepicker.min.css"> <link rel="stylesheet" href="/resources/jquery-file-upload/css/jquery.fileupload.css"> <link rel="stylesheet" href="/resources/custom/css/bootstrap-select.min.css"> <script type="text/javascript" src="/resources/custom/js/moment-with-locales.min.js"></script> <script type="text/javascript" src="/resources/custom/js/moment-kr.js"></script> <script type="text/javascript" src="/resources/custom/js/bootstrap-datetimepicker.min.js"></script> <sc
+   ... om/css/ie10-viewport-bug-workaround.css"> <link rel="stylesheet" href="/resources/custom/css/bootstrap-datetimepicker.min.css"> <link rel="stylesheet" href="/resources/jquery-file-upload/css/jquery.fileupload.css"> <link rel="stylesheet" href="/resources/custom/css/bootstrap-select.min.css"> <script type="text/javascript" src="/resources/custom/js/moment-with-locales.min.js"></script> <script type="text/javascript" src="/resources/custom/js/moment-kr.js"></script> <script type="text/javascript" src="/resources/custom/js/bootstrap-datetimepicker.min.js"></script> <script type="text/javascr
+   ... ate.addMethods.js"></script> <script src="/resources/toastr/2.1.3/js/toastr.min.js"></script> <script src="/resources/custom/js/poizn.common.js"></script> <script src="/resources/custom/js/poizn.file.js"></script> <script src="/resources/custom/js/poizn.select.ajax.js"></script> <script src="/resources/custom/js/poizn.mainmenu.ajax.js"></script> <!-- <script src="https://cdn.jsdelivr.net/npm/js-cookie@2/src/js.cookie.min.js"></script> --> <script src="https://cdn.jsdelivr.net/npm/js-cookie@2.2.1/src/js.cookie.js" integrity="sha256-P8jY+MCe6X2cjNSmF4rQvZIanL5VwUUT4MBnOMncjRU=" 
+   ... l; } // 현재 메뉴 이름 저장 saveCurrentMenuName(); }else { userId = ""; } }); </script><div id="body_content" class="content-body"> <!-- 첨부파일 업로드 --> <script type="text/javascript" src="/resources/jquery-file-upload/js/vendor/jquery.ui.widget.js"></script> <script type="text/javascript" src="/resources/jquery-file-upload/js/jquery.iframe-transport.js"></script> <script type="text/javascript" src="/resources/jquery-file-upload/js/jquery.fileupload.js"></script> <!-- 첨부파일 다운로드 --> <script src="/resources/custom/js/jquery.fileDow
+   ...  }else { userId = ""; } }); </script><div id="body_content" class="content-body"> <!-- 첨부파일 업로드 --> <script type="text/javascript" src="/resources/jquery-file-upload/js/vendor/jquery.ui.widget.js"></script> <script type="text/javascript" src="/resources/jquery-file-upload/js/jquery.iframe-transport.js"></script> <script type="text/javascript" src="/resources/jquery-file-upload/js/jquery.fileupload.js"></script> <!-- 첨부파일 다운로드 --> <script src="/resources/custom/js/jquery.fileDownload.js"></script> <script type="text/javascript"> $(document).re
+   [SCRIPT src] ['https://cdnjs.cloudflare.com/ajax/libs/jquery/3.1.1/jquery.min.js', '/resources/bootstrap/3.3.7/js/bootstrap.min.js', '/resources/custom/js/moment-with-locales.min.js', '/resources/custom/js/moment-kr.js', '/resources/custom/js/bootstrap-datetimepicker.min.js', '/resources/custom/js/bootstrap-select.js', '/resources/custom/js/bootstrap-select.min.js', '/resources/js/jquery/jquery-2.1.4.min.js', '/resources/js/jquery/jquery-confirm.min.js', '/resources/js/jquery/jquery-ui.datepicker.js', '/resources/js/jquery/jquery.fancybox.js', '/resources/js/jquery/jquery.cookie.js']
+
+[LIST] div.fix-layout.flexwrap > div.agSwiper > ul.ag-list.swiper-wrapper  items=12
+   li: li.swiper-slide -> 김해문화의전당 (새 창 열림)
+      a href=https://gasc.ghct.or.kr/ onclick= attrs={'target': '_blank', 'aria-label': '김해문화의전당 (새 창 열림)', 'tabindex': '0'} :: own='김해문화의전당' all='김해문화의전당 (새 창 열림)'
+      span.sr-only :: own='(새 창 열림)' all='(새 창 열림)'
+[DATES] sample: ['2026-12-11']
+
+[ANCHORS] most common link paths
+   x1 div.board_btnwp.fix-layout > ul.board_control.clearfix > li.btn_prev > a  href=javascript:void(0); {'data-role': 'boardMove', 'data-url': '/board/detail/board02/1759', 'title': '이전글로 이동하기'} text='이전글 (재)김해문화관광재단 김해서부문화센터 기간제 노동자(전시 운영보조'
+      row? li.btn_prev :: '이전글 (재)김해문화관광재단 김해서부문화센터 기간제 노동자(전시 운영보조) 최종합격자 발표 공고'
+   x1 div.board_btnwp.fix-layout > ul.board_control.clearfix > li.btn_next > a  href=javascript:void(0); {'data-role': 'boardMove', 'data-url': '/board/detail/board02/1761', 'title': '다음글로 이동하기'} text='다음글 (재)김해문화관광재단 시민스포츠센터 수익배분제 강사 공개모집 공고'
+      row? li.btn_next :: '다음글 (재)김해문화관광재단 시민스포츠센터 수익배분제 강사 공개모집 공고'
+
+[LINKS] board candidates (6)
+   '재단소식' -> https://www.ghct.or.kr/menu/news
+   '타기관소식' -> https://www.ghct.or.kr/board/news05
+   '공지사항' -> https://www.ghct.or.kr/board/board01
+   '채용공고' -> https://www.ghct.or.kr/board/board02
+   '입찰공고' -> https://www.ghct.or.kr/content/disclosure04_02
+   '평가위원회 결과공고' -> https://www.ghct.or.kr/board/disclosure04_03
