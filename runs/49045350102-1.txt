@@ -1,0 +1,33 @@
+24:  default_days: 90
+::group::probe ty_rc
+INFO gia.http: [http] 나가는 경로: 한국 사이트(.kr)는 국내 중계(KR_PROXY_URL), 나머지는 러너 IP 직접
+INFO httpx: HTTP Request: GET http://www.tyrc.or.kr/robots.txt "HTTP/1.1 200 OK"
+INFO httpx: HTTP Request: GET http://www.tyrc.or.kr/center-news/?pageid=1 "HTTP/1.1 200 OK"
+INFO httpx: HTTP Request: GET http://www.tyrc.or.kr/center-news/?pageid=1&uid=6214&mod=document "HTTP/1.1 200 OK"
+[probe] 통영시장애인종합복지관 공지사항: 목록 11건
+  - 2026-11-27 | 통영시장애인종합복지관 공지사항 | [2026-66호]통영시장애인종합복지관 직원(사회복지사-정규직) 공개채용 공고 | http://www.tyrc.or.kr/center-news/?pageid=1&uid=6214&mod=document
+  - 2026-12-11 | 통영시장애인종합복지관 공지사항 | [2026-68호] I got everything 카페 통영시청점 직원 (바리스타-계약직) 최종 합격자 공고 | http://www.tyrc.or.kr/center-news/?pageid=1&uid=6233&mod=document
+  - 2026-12-07 | 통영시장애인종합복지관 공지사항 | [2026-67호]카페 I got everything 통영시청점 직원 (바리스타-계약직) 공개 채용 서류전형 합격자 발표 및 면접 전형 계획 공고 | http://www.tyrc.or.kr/center-news/?pageid=1&uid=6226&mod=document
+  - 2026-11-23 | 통영시장애인종합복지관 공지사항 | [2026-65호] 2026년 지역사회단체연계기획사업(한국가스공사 통영기지본부와 함께하는 장애인 가정 방역 지역사업) 수의계약 및 시행보고 | http://www.tyrc.or.kr/center-news/?pageid=1&uid=6212&mod=document
+  - 2026-11-20 | 통영시장애인종합복지관 공지사항 | [2026-64호] 카페 I got everything 통영시청점 직원 (바리스타-계약직) 공개채용 | http://www.tyrc.or.kr/center-news/?pageid=1&uid=6211&mod=document
+[detail] 본문 380자 · 마감 None (unknown, 'None') · 점수 5 ['-30 핵심어 없음', '+20 채용어(채용)', '+15 경남 지역'] · 분야 counsel_welfare
+  [date?] [2026-66호]통영시장애인종합복지관 직원(사회복지사-정규직) 공개채용 공고
+  [date?] 2026-11-27 09:49
+  [date?] [2026-65호] 2026년 지역사회단체연계기획사업(한국가스공사 통영기지본부와 함께하는 장애인 가정 방역 지역사업) 수의계약 및 시행보고
+  [date?] [2026-67호]카페 I got everything 통영시청점 직원 (바리스타-계약직) 공개 채용 서류전형 합격자 발표 및 면접 전형 계획 공고
+[posting] 제외: 
+::endgroup::
+::group::probe sc_cwc
+INFO gia.http: [http] 나가는 경로: 한국 사이트(.kr)는 국내 중계(KR_PROXY_URL), 나머지는 러너 IP 직접
+INFO httpx: HTTP Request: GET https://sncwc.or.kr/robots.txt "HTTP/1.1 200 OK"
+INFO httpx: HTTP Request: GET https://sncwc.or.kr/%EC%95%8C%EB%A6%BC%EB%A7%88%EB%8B%B9/%EA%B3%B5%EC%A7%80%EC%82%AC%ED%95%AD/?pg=1 "HTTP/1.1 200 OK"
+INFO httpx: HTTP Request: GET https://sncwc.or.kr/%EC%95%8C%EB%A6%BC%EB%A7%88%EB%8B%B9/%EA%B3%B5%EC%A7%80%EC%82%AC%ED%95%AD/?pg=1&no=10981 "HTTP/1.1 200 OK"
+[probe] 산엔청복지관 공지사항: 목록 10건
+  - ????-??-?? | 산엔청복지관 공지사항 | [공고 제2026-085호 ] 2026년 산엔청복지관 조리보조원 및 주간활동센터 전담관리인력(계약직) 채용 재연장 공고 | https://sncwc.or.kr/%EC%95%8C%EB%A6%BC%EB%A7%88%EB%8B%B9/%EA%B3%B5%EC%A7%80%EC%82%AC%ED%95%AD/?pg=1&no=10981
+  - ????-??-?? | 산엔청복지관 공지사항 | [공고 제2026-084호] 2027년 산엔청복지관 [분관]식자재 납품업체 선정 입찰 연장 공고 | https://sncwc.or.kr/%EC%95%8C%EB%A6%BC%EB%A7%88%EB%8B%B9/%EA%B3%B5%EC%A7%80%EC%82%AC%ED%95%AD/?pg=1&no=10970
+  - ????-??-?? | 산엔청복지관 공지사항 | [공고 제2026-083호] 2027년 산엔청복지관 식자재 납품업체 선정 입찰 연장 공고 | https://sncwc.or.kr/%EC%95%8C%EB%A6%BC%EB%A7%88%EB%8B%B9/%EA%B3%B5%EC%A7%80%EC%82%AC%ED%95%AD/?pg=1&no=10964
+  - ????-??-?? | 산엔청복지관 공지사항 | [공고제2026--82호] 2026년 산엔청복지관 주간활동센터 인력 채용 추가 재연장 공고 | https://sncwc.or.kr/%EC%95%8C%EB%A6%BC%EB%A7%88%EB%8B%B9/%EA%B3%B5%EC%A7%80%EC%82%AC%ED%95%AD/?pg=1&no=10952
+  - ????-??-?? | 산엔청복지관 공지사항 | 2026년 12월 무료법률상담 안내 | https://sncwc.or.kr/%EC%95%8C%EB%A6%BC%EB%A7%88%EB%8B%B9/%EA%B3%B5%EC%A7%80%EC%82%AC%ED%95%AD/?pg=1&no=10946
+[detail] 본문 1627자 · 마감 2026-12-11 18:18:00+09:00 (fixed, '2026-12-11 18:18') · 점수 5 ['-30 핵심어 없음', '+20 채용어(채용)', '+15 경남 지역'] · 분야 counsel_welfare
+[posting] 제외: 
+::endgroup::
