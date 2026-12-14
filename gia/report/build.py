@@ -8,7 +8,7 @@ from pathlib import Path
 from jinja2 import Environment, PackageLoader, select_autoescape
 
 from ..config import ConfigBundle
-from ..classify.rules import title_veto
+from ..classify.rules import title_veto, vendor_contract
 from ..extract.deadline import KST
 from ..models import FIELD_NAMES, ORG_TYPE_ORDER, Posting, RunLog, Status
 from ..stats import Stats, compute_stats
@@ -23,6 +23,8 @@ class ReportData:
     closing: list[Posting] = field(default_factory=list)
     new: list[Posting] = field(default_factory=list)
     updated: list[Posting] = field(default_factory=list)
+    # 위탁업체 공고: 메일에만 따로 싣는다. 마크다운(공개 깃허브 이슈·사이트)·텔레그램에는 넣지 않는다
+    vendor: list[Posting] = field(default_factory=list)
     run: RunLog | None = None
     source_names: dict[str, str] = field(default_factory=dict)
     source_types: dict[str, str] = field(default_factory=dict)  # 수집 현황을 기관 유형별로 묶는다(메일)
@@ -34,7 +36,7 @@ class ReportData:
     weekly: "Stats | None" = None   # 메일은 마크다운을 못 그린다. 같은 값을 구조체로도 들고 간다
 
     def keys(self) -> list[str]:
-        return [p.canonical_key for p in self.closing + self.new + self.updated]
+        return [p.canonical_key for p in self.closing + self.new + self.updated + self.vendor]
 
 
 def select_postings(bundle: ConfigBundle, store: Store, now: datetime) -> ReportData:
@@ -48,11 +50,16 @@ def select_postings(bundle: ConfigBundle, store: Store, now: datetime) -> Report
     closing: list[Posting] = []
     new: list[Posting] = []
     updated: list[Posting] = []
+    vendor: list[Posting] = []
     for p in store.values():
         if (p.status == Status.expired or (p.deadline and p.deadline < now) or "피드백제외" in p.flags
                 or title_veto(p.title)):  # 규칙이 생기기 전에 저장된 합격자 안내·기관 모집 글
             continue
         if p.removed_at is not None:  # 원문에서 내려간 공고 (pipeline.check_removed)
+            continue
+        if vendor_contract(p.title):
+            if (p.deadline and p.deadline <= horizon) or p.status in (Status.new, Status.updated):
+                vendor.append(p)
             continue
         if p.deadline and p.deadline <= horizon:
             closing.append(p)
@@ -69,7 +76,8 @@ def select_postings(bundle: ConfigBundle, store: Store, now: datetime) -> Report
     weekly = compute_stats(store.values(), now, 7) if rs.weekly_stats_weekday == d.weekday() else None
     return ReportData(
         date_str=f"{d:%Y-%m-%d} ({_WEEKDAYS[d.weekday()]})",
-        closing=closing, new=new, updated=updated, run=store.last_run(), source_names=names,
+        closing=closing, new=new, updated=updated, vendor=sorted(vendor, key=lambda p: (p.deadline is None, p.deadline or now)),
+        run=store.last_run(), source_names=names,
         source_types={x.id: x.org_type.value for x in bundle.sources},
         telegram_max_items=rs.telegram_max_items, closing_days=rs.closing_soon_days,
         weekly_md=weekly.to_markdown() if weekly else None, weekly=weekly,
@@ -202,6 +210,8 @@ def render_email(data: ReportData, now: datetime, site_url: str = "",
         memo.append(f"{status_total[0]}곳 모두 정상 수집" if status_total[1] == status_total[0]
                     else f"정상 수집 {status_total[1]}곳 / 전체 {status_total[0]}곳")
     memo.append("공고 제목을 누르면 원문 공고가 열려요")
+    if data.vendor:
+        memo.append(f"위탁업체 공고 {len(data.vendor)}건은 이 메일에만 따로 실었어요 (강사잇다 양식·공개 사이트에는 넣지 않아요)")
     if attached:
         memo.append("전체 목록은 첨부 엑셀을 확인하세요")
     if gangsaitda:

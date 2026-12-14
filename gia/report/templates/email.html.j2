@@ -107,6 +107,13 @@
   </td></tr>
   {% endif %}
 
+  {% if r.vendor %}
+  <tr><td style="padding:22px 32px 0;">
+    {{ section("🏢 위탁업체 공고 %d건 — 나만 보기 (강사잇다에는 올리지 않아요)"|format(r.vendor|length), SUB) }}
+    {{ posting_table(r.vendor[:limit], "") }}
+  </td></tr>
+  {% endif %}
+
   {% if r.updated %}
   <tr><td style="padding:22px 32px 0;">
     {{ section("🔄 바뀐 공고 %d건"|format(r.updated|length)) }}

@@ -178,3 +178,15 @@ def test_rules_2026_12_13_held_rows():
     # 기관을 맡기는 위탁은 여전히 거른다
     assert title_veto("의령군 청소년수련관 위탁운영자 모집 공고") == "기관 모집(위탁운영자)"
     assert title_veto("장애인복지관 민간위탁 수탁자 모집") is not None
+
+
+def test_vendor_contract_vs_individual_entrustment():
+    """위탁업체(계약) 공고는 사용자에게만, 개인위탁 외부강사 모집은 강사잇다에 (2026-12-13 요청)."""
+    from gia.classify.rules import vendor_contract
+    assert vendor_contract("2027. 유치원 방과후 과정 특성화 영역별 활동 위탁 계약 공고")
+    assert vendor_contract("2027학년도 김해합성초병설유치원 방과후과정 특성화활동 위탁 공고")
+    assert vendor_contract("2027 방과후학교 위탁업체 선정 공고")
+    assert not vendor_contract("2027학년도 방과후학교 개인위탁 외부강사 모집 공고")
+    assert not vendor_contract("광려중 방과후학교 개인 위탁 외부 강사 모집 공고")
+    assert not vendor_contract("하일초 겨울방학중 단체프로그램 외부 위탁 강사 채용 공고")
+    assert not vendor_contract("2027학년도 방과후학교 프로그램 강사 모집")
