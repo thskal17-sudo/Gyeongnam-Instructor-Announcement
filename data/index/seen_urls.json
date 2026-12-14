@@ -53,6 +53,7 @@
  "http://eminwon.hadong.go.kr/emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do?jndinm=OfrNotAncmtEJB&context=NTIS&method=selectOfrNotAncmt&methodnm=selectOfrNotAncmtRegst&homepage_pbs_yn=Y&subCheck=Y&not_ancmt_mgt_no=45718": "b31c4008f9d5a23f50c756d7af1b8a140286c9ef",
  "http://eminwon.hadong.go.kr/emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do?jndinm=OfrNotAncmtEJB&context=NTIS&method=selectOfrNotAncmt&methodnm=selectOfrNotAncmtRegst&homepage_pbs_yn=Y&subCheck=Y&not_ancmt_mgt_no=45719": "8cb3909f7ba044a3cb39f49dc016428e9e39e637",
  "http://eminwon.hadong.go.kr/emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do?jndinm=OfrNotAncmtEJB&context=NTIS&method=selectOfrNotAncmt&methodnm=selectOfrNotAncmtRegst&homepage_pbs_yn=Y&subCheck=Y&not_ancmt_mgt_no=45869": "0f72acef0f975cfb0654dcc93925a76729d685b8",
+ "http://eminwon.hadong.go.kr/emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do?jndinm=OfrNotAncmtEJB&context=NTIS&method=selectOfrNotAncmt&methodnm=selectOfrNotAncmtRegst&homepage_pbs_yn=Y&subCheck=Y&not_ancmt_mgt_no=45895": "acdbccd6a0ecaffc6d4d82123fd9ccf040d549f1",
  "http://eminwon.haman.go.kr/emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do?jndinm=OfrNotAncmtEJB&context=NTIS&method=selectOfrNotAncmt&methodnm=selectOfrNotAncmtRegst&homepage_pbs_yn=Y&subCheck=Y&not_ancmt_mgt_no=43211": "25a7a94d81a442aa67d1670dd0b9e6489341ad94",
  "http://eminwon.haman.go.kr/emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do?jndinm=OfrNotAncmtEJB&context=NTIS&method=selectOfrNotAncmt&methodnm=selectOfrNotAncmtRegst&homepage_pbs_yn=Y&subCheck=Y&not_ancmt_mgt_no=43224": "c131beabff182c086878456d67f111338293cc72",
  "http://eminwon.haman.go.kr/emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do?jndinm=OfrNotAncmtEJB&context=NTIS&method=selectOfrNotAncmt&methodnm=selectOfrNotAncmtRegst&homepage_pbs_yn=Y&subCheck=Y&not_ancmt_mgt_no=43277": "4fce70df2ad1b4456bced94798be64b5f8dc2da4",
@@ -203,6 +204,7 @@
  "https://www.geochang.go.kr/00604/00609/02192.web?gcode=1030&idx=15036566&amode=view&cpage=2": "4f7a48719b8be58a7fbc950c14eff58ecee6100a",
  "https://www.geochang.go.kr/00604/00609/02192.web?gcode=1030&idx=15036890&amode=view&cpage=1": "01378992bb61d1f706295fe3b2511e0acd68e656",
  "https://www.geochang.go.kr/00604/00609/02192.web?gcode=1030&idx=15037021&amode=view&cpage=1": "918c71e83175276a63c18e9464a7914c0d513fc1",
+ "https://www.geochang.go.kr/00604/00609/02192.web?gcode=1030&idx=15037021&amode=view&cpage=2": "918c71e83175276a63c18e9464a7914c0d513fc1",
  "https://www.ghct.or.kr/board/detail/board02/1760": "5bca372628a6fa467d4537da4d0cb4635ff58bfa",
  "https://www.ghct.or.kr/board/detail/board02/1761": "5fe15aef288292cf8aaa95a7f7e6cc19b052162a",
  "https://www.gimhae.go.kr/03360/00023/00031.web?amode=view&not_ancmt_mgt_no=110069&cpage=1&section=05": "a3f628307e7529cb7a4308d7ef16cc1d11dcb8bf",
@@ -1105,6 +1107,9 @@
  "https://www.gne.go.kr/works/user/recruitment/BD_recruitmentDetail.do?regSn=1816805": "78552a70b80f35563fb36a2c20035dd2f37d6362",
  "https://www.gne.go.kr/works/user/recruitment/BD_recruitmentDetail.do?regSn=1816807": "72e59e24122d8670e7d5c45ee80243d3dc279bfd",
  "https://www.gne.go.kr/works/user/recruitment/BD_recruitmentDetail.do?regSn=1816811": "e181259a979831b1cc53732ec1be5c8347084b5a",
+ "https://www.gne.go.kr/works/user/recruitment/BD_recruitmentDetail.do?regSn=1816815": "f92fea7baa791f0c55bb9e4e6404d9217dfa1561",
+ "https://www.gne.go.kr/works/user/recruitment/BD_recruitmentDetail.do?regSn=1816818": "828d13665e7cdd7356357e695ff2bd65ae252be2",
+ "https://www.gne.go.kr/works/user/recruitment/BD_recruitmentDetail.do?regSn=1816820": "1270f6ab592257ba5d7499518119e566ac2c2bba",
  "https://www.gojobs.go.kr/apmView.do?empmnsn=304663&searchJobsecode=020&menuNo=401&selMenuNo=400": "7473c184defeaf72a43b75659e1745ab35151d0e",
  "https://www.gojobs.go.kr/apmView.do?empmnsn=305600&searchJobsecode=020&menuNo=401&selMenuNo=400": "95a54c7acf93f5be9fa8b6fe8a17ac24abf2d906",
  "https://www.gojobs.go.kr/apmView.do?empmnsn=305802&searchJobsecode=020&menuNo=401&selMenuNo=400": "b3d420ac0f104338b84c4ada9923934f7db37601",
@@ -1169,5 +1174,6 @@
  "https://www.yssisul.or.kr/sisul/board/BBSMSTR_G/article/12536": "03afb14d9e72e4ca23e5cc13ca852f67dd1b50c6",
  "https://www.yssisul.or.kr/sisul/board/BBSMSTR_G/article/12537": "7b571987ef67bdc553b25ff8fd6537754353305d",
  "https://www.yssisul.or.kr/sisul/board/BBSMSTR_G/article/12629": "b4b419bdf9afddbaec544b46aa6156737d8ebd91",
- "https://www.yssisul.or.kr/sisul/board/BBSMSTR_G/article/12639": "abcc937a6fc8e42433c676998e3ad45d5186a30e"
+ "https://www.yssisul.or.kr/sisul/board/BBSMSTR_G/article/12639": "abcc937a6fc8e42433c676998e3ad45d5186a30e",
+ "https://www.yssisul.or.kr/sisul/board/BBSMSTR_G/article/12694": "7b571987ef67bdc553b25ff8fd6537754353305d"
 }
