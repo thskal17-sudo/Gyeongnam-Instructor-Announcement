@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-15T05:56:03.553704+09:00",
+ "generated_at": "2026-12-15T19:26:09.153681+09:00",
  "removed": [
   {
    "url": "https://www.gne.go.kr/works/user/recruitment/BD_recruitmentDetail.do?regSn=1816548",
    "title": "방과후학교 개인위탁 외부강사 모집 공고(마산신월초)",
    "org": "마산신월초",
-   "removed_at": "2026-12-15T05:52:21.988461+09:00"
+   "removed_at": "2026-12-15T19:21:13.964873+09:00"
   },
   {
    "url": "https://www.gne.go.kr/works/user/recruitment/BD_recruitmentDetail.do?regSn=1816246",
@@ -18,12 +18,6 @@
    "title": "생림초 돌봄방과후학교 겨울방학 외부강사 모집공고",
    "org": "생림초",
    "removed_at": "2026-12-14T13:00:19.080397+09:00"
-  },
-  {
-   "url": "https://www.gimhae.go.kr/03360/00023/00031.web?amode=view&not_ancmt_mgt_no=111419&cpage=1&section=05",
-   "title": "부원동주민자치센터 교양강좌 강사 모집 공고",
-   "org": "김해시",
-   "removed_at": "2026-12-01T12:11:59.362469+09:00"
   }
  ]
 }
