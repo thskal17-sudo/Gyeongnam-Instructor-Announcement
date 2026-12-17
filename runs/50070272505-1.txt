@@ -1,0 +1,290 @@
+====================================================================================================
+URL: https://www.gnsad.or.kr/robots.txt
+status=200 final=https://www.gnsad.or.kr/robots.txt encoding=UTF-8 bytes=22
+title: 
+body (short): User-agent: * Allow: /
+====================================================================================================
+URL: https://www.gnsad.or.kr/bbs/board.php?bo_table=05_02
+status=200 final=https://www.gnsad.or.kr/bbs/board.php?bo_table=05_02 encoding=utf-8 bytes=44546
+title: 채용정보 1 페이지
+
+[TABLE] form#fboardlist > div.tbl_head01.tbl_wrap > table  rows=16
+   row: tr -> th:번호 | th:제목 | th:작성자 | th:조회 | th:작성일
+   row: tr.bo_notice -> td.td_num2:공지 | td.td_subject:채용공고- 창녕군장애인체육회 장애인생활체육지도자 | td.td_name.sv_use:관리자 | td.td_num:400 | td.td_datetime:2026-12-01
+      td.td_num2 :: own='' all='공지'
+      strong.notice_icon :: own='' all='공지'
+      span.sound_only :: own='공지' all='공지'
+      td.td_subject :: own='' all='채용공고- 창녕군장애인체육회 장애인생활체육지도자 채용 재공고 첨부파일 있음'
+      div.bo_tit :: own='' all='채용공고- 창녕군장애인체육회 장애인생활체육지도자 채용 재공고 첨부파일 있음'
+      a href=https://www.gnsad.or.kr/bbs/board.php?bo_table=05_02&wr_id=485 onclick= :: own='채용공고- 창녕군장애인체육회 장애인생활체육지도자 채용 재공고' all='채용공고- 창녕군장애인체육회 장애인생활체육지도자 채용 재공고'
+      i.fa.fa-download :: own='' all='첨부파일 있음'
+      span.a11y-hidden :: own='첨부파일 있음' all='첨부파일 있음'
+      td.td_name.sv_use :: own='' all='관리자'
+      span.sv_member :: own='관리자' all='관리자'
+      td.td_num :: own='400' all='400'
+      td.td_datetime :: own='2026-12-01' all='2026-12-01'
+
+[PAGING] /bbs/board.php?bo_table=05_02&sop=and&sst=wr_hit&sod=desc&sfl=&stx=&sca=&page=1
+[DATES] sample: ['2026-12-01', '2026-12-01', '2026-11-24', '2026-11-20', '2026-11-19']
+
+[ANCHORS] most common link paths
+   x14 tr > td.td_subject > div.bo_tit > a  href=https://www.gnsad.or.kr/bbs/board.php?bo_table=05_02&wr_id=486  text='합격자 공고 - 함안군장애인체육회 사무직원(일반직 9급) 채용 최종합격자'
+      row? div.bo_tit :: '합격자 공고 - 함안군장애인체육회 사무직원(일반직 9급) 채용 최종합격자 및 예비합격자 공고 첨부파일 있음'
+   x1 tr.bo_notice > td.td_subject > div.bo_tit > a  href=https://www.gnsad.or.kr/bbs/board.php?bo_table=05_02&wr_id=485  text='채용공고- 창녕군장애인체육회 장애인생활체육지도자 채용 재공고'
+      row? div.bo_tit :: '채용공고- 창녕군장애인체육회 장애인생활체육지도자 채용 재공고 첨부파일 있음'
+
+[LINKS] board candidates (18)
+   '알림마당' -> https://www.gnsad.or.kr/bbs/board.php?bo_table=05_01
+   '채용정보' -> https://www.gnsad.or.kr/bbs/board.php?bo_table=05_02
+   '자유게시판' -> https://www.gnsad.or.kr/bbs/board.php?bo_table=06_04
+   '채용공고- 창녕군장애인체육회 장애인생활체육지도자 채용 ' -> https://www.gnsad.or.kr/bbs/board.php?bo_table=05_02&wr_id=485
+   '합격자 공고 - 함안군장애인체육회 사무직원(일반직 9급' -> https://www.gnsad.or.kr/bbs/board.php?bo_table=05_02&wr_id=486
+   '채용공고- 함안군장애인체육회 사무직원(일반직 9급) 채' -> https://www.gnsad.or.kr/bbs/board.php?bo_table=05_02&wr_id=484
+   '채용공고취소 - 함안군장애인체육회 장애인생활체육지도자 ' -> https://www.gnsad.or.kr/bbs/board.php?bo_table=05_02&wr_id=483
+   '채용 공고 - 통영시장애인체육회 사무국장 채용 최종합격' -> https://www.gnsad.or.kr/bbs/board.php?bo_table=05_02&wr_id=482
+   '채용 공고 - 통영시장애인체육회 사무국장 채용 1차 시' -> https://www.gnsad.or.kr/bbs/board.php?bo_table=05_02&wr_id=481
+   '채용공고 - 함안군장애인체육회 사무국 직원 공개 채용 ' -> https://www.gnsad.or.kr/bbs/board.php?bo_table=05_02&wr_id=479
+   '채용공고 - 창녕군장애인체육회 생활체육지도자 채용 재공' -> https://www.gnsad.or.kr/bbs/board.php?bo_table=05_02&wr_id=478
+   '채용 공고 - 통영시장애인체육회 사무국장 채용 공고' -> https://www.gnsad.or.kr/bbs/board.php?bo_table=05_02&wr_id=476
+   '채용공고 - 창녕군장애인체육회 생활체육지도자 채용 공고' -> https://www.gnsad.or.kr/bbs/board.php?bo_table=05_02&wr_id=475
+   '합격자 공고 - 통영시장애인체육회 장애인체육지도자 채용' -> https://www.gnsad.or.kr/bbs/board.php?bo_table=05_02&wr_id=474
+   '합격자 공고 - 통영시장애인체육회 채용 1차 시험(서류' -> https://www.gnsad.or.kr/bbs/board.php?bo_table=05_02&wr_id=473
+   '채용 공고 - 통영시장애인체육회 장애인생활체육지도자 채' -> https://www.gnsad.or.kr/bbs/board.php?bo_table=05_02&wr_id=472
+   '합격자 공고 - 남해군장애인체육회 장애인생활체육지도자 ' -> https://www.gnsad.or.kr/bbs/board.php?bo_table=05_02&wr_id=471
+   '채용공고 - 거제시장애인체육회 장애인생활체육지도자 채용' -> https://www.gnsad.or.kr/bbs/board.php?bo_table=05_02&wr_id=469
+====================================================================================================
+URL: https://www.cwsports.or.kr/robots.txt
+status=200 final=https://www.cwsports.or.kr/robots.txt encoding=ascii bytes=107
+title: 
+body (short): User-agent: * Disallow: /wssm Disallow: /board Disallow: /eng_board Disallow: /modulex Disallow: /install 
+====================================================================================================
+URL: https://www.cwsports.or.kr/sub02/sub01_01.php
+status=200 final=https://www.cwsports.or.kr/sub02/sub01_01.php encoding=utf-8 bytes=29643
+title: 창원시체육회
+
+[LIST] div.boardType01 > form#bbs_form > ul.board_ul  items=21
+   li: li.title_li -> 제목 작성자 날짜 조회수
+      div.board_h5 :: own='' all='제목'
+      span.title :: own='제목' all='제목'
+      div.boardInfo :: own='' all='작성자 날짜 조회수'
+      span.name :: own='작성자' all='작성자'
+      span.date :: own='날짜' all='날짜'
+      span.hit :: own='조회수' all='조회수'
+
+[PAGING] /sub02/sub01_01.php?code=sub0201&page=1&bbsData=bm89NDYz||&search=&searchstring=&gubunx=&mode=view&m2=
+[DATES] sample: ['2026-06-22', '2026-10-22', '2026-10-14', '2026-10-06', '2026-09-10']
+
+[ANCHORS] most common link paths
+   x20 ul.board_ul > li > h5 > a  href=/sub02/sub01_01.php?code=sub0201&page=1&bbsData=bm89NDYz||&search=&searchstring=&gubunx=&m  text='공지 창원시체육회 직원사칭 주의 안내'
+      row? li :: '공지 창원시체육회 직원사칭 주의 안내 창원시체육회 2026-06-22 479'
+   x2 li > ul.subD3 > li > a  href=/sub02/sub06_01.php  text='스포츠윤리센터 신고상담'
+      row? li :: '스포츠윤리센터 신고상담'
+
+[LINKS] board candidates (19)
+   '알림마당' -> https://www.cwsports.or.kr/sub02/sub01_01.php
+   '자유게시판' -> https://www.cwsports.or.kr/sub02/sub05_01.php
+   '회원종목단체 공지' -> https://www.cwsports.or.kr/sub03/sub01_01.php
+   '선거운동 게시판' -> https://www.cwsports.or.kr/sub12/sub02_01.php
+   '공지 창원시체육회 직원사칭 주의 안내' -> https://www.cwsports.or.kr/sub02/sub01_01.php?code=sub0201&page=1&bbsData=bm89NDYz||&search=&searchstring=&gubunx=&mode=
+   '277 과반수 노동조합에 대한 공고문' -> https://www.cwsports.or.kr/sub02/sub01_01.php?code=sub0201&page=1&bbsData=bm89NDcw||&search=&searchstring=&gubunx=&mode=
+   '276 교섭요구 노동조합 확정 공고' -> https://www.cwsports.or.kr/sub02/sub01_01.php?code=sub0201&page=1&bbsData=bm89NDY5||&search=&searchstring=&gubunx=&mode=
+   '275 교섭요구 사실의 공고문' -> https://www.cwsports.or.kr/sub02/sub01_01.php?code=sub0201&page=1&bbsData=bm89NDY3||&search=&searchstring=&gubunx=&mode=
+   '273 제37회 경상남도생활체육대축전 창원특례시 선수단' -> https://www.cwsports.or.kr/sub02/sub01_01.php?code=sub0201&page=1&bbsData=bm89NDY1||&search=&searchstring=&gubunx=&mode=
+   '272 제37회 경상남도생활체육대축전 창원특례시 선수단' -> https://www.cwsports.or.kr/sub02/sub01_01.php?code=sub0201&page=1&bbsData=bm89NDY0||&search=&searchstring=&gubunx=&mode=
+   '269 2026 야외생활체육교실 운영 강사 모집 최종합' -> https://www.cwsports.or.kr/sub02/sub01_01.php?code=sub0201&page=1&bbsData=bm89NDYw||&search=&searchstring=&gubunx=&mode=
+   '268 2026 생활체육교실 및 프로그램 수업 참가자 ' -> https://www.cwsports.or.kr/sub02/sub01_01.php?code=sub0201&page=1&bbsData=bm89NDU5||&search=&searchstring=&gubunx=&mode=
+   '267 2026 생활체육 교실 및 프로그램 지도자 모집' -> https://www.cwsports.or.kr/sub02/sub01_01.php?code=sub0201&page=1&bbsData=bm89NDU4||&search=&searchstring=&gubunx=&mode=
+   '265 2026 창원특례시 시민화합 한마음 생활체육대축' -> https://www.cwsports.or.kr/sub02/sub01_01.php?code=sub0201&page=1&bbsData=bm89NDU1||&search=&searchstring=&gubunx=&mode=
+   '264 제65회 경상남도민체육대회 창원시 선수단 단복(' -> https://www.cwsports.or.kr/sub02/sub01_01.php?code=sub0201&page=1&bbsData=bm89NDU0||&search=&searchstring=&gubunx=&mode=
+   '263 제65회 경상남도민체육대회 창원시 선수단 단복(' -> https://www.cwsports.or.kr/sub02/sub01_01.php?code=sub0201&page=1&bbsData=bm89NDUz||&search=&searchstring=&gubunx=&mode=
+   '262 2026 전국생활체육대축전 자원봉사자 모집' -> https://www.cwsports.or.kr/sub02/sub01_01.php?code=sub0201&page=1&bbsData=bm89NDUy||&search=&searchstring=&gubunx=&mode=
+   '261 2026 야외생활체육교실 운영 강사 모집 공고' -> https://www.cwsports.or.kr/sub02/sub01_01.php?code=sub0201&page=1&bbsData=bm89NDUx||&search=&searchstring=&gubunx=&mode=
+   '260 2026 생활체육 교실 및 프로그램 지도자 모집' -> https://www.cwsports.or.kr/sub02/sub01_01.php?code=sub0201&page=1&bbsData=bm89NDUw||&search=&searchstring=&gubunx=&mode=
+====================================================================================================
+URL: https://www.gnsports.or.kr/robots.txt
+status=404 final=https://www.gnsports.or.kr/robots.txt encoding=utf-8 bytes=869
+title: Basic Sample
+body (short):  <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd"> <html xmlns="http://www.w3.org/1999/xhtml"> <head> <meta http-equiv="Content-Type" content="text/html; charset=utf-8" /> <link rel="stylesheet" type="text/css" href="/css/egovframework/sample.css;jsessionid=93DFF0EA0C3E4AEAF8746E6D77904A2C"/> <title>Basic Sample</title> </head> <body> <table width="100%" height="100%" border="0" cellpadding="0" cellspacing="0"> <tr> <td width="100%" height="100%" align="center" valign="middle" style="padding-top:150px;"><table border="0" c
+====================================================================================================
+URL: https://www.gnsports.or.kr/index.do
+status=200 final=https://www.gnsports.or.kr/index.do encoding=utf-8 bytes=117491
+title: 경상남도체육회
+
+[TABLE] div > div#notice1 > table  rows=2
+   row: tr#myModal1 -> td:오늘 하루 이 창을 열지 않음 X
+   row: tr -> td:
+
+[TABLE] ul.categoryitems > li > table.ko_table01  rows=3
+   row: tr -> th:대회규모 | td:시군대회 | th:세부내용 | td:바로가기
+   row: tr -> th:대회분류 | td:종합대회 | th:참가인원 | td.end:12,102명(18개 시군 선수단)
+      th :: own='대회분류' all='대회분류'
+      td :: own='종합대회' all='종합대회'
+      th :: own='참가인원' all='참가인원'
+      td.end :: own='12,102명(18개 시군 선수단)' all='12,102명(18개 시군 선수단)'
+
+[TABLE] ul.categoryitems > li > table.ko_table01  rows=3
+   row: tr -> th:대회규모 | td:시도대회 | th:세부내용 | td:바로가기
+   row: tr -> th:대회분류 | td:종합대회 | th:참가인원 | td.end:
+      th :: own='대회분류' all='대회분류'
+      td :: own='종합대회' all='종합대회'
+      th :: own='참가인원' all='참가인원'
+
+[TABLE] ul.categoryitems > li > table.ko_table01  rows=3
+   row: tr -> th:대회규모 | td:시군대회 | th:세부내용 | td:바로가기
+   row: tr -> th:대회분류 | td:종합대회 | th:참가인원 | td.end:1,000여명
+      th :: own='대회분류' all='대회분류'
+      td :: own='종합대회' all='종합대회'
+      th :: own='참가인원' all='참가인원'
+      td.end :: own='1,000여명' all='1,000여명'
+
+[TABLE] ul.categoryitems > li > table.ko_table01  rows=3
+   row: tr -> th:대회규모 | td:시도대회 | th:세부내용 | td:바로가기
+   row: tr -> th:대회분류 | td:종합대회 | th:참가인원 | td.end:10000
+      th :: own='대회분류' all='대회분류'
+      td :: own='종합대회' all='종합대회'
+      th :: own='참가인원' all='참가인원'
+      td.end :: own='10000' all='10000'
+
+[TABLE] ul.categoryitems > li > table.ko_table01  rows=3
+   row: tr -> th:대회규모 | td:시도대회 | th:세부내용 | td:바로가기
+   row: tr -> th:대회분류 | td:종합대회 | th:참가인원 | td.end:1268
+      th :: own='대회분류' all='대회분류'
+      td :: own='종합대회' all='종합대회'
+      th :: own='참가인원' all='참가인원'
+      td.end :: own='1268' all='1268'
+
+[TABLE] ul.categoryitems > li > table.ko_table01  rows=3
+   row: tr -> th:대회규모 | td:전국대회 | th:세부내용 | td:바로가기
+   row: tr -> th:대회분류 | td:종합대회 | th:참가인원 | td.end:20,000
+      th :: own='대회분류' all='대회분류'
+      td :: own='종합대회' all='종합대회'
+      th :: own='참가인원' all='참가인원'
+      td.end :: own='20,000' all='20,000'
+
+[TABLE] ul.categoryitems > li > table.ko_table01  rows=3
+   row: tr -> th:대회규모 | td:시군대회 | th:세부내용 | td:바로가기
+   row: tr -> th:대회분류 | td:종합대회 | th:참가인원 | td.end:20,000
+      th :: own='대회분류' all='대회분류'
+      td :: own='종합대회' all='종합대회'
+      th :: own='참가인원' all='참가인원'
+      td.end :: own='20,000' all='20,000'
+
+[TABLE] ul.categoryitems > li > table.ko_table01  rows=3
+   row: tr -> th:대회규모 | td:시도대회 | th:세부내용 | td:바로가기
+   row: tr -> th:대회분류 | td:종합대회 | th:참가인원 | td.end:98
+      th :: own='대회분류' all='대회분류'
+      td :: own='종합대회' all='종합대회'
+      th :: own='참가인원' all='참가인원'
+      td.end :: own='98' all='98'
+
+[LIST] div#tab_content > div#country1.tabcontent > ul  items=7
+   li: li.bullet -> 온스포츠포털 신규 오픈 안내 2026/10/12
+      dl :: own='' all='온스포츠포털 신규 오픈 안내 2026/10/12'
+      dd :: own='' all='온스포츠포털 신규 오픈 안내'
+      a href=# onclick=javascript:lfn_View("3289" , "NOTICE") :: own='온스포츠포털 신규 오픈 안내' all='온스포츠포털 신규 오픈 안내'
+      div.date :: own='2026/10/12' all='2026/10/12'
+
+[LIST] div#tab_content > div#country2.tabcontent > ul  items=7
+   li: li.ico_new -> 회장 당선인 공고 2026/12/16
+      dl :: own='' all='회장 당선인 공고 2026/12/16'
+      dd :: own='' all='회장 당선인 공고'
+      a href=# onclick=javascript:lfn_View("3320" , "PRESIDENT") :: own='회장 당선인 공고' all='회장 당선인 공고'
+      div.date :: own='2026/12/16' all='2026/12/16'
+
+[LIST] div#tab_content > div#country3.tabcontent > ul  items=7
+   li: li.bullet -> 제107회 전국체육대회 경남 선수단 단복 제작 우선협상대상자 선정 결과 발표 공고(평가결과 포함) 2026/07/09
+      dl :: own='' all='제107회 전국체육대회 경남 선수단 단복 제작 우선협상대상자 선정 결과 발표 공고(평가결과'
+      dd :: own='' all='제107회 전국체육대회 경남 선수단 단복 제작 우선협상대상자 선정 결과 발표 공고(평가결과'
+      a href=# onclick=javascript:lfn_View("3232" , "TENDER") :: own='제107회 전국체육대회 경남 선수단 단복 제작 우선협상대상자 선정 결과 ' all='제107회 전국체육대회 경남 선수단 단복 제작 우선협상대상자 선정 결과 발표 공고(평가결과'
+      div.date :: own='2026/07/09' all='2026/07/09'
+
+[LIST] div#tab_content > div#country4.tabcontent > ul  items=7
+   li: li.bullet -> 김해시스포츠클럽 회계 직원 채용공고 2026/12/04
+      dl :: own='' all='김해시스포츠클럽 회계 직원 채용공고 2026/12/04'
+      dd :: own='' all='김해시스포츠클럽 회계 직원 채용공고'
+      a href=# onclick=javascript:lfn_View("3317" , "RECRUIT") :: own='김해시스포츠클럽 회계 직원 채용공고' all='김해시스포츠클럽 회계 직원 채용공고'
+      div.date :: own='2026/12/04' all='2026/12/04'
+
+[LIST] div#tab_content > div#country5.tabcontent > ul  items=7
+   li: li.bullet -> ‘제37회 경남생활체육대축전’ 도민 화합 축제로 성황리 마무리! 2026/11/03
+      dl :: own='' all='‘제37회 경남생활체육대축전’ 도민 화합 축제로 성황리 마무리! 2026/11/03'
+      dd :: own='' all='‘제37회 경남생활체육대축전’ 도민 화합 축제로 성황리 마무리!'
+      a href=# onclick=javascript:lfn_View("3297" , "ARTICLE") :: own='‘제37회 경남생활체육대축전’ 도민 화합 축제로 성황리 마무리!' all='‘제37회 경남생활체육대축전’ 도민 화합 축제로 성황리 마무리!'
+      div.date :: own='2026/11/03' all='2026/11/03'
+[DATES] sample: ['2026/10/12', '2017/04/12', '2026/12/01', '2026/11/26', '2026/11/23']
+
+[ANCHORS] most common link paths
+   x33 li.bullet > dl > dd > a  href=# {'onclick': 'javascript:lfn_View("3289" , "NOTICE")'} text='온스포츠포털 신규 오픈 안내'
+      row? li.bullet :: '온스포츠포털 신규 오픈 안내 2026/10/12'
+   x1 div.report > div.list_area > div.book_img > a  href=/home/010108/0000/main.do  text='복잡한 상담번호, 하나로! 정부상담, 110 통합.확대'
+      row? div.book_img :: '복잡한 상담번호, 하나로! 정부상담, 110 통합.확대'
+   x1 div.list_area > p.subject > span > a  href=/home/010108/0000/main.do  text='복잡한 상담번호, 하나로! 정부상담, 110 통합.확대'
+      row? div.list_area :: '복잡한 상담번호, 하나로! 정부상담, 110 통합.확대 복잡한 상담번호, 하나로! 정부상담, 110 통합.확대'
+   x1 div#stab_content > div#tab7 > ul > a.twitter-timeline  href=https://twitter.com/Korea_Olympic {'`': '', 'width': '326', 'height': '215', 'data-chrome': 'noheader nofooter transparent', 'data-widget-id': '423378904754032640', 'lang': 'KO'} text='@Korea_Olympic\n\t\t\t\t\t\t\t\t\t\t님의 트윗'
+      row? div#tab7 :: '@Korea_Olympic\n\t\t\t\t\t\t\t\t\t\t님의 트윗'
+====================================================================================================
+URL: https://jinjusports.or.kr/robots.txt
+status=200 final=https://jinjusports.or.kr/robots.txt encoding=ascii bytes=153
+title: 
+body (short): User-agent: * Crawl-delay: 60 Disallow: /get_attached_img.php Disallow: /download.php Disallow: /img.php Disallow: /*.swf$ Disallow: /iez14/_Admin/
+====================================================================================================
+URL: https://jinjusports.or.kr/?w=notice
+status=200 final=https://jinjusports.or.kr/?w=notice encoding=EUC-KR bytes=24339
+title: (사)진주스포츠클럽
+
+[TABLE] div#list_tab > form > table.boardlist  rows=21
+   row: tr -> th.center: | th.center: | th.center: | th.center: | th.center:
+   row: tr.list -> td.center:공지 | td:[진주국민체육센터] 2027년 진주실내수영장 사 | td.center:관리자 | td.center:2026.12.01 | td.center:437
+      td.center :: own='공지' all='공지'
+      td :: own='' all='[진주국민체육센터] 2027년 진주실내수영장 사용료 변경 안내'
+      a href=?w=notice&tb=notice&page=1&brd=view&no=866 onclick= :: own='' all='[진주국민체육센터] 2027년 진주실내수영장 사용료 변경 안내'
+      span.notice :: own='[진주국민체육센터] 2027년 진주실내수영장 사용료 변경 안내' all='[진주국민체육센터] 2027년 진주실내수영장 사용료 변경 안내'
+      td.center :: own='관리자' all='관리자'
+      td.center :: own='2026.12.01' all='2026.12.01'
+      td.center :: own='437' all='437'
+
+[LIST] div.mainMenu.right > div#mainMenu.ezMenuContainer > ul  items=5
+   li: li.text -> 스포츠클럽소개 인사말 비전 및 연혁 조직 및 기구 운영목적 찾아오시는길
+      a href=/?w=introduction onclick= attrs={'target': ''} :: own='스포츠클럽소개' all='스포츠클럽소개'
+      ul :: own='' all='인사말 비전 및 연혁 조직 및 기구 운영목적 찾아오시는길'
+      li :: own='' all='인사말'
+      a href=/?w=introduction onclick= attrs={'target': ''} :: own='인사말' all='인사말'
+      li :: own='' all='비전 및 연혁'
+      a href=/?w=vision onclick= attrs={'target': ''} :: own='비전 및 연혁' all='비전 및 연혁'
+      li :: own='' all='조직 및 기구'
+      a href=/?w=organize onclick= attrs={'target': ''} :: own='조직 및 기구' all='조직 및 기구'
+      li :: own='' all='운영목적'
+      a href=/?w=rule onclick= attrs={'target': ''} :: own='운영목적' all='운영목적'
+      li :: own='' all='찾아오시는길'
+      a href=/?w=map onclick= attrs={'target': ''} :: own='찾아오시는길' all='찾아오시는길'
+
+[PAGING] ?w=notice&tb=notice&page=1&brd=login
+[DATES] sample: ['2026.12.01', '2026.11.30', '2026.06.15', '2025.08.05', '2023.10.27']
+
+[ANCHORS] most common link paths
+   x10 tbody > tr.list > td > a  href=?w=notice&tb=notice&page=1&brd=view&no=866  text='[진주국민체육센터] 2027년 진주실내수영장 사용료 변경 안내'
+      row? tr.list :: '공지 [진주국민체육센터] 2027년 진주실내수영장 사용료 변경 안내 관리자 2026.12.01 437'
+   x2 li.text > ul > li > a  href=/?w=prog_wellbeing {'target': ''} text='진주스포츠클럽 웰빙센터'
+      row? li :: '진주스포츠클럽 웰빙센터'
+
+[LINKS] board candidates (20)
+   '알림마당' -> https://jinjusports.or.kr/?w=notice
+   '로그인' -> https://jinjusports.or.kr/?w=notice&tb=notice&page=1&brd=login
+   '[진주국민체육센터] 2027년 진주실내수영장 사용료 변' -> https://jinjusports.or.kr/?w=notice&tb=notice&page=1&brd=view&no=866
+   '[진주국민체육센터]27년1월 신규접수불가 + 12월 강' -> https://jinjusports.or.kr/?w=notice&tb=notice&page=1&brd=view&no=865
+   '[진주국민체육센터] 수영장 자유수영 시간표 (27.1.' -> https://jinjusports.or.kr/?w=notice&tb=notice&page=1&brd=view&no=845
+   '[진주스포츠클럽] 우수 동아리 선발 계획 안내' -> https://jinjusports.or.kr/?w=notice&tb=notice&page=1&brd=view&no=818
+   '[진주국민체육센터] 온라인 수강신청 방법 안내' -> https://jinjusports.or.kr/?w=notice&tb=notice&page=1&brd=view&no=694
+   '[진주국민체육센터] 래쉬가드 착용 시 입장 불가 안내' -> https://jinjusports.or.kr/?w=notice&tb=notice&page=1&brd=view&no=391
+   '[진주시체육회] 2027년 진주 모덕암벽장, 진주스포츠' -> https://jinjusports.or.kr/?w=notice&tb=notice&page=1&brd=view&no=867
+   '2027년 진주스포츠클럽 기간제 근로자 채용공고' -> https://jinjusports.or.kr/?w=notice&tb=notice&page=1&brd=view&no=864
+   '2027년 진주스포츠클럽 기간제 근로자 채용공고' -> https://jinjusports.or.kr/?w=notice&tb=notice&page=1&brd=view&no=863
+   '[진주스포츠클럽]사무국장 채용 최종합격자 발표 공고' -> https://jinjusports.or.kr/?w=notice&tb=notice&page=1&brd=view&no=850
+   '[2]' -> https://jinjusports.or.kr/?w=notice&tb=notice&brd=list&owner=&sd=&sg=&st=&search_yes=&page=2
+   '[3]' -> https://jinjusports.or.kr/?w=notice&tb=notice&brd=list&owner=&sd=&sg=&st=&search_yes=&page=3
+   '[4]' -> https://jinjusports.or.kr/?w=notice&tb=notice&brd=list&owner=&sd=&sg=&st=&search_yes=&page=4
+   '[5]' -> https://jinjusports.or.kr/?w=notice&tb=notice&brd=list&owner=&sd=&sg=&st=&search_yes=&page=5
+   '[6]' -> https://jinjusports.or.kr/?w=notice&tb=notice&brd=list&owner=&sd=&sg=&st=&search_yes=&page=6
+   '' -> https://jinjusports.or.kr/?w=notice&tb=notice&brd=list&owner=&sd=&sg=&st=&search_yes=&page=16
+   '' -> https://jinjusports.or.kr/?w=notice&tb=notice&page=1&brd=write&kv=3de0b258c8e56f17ed183db73c3db17a
+   '' -> https://jinjusports.or.kr/?w=notice&tb=notice&page=1&brd=list
