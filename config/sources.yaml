@@ -759,7 +759,8 @@ sources:
       type: html_list
       list_url: https://gnwff.or.kr/sub04/sub03_01.php?page={page}
       row_selector: ul.board_ul > li:not(.title_li)
-      title_selector: h5 a
+      title_selector: h5 a span.title  # 앞의 span.num(글 번호)이 제목에 붙지 않게
+      link_selector: h5 a
       date_selector: span.date
       paging: { max_pages: 1 }
       detail: { fetch: true }
@@ -830,7 +831,8 @@ sources:
       type: html_list
       list_url: https://gnto.or.kr/sub04/sub03_01.php?code=040301&page={page}
       row_selector: ul.board_ul > li
-      title_selector: h5 a
+      title_selector: h5 a span.title  # 앞의 span.num(글 번호)이 제목에 붙지 않게
+      link_selector: h5 a
       date_selector: span.date
       org_selector: span.name
       keywords: [강사, 해설사, 지도사, 지도자, 교강사]
@@ -1591,7 +1593,8 @@ sources:
       type: html_list
       list_url: https://www.cwsports.or.kr/sub02/sub01_01.php?code=sub0201&page={page}
       row_selector: "form#bbs_form ul.board_ul > li:not(.title_li)"
-      title_selector: h5 a
+      title_selector: h5 a span.title  # 앞의 span.num(글 번호)이 제목에 붙지 않게
+      link_selector: h5 a
       date_selector: span.date
       keywords: [강사, 지도사, 지도자, 코치, 트레이너]
       paging: { max_pages: 1 }
