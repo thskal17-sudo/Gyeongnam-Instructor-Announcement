@@ -1471,6 +1471,7 @@ sources:
     org_type: local_public
     tier: 3
     homepage: https://www.ghct.or.kr
+    region_hint: [경남, 김해]
     verified: true
     adapter:
       type: html_list

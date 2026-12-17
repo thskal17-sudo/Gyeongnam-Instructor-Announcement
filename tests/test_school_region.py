@@ -89,3 +89,16 @@ def test_city_office_source_name_and_existing_sigun(tmp_path):
     assert city.region == ["경남", "김해"] and region_label(city.region) == "경남 김해시"
     assert known.region == ["경남", "진주"]  # 이미 있으면 그대로
     assert portal.region == ["경남"]
+
+
+def test_source_region_hint_names_sigun(tmp_path):
+    """'김해문화관광재단'처럼 이름에 시·군 접미사가 없는 수집처는 region_hint 의 시군을 쓴다."""
+    schools = SchoolRegions(tmp_path / "s.json", _neis([]))
+    ghct = make_posting("수익배분제 강사 모집", org="김해문화관광재단", region=["경남"],
+                        sources=[SourceRef(source_id="gh_ct", url="https://x.org/c", fetched_at=NOW)])
+    portal = make_posting("강사 모집", org="어딘가", region=["경남"],
+                          sources=[SourceRef(source_id="work24", url="https://x.org/w2", fetched_at=NOW)])
+    fill_siguns([ghct, portal], {"gh_ct": "김해문화관광재단 채용공고", "work24": "고용24"}, schools,
+                {"gh_ct": ["경남", "김해"], "work24": ["경남"]})
+    assert region_label(ghct.region) == "경남 김해시"
+    assert portal.region == ["경남"]
