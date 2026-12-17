@@ -1561,6 +1561,47 @@ sources:
       list_url: https://www.ycf.or.kr/bbs/MNQIB002000M/list
     notes: >-
       채용공고 목록이 JS 렌더링이라 서버 HTML 에는 개인정보 처리방침 표만 있음(2026-09-22) → playwright 어댑터(#16)로 재검증.
+  - id: gn_sad
+    name: 경상남도장애인체육회 채용정보
+    org_type: local_public
+    tier: 3
+    homepage: https://www.gnsad.or.kr
+    region_hint: [경남]
+    verified: true
+    adapter:
+      type: html_list
+      list_url: https://www.gnsad.or.kr/bbs/board.php?bo_table=05_02&page={page}
+      row_selector: form#fboardlist table tbody tr
+      title_selector: td.td_subject div.bo_tit a
+      date_selector: td.td_datetime
+      keywords: [강사, 지도사, 지도자, 코치, 트레이너]
+      paging: { max_pages: 1 }
+      detail: { fetch: true, body_selector: "article#bo_v", content_selector: "div#bo_v_con", attachment_selector: a.view_file_download }
+    notes: >-
+      채용정보(그누보드, 2026-12-17 러너 덤프, robots.txt 'Allow: /'). 시군 장애인체육회(창녕·함안·통영·남해·거제 등)의
+      장애인생활체육지도자 채용이 모여 올라온다. 사무직원·합격자 공고가 섞여 keywords·제목 거르기로 뺀다.
+  - id: cw_sports
+    name: 창원시체육회 알림마당
+    org_type: local_public
+    tier: 3
+    homepage: https://www.cwsports.or.kr
+    region_hint: [경남, 창원]
+    verified: true
+    adapter:
+      type: html_list
+      list_url: https://www.cwsports.or.kr/sub02/sub01_01.php?code=sub0201&page={page}
+      row_selector: "form#bbs_form ul.board_ul > li:not(.title_li)"
+      title_selector: h5 a
+      date_selector: span.date
+      keywords: [강사, 지도사, 지도자, 코치, 트레이너]
+      paging: { max_pages: 1 }
+      detail: { fetch: true, body_selector: "div.board_view" }
+    notes: >-
+      알림마당(2026-12-17 러너 덤프). '생활체육 교실 및 프로그램 지도자 모집', '야외생활체육교실 운영 강사 모집'이 올라온다.
+      robots.txt 가 /board 를 막아 첨부(/board/bbs_download.php)는 받지 않고 본문만 읽는다.
+      다른 체육회(2026-12-17 확인): 경상남도체육회(gnsports.or.kr)는 채용 게시판 글 링크가 스크립트(lfn_View)뿐이라 보류,
+      진주스포츠클럽(jinjusports.or.kr, 진주시체육회 글도 올라옴)은 robots.txt Crawl-delay 60 이고 기간제·시설 공고가 대부분이라 넣지 않는다.
+      김해(ghsports.or.kr)는 403, 양산·거제·통영·사천 *sports.or.kr 는 406, 나머지 추정 주소는 접속 안 됨.
   - id: ha_cc
     name: 함안문화원 공지사항
     org_type: private
