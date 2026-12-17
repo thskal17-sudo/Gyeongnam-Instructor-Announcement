@@ -1,0 +1,16 @@
+24:  default_days: 365
+::group::probe cw_sports
+INFO gia.http: [http] 나가는 경로: 한국 사이트(.kr)는 국내 중계(KR_PROXY_URL), 나머지는 러너 IP 직접
+INFO httpx: HTTP Request: GET https://www.cwsports.or.kr/robots.txt "HTTP/1.1 200 OK"
+INFO httpx: HTTP Request: GET https://www.cwsports.or.kr/sub02/sub01_01.php?code=sub0201&page=1 "HTTP/1.1 200 OK"
+INFO httpx: HTTP Request: GET https://www.cwsports.or.kr/sub02/sub01_01.php?code=sub0201&page=1&bbsData=bm89NDY2||&search=&searchstring=&gubunx=&mode=view&m2= "HTTP/1.1 200 OK"
+[probe] 창원시체육회 알림마당: 목록 5건
+  - 2026-09-10 | 창원시체육회 알림마당 | 「창원시체육회」2027년 생활체육지도자 현장지도활동 배치사업 운영 안내 | https://www.cwsports.or.kr/sub02/sub01_01.php?code=sub0201&page=1&bbsData=bm89NDY2||&search=&searchstring=&gubunx=&mode=view&m2=
+  - 2026-03-16 | 창원시체육회 알림마당 | 2026 야외생활체육교실 운영 강사 모집 최종합격자 공고 | https://www.cwsports.or.kr/sub02/sub01_01.php?code=sub0201&page=1&bbsData=bm89NDYw||&search=&searchstring=&gubunx=&mode=view&m2=
+  - 2026-03-12 | 창원시체육회 알림마당 | 2026 생활체육 교실 및 프로그램 지도자 모집 최종 합격자 발표 | https://www.cwsports.or.kr/sub02/sub01_01.php?code=sub0201&page=1&bbsData=bm89NDU4||&search=&searchstring=&gubunx=&mode=view&m2=
+  - 2026-02-23 | 창원시체육회 알림마당 | 2026 야외생활체육교실 운영 강사 모집 공고 | https://www.cwsports.or.kr/sub02/sub01_01.php?code=sub0201&page=1&bbsData=bm89NDUx||&search=&searchstring=&gubunx=&mode=view&m2=
+  - 2026-02-23 | 창원시체육회 알림마당 | 2026 생활체육 교실 및 프로그램 지도자 모집 공고 | https://www.cwsports.or.kr/sub02/sub01_01.php?code=sub0201&page=1&bbsData=bm89NDUw||&search=&searchstring=&gubunx=&mode=view&m2=
+[detail] 본문 212자 · 마감 None (unknown, 'None') · 점수 65 ['+50 제목 핵심어(지도자)', '+15 경남 지역'] · 분야 sports
+  [date?] 작성일 : 2026-09-10 10:56:12
+[posting] 포함: 「창원시체육회」2027년 생활체육지도자 현장지도활동 배치사업 운영 안내
+::endgroup::
