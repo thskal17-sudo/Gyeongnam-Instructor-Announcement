@@ -1,0 +1,220 @@
+====================================================================================================
+URL: https://www.gnsports.or.kr/
+status=200 final=https://www.gnsports.or.kr/ encoding=utf-8 bytes=71
+title: 
+body (short):  <script type="text/javascript"> location.href = '/index.do'; </script>
+====================================================================================================
+URL: https://gnsports.or.kr/
+status=200 final=https://gnsports.or.kr/ encoding=utf-8 bytes=71
+title: 
+body (short):  <script type="text/javascript"> location.href = '/index.do'; </script>
+====================================================================================================
+URL: https://www.cwsports.or.kr/
+status=200 final=https://www.cwsports.or.kr/main/main.php encoding=utf-8 bytes=30502
+title: 창원시체육회
+
+[LIST] div.noticebox > div#content1.tabscontent.lectBox > ul.dot_li  items=5
+   li: li -> 2026-06-22 창원시체육회 직원사칭 주의 안내
+      span.day :: own='2026-06-22' all='2026-06-22'
+      a href=../sub02/sub01_01.php?bbsData=bm89NDYz||&mode=view onclick= attrs={'target': '_blank'} :: own='창원시체육회 직원사칭 주의 안내' all='창원시체육회 직원사칭 주의 안내'
+
+[LIST] div.noticebox > div#content2.tabscontent.lectBox > ul.dot_li  items=5
+   li: li -> 2026-03-06 회원종목단체 규정 및 스포츠공정위원회 규정 개정 안내
+      span.day :: own='2026-03-06' all='2026-03-06'
+      a href=../sub03/sub01_01.php?bbsData=bm89MzYz||&mode=view onclick= attrs={'target': '_blank'} :: own='회원종목단체 규정 및 스포츠공정위원회 규정 개정 안내' all='회원종목단체 규정 및 스포츠공정위원회 규정 개정 안내'
+
+[LIST] div.noticebox > div#content3.tabscontent.lectBox > ul.dot_li  items=5
+   li: li -> 2026-04-02 제65회 경상남도민체육대회 참가 종목단체 관계자 회의 2차(..
+      span.day :: own='2026-04-02' all='2026-04-02'
+      a href=../sub04/sub01_01.php?bbsData=bm89NTc=||&mode=view onclick= attrs={'target': '_blank'} :: own='제65회 경상남도민체육대회 참가 종목단체 관계자 회의 2차(..' all='제65회 경상남도민체육대회 참가 종목단체 관계자 회의 2차(..'
+[DATES] sample: ['2026-06-22', '2026-10-22', '2026-10-14', '2026-10-06', '2026-09-10']
+
+[ANCHORS] most common link paths
+   x5 div#content1.tabscontent.lectBox > ul.dot_li > li > a  href=../sub02/sub01_01.php?bbsData=bm89NDYz||&mode=view {'target': '_blank'} text='창원시체육회 직원사칭 주의 안내'
+      row? li :: '2026-06-22 창원시체육회 직원사칭 주의 안내'
+   x5 div#content2.tabscontent.lectBox > ul.dot_li > li > a  href=../sub03/sub01_01.php?bbsData=bm89MzYz||&mode=view {'target': '_blank'} text='회원종목단체 규정 및 스포츠공정위원회 규정 개정 안내'
+      row? li :: '2026-03-06 회원종목단체 규정 및 스포츠공정위원회 규정 개정 안내'
+   x5 div#content3.tabscontent.lectBox > ul.dot_li > li > a  href=../sub04/sub01_01.php?bbsData=bm89NTc=||&mode=view {'target': '_blank'} text='제65회 경상남도민체육대회 참가 종목단체 관계자 회의 2차(..'
+      row? li :: '2026-04-02 제65회 경상남도민체육대회 참가 종목단체 관계자 회의 2차(..'
+
+[LINKS] board candidates (8)
+   '알림마당' -> https://www.cwsports.or.kr/main/main.php
+   '공지사항' -> https://www.cwsports.or.kr/sub02/sub01_01.php
+   '자유게시판' -> https://www.cwsports.or.kr/sub02/sub05_01.php
+   '회원종목단체 공지' -> https://www.cwsports.or.kr/sub03/sub01_01.php
+   '선거운동 게시판' -> https://www.cwsports.or.kr/sub12/sub02_01.php
+   '과반수 노동조합에 대한 공고문' -> https://www.cwsports.or.kr/sub02/sub01_01.php?bbsData=bm89NDcw||&mode=view
+   '교섭요구 노동조합 확정 공고' -> https://www.cwsports.or.kr/sub02/sub01_01.php?bbsData=bm89NDY5||&mode=view
+   '교섭요구 사실의 공고문' -> https://www.cwsports.or.kr/sub02/sub01_01.php?bbsData=bm89NDY3||&mode=view
+====================================================================================================
+URL: https://www.ghsports.or.kr/
+  (ssl verify failed, retrying without verification)
+status=403 final=https://www.ghsports.or.kr/ encoding=ascii bytes=202
+title: 403 Forbidden
+body (short): <!DOCTYPE HTML PUBLIC "-//IETF//DTD HTML 2.0//EN"> <html><head> <title>403 Forbidden</title> </head><body> <h1>Forbidden</h1> <p>You don't have permission to access / on this server.</p> </body></html> 
+====================================================================================================
+URL: https://www.gimhaesports.or.kr/
+  (connect failed, retrying once: HTTPSConnectionPool(host='www.gimhaesports.or.kr', port=443): Max retries exceed)
+  FETCH ERROR: HTTPSConnectionPool(host='www.gimhaesports.or.kr', port=443): Max retries exceeded with url: / (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 500 Unable to conn
+====================================================================================================
+URL: https://www.jjsports.or.kr/
+  (connect failed, retrying once: HTTPSConnectionPool(host='www.jjsports.or.kr', port=443): Max retries exceeded w)
+  FETCH ERROR: HTTPSConnectionPool(host='www.jjsports.or.kr', port=443): Max retries exceeded with url: / (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 500 Unable to connect'
+====================================================================================================
+URL: https://www.jinjusports.or.kr/
+  (ssl verify failed, retrying without verification)
+status=200 final=https://jinjusports.or.kr:443 encoding=EUC-KR bytes=25177
+title: (사)진주스포츠클럽
+
+[LIST] div.mainMenu.right > div#mainMenu.ezMenuContainer > ul  items=5
+   li: li.text -> 스포츠클럽소개 인사말 비전 및 연혁 조직 및 기구 운영목적 찾아오시는길
+      a href=/?w=introduction onclick= attrs={'target': ''} :: own='스포츠클럽소개' all='스포츠클럽소개'
+      ul :: own='' all='인사말 비전 및 연혁 조직 및 기구 운영목적 찾아오시는길'
+      li :: own='' all='인사말'
+      a href=/?w=introduction onclick= attrs={'target': ''} :: own='인사말' all='인사말'
+      li :: own='' all='비전 및 연혁'
+      a href=/?w=vision onclick= attrs={'target': ''} :: own='비전 및 연혁' all='비전 및 연혁'
+      li :: own='' all='조직 및 기구'
+      a href=/?w=organize onclick= attrs={'target': ''} :: own='조직 및 기구' all='조직 및 기구'
+      li :: own='' all='운영목적'
+      a href=/?w=rule onclick= attrs={'target': ''} :: own='운영목적' all='운영목적'
+      li :: own='' all='찾아오시는길'
+      a href=/?w=map onclick= attrs={'target': ''} :: own='찾아오시는길' all='찾아오시는길'
+
+[LIST] ul.tabMenu1 > div.notice > ul.textlist1  items=5
+   li: li.icon_dot.clear-wrap -> [진주시체육회] 2027년 진주 모덕암벽장, 진주스포츠파크양궁장 기간제 근로자 채용공고 26.12.11
+      span.left.cls_ellipsis_subjct.ez_w230px :: own='' all='[진주시체육회] 2027년 진주 모덕암벽장, 진주스포츠파크양궁장 기간제 근로자 채용공고'
+      a href=/?w=notice&brd=view&no=867 onclick= :: own='[진주시체육회] 2027년 진주 모덕암벽장, 진주스포츠파크양궁장 기간제 ' all='[진주시체육회] 2027년 진주 모덕암벽장, 진주스포츠파크양궁장 기간제 근로자 채용공고'
+      span.right.date :: own='26.12.11' all='26.12.11'
+
+[PAGING] https://jinjusports.or.kr/?w=notice&tb=notice&page=1&brd=view&no=818
+[DATES] sample: []
+
+[ANCHORS] most common link paths
+   x5 ul.textlist1 > li.icon_dot.clear-wrap > span.left.cls_ellipsis_subjct.ez_w230px > a  href=/?w=notice&brd=view&no=867  text='[진주시체육회] 2027년 진주 모덕암벽장, 진주스포츠파크양궁장 기간제 '
+      row? li.icon_dot.clear-wrap :: '[진주시체육회] 2027년 진주 모덕암벽장, 진주스포츠파크양궁장 기간제 근로자 채용공고 26.12.11'
+   x3 div.iezweb_popup > div > b > a  href=/iez14/lib/ezform_download.php?t=ez_popup2&q=140&x=2&k=3b223ca3ee015518fda04231bef19ffc712  text='동아리 보고서.hwp'
+      row? div :: '다운로드 : 동아리 보고서.hwp'
+   x2 li.text > ul > li > a  href=/?w=prog_wellbeing {'target': ''} text='진주스포츠클럽 웰빙센터'
+      row? li :: '진주스포츠클럽 웰빙센터'
+
+[LINKS] board candidates (7)
+   '알림마당' -> https://jinjusports.or.kr:443/?w=notice
+   '[진주시체육회] 2027년 진주 모덕암벽장, 진주스포츠' -> https://jinjusports.or.kr:443/?w=notice&brd=view&no=867
+   '[진주국민체육센터] 2027년 진주실내수영장 사용료 변' -> https://jinjusports.or.kr:443/?w=notice&brd=view&no=866
+   '[진주국민체육센터]27년1월 신규접수불가 + 12월 강' -> https://jinjusports.or.kr:443/?w=notice&brd=view&no=865
+   '2027년 진주스포츠클럽 기간제 근로자 채용공고' -> https://jinjusports.or.kr:443/?w=notice&brd=view&no=864
+   '2027년 진주스포츠클럽 기간제 근로자 채용공고' -> https://jinjusports.or.kr:443/?w=notice&brd=view&no=863
+   '' -> https://jinjusports.or.kr/?w=notice&tb=notice&page=1&brd=view&no=818
+====================================================================================================
+URL: https://www.yssports.or.kr/
+  (ssl verify failed, retrying without verification)
+status=406 final=https://www.yssports.or.kr/ encoding=ascii bytes=558
+title: 406 Not Acceptable
+body (short): <html> <head><title>406 Not Acceptable</title></head> <body> <center><h1>406 Not Acceptable</h1></center> <hr><center>nginx</center> </body> </html> <!-- a padding to disable MSIE and Chrome friendly error page --> <!-- a padding to disable MSIE and Chrome friendly error page --> <!-- a padding to disable MSIE and Chrome friendly error page --> <!-- a padding to disable MSIE and Chrome friendly error page --> <!-- a padding to disable MSIE and Chrome friendly error page --> <!-- a padding to disable MSIE and Chrome friendly error page --> 
+====================================================================================================
+URL: https://www.yangsansports.or.kr/
+  (connect failed, retrying once: HTTPSConnectionPool(host='www.yangsansports.or.kr', port=443): Max retries excee)
+  FETCH ERROR: HTTPSConnectionPool(host='www.yangsansports.or.kr', port=443): Max retries exceeded with url: / (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 500 Unable to con
+====================================================================================================
+URL: https://www.gjsports.or.kr/
+  (connect failed, retrying once: HTTPSConnectionPool(host='www.gjsports.or.kr', port=443): Max retries exceeded w)
+  FETCH ERROR: HTTPSConnectionPool(host='www.gjsports.or.kr', port=443): Max retries exceeded with url: / (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 500 Unable to connect'
+====================================================================================================
+URL: https://www.geojesports.or.kr/
+  (ssl verify failed, retrying without verification)
+status=406 final=https://www.geojesports.or.kr/ encoding=ascii bytes=558
+title: 406 Not Acceptable
+body (short): <html> <head><title>406 Not Acceptable</title></head> <body> <center><h1>406 Not Acceptable</h1></center> <hr><center>nginx</center> </body> </html> <!-- a padding to disable MSIE and Chrome friendly error page --> <!-- a padding to disable MSIE and Chrome friendly error page --> <!-- a padding to disable MSIE and Chrome friendly error page --> <!-- a padding to disable MSIE and Chrome friendly error page --> <!-- a padding to disable MSIE and Chrome friendly error page --> <!-- a padding to disable MSIE and Chrome friendly error page --> 
+====================================================================================================
+URL: https://www.tysports.or.kr/
+  (ssl verify failed, retrying without verification)
+status=406 final=https://www.tysports.or.kr/ encoding=ascii bytes=574
+title: 406 Not Acceptable
+body (short): <html> <head><title>406 Not Acceptable</title></head> <body bgcolor="white"> <center><h1>406 Not Acceptable</h1></center> <hr><center>nginx</center> </body> </html> <!-- a padding to disable MSIE and Chrome friendly error page --> <!-- a padding to disable MSIE and Chrome friendly error page --> <!-- a padding to disable MSIE and Chrome friendly error page --> <!-- a padding to disable MSIE and Chrome friendly error page --> <!-- a padding to disable MSIE and Chrome friendly error page --> <!-- a padding to disable MSIE and Chrome friendly error page --> 
+====================================================================================================
+URL: https://www.scsports.or.kr/
+  (ssl verify failed, retrying without verification)
+status=406 final=https://www.scsports.or.kr/ encoding=ascii bytes=558
+title: 406 Not Acceptable
+body (short): <html> <head><title>406 Not Acceptable</title></head> <body> <center><h1>406 Not Acceptable</h1></center> <hr><center>nginx</center> </body> </html> <!-- a padding to disable MSIE and Chrome friendly error page --> <!-- a padding to disable MSIE and Chrome friendly error page --> <!-- a padding to disable MSIE and Chrome friendly error page --> <!-- a padding to disable MSIE and Chrome friendly error page --> <!-- a padding to disable MSIE and Chrome friendly error page --> <!-- a padding to disable MSIE and Chrome friendly error page --> 
+====================================================================================================
+URL: https://www.mysports.or.kr/
+  (connect failed, retrying once: HTTPSConnectionPool(host='www.mysports.or.kr', port=443): Max retries exceeded w)
+  FETCH ERROR: HTTPSConnectionPool(host='www.mysports.or.kr', port=443): Max retries exceeded with url: / (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 500 Unable to connect'
+====================================================================================================
+URL: https://www.gnsad.or.kr/
+status=200 final=https://www.gnsad.or.kr/ encoding=utf-8 bytes=44162
+title: 경상남도장애인체육회
+
+[TABLE] div.calendar > div.cal_mid > table  rows=6
+   row: tr -> th:S | th:M | th:T | th:W | th:T | th:F | th:S
+   row: tr -> td: | td: | td:1 | td:2 | td:3 | td:4 | td:5
+      td :: own='' all='1'
+      span :: own='1' all='1'
+      td :: own='' all='2'
+      span :: own='2' all='2'
+      td :: own='' all='3'
+      span :: own='3' all='3'
+      td :: own='' all='4'
+      a href=https://www.gnsad.or.kr/bbs/board.php?bo_table=05_06 onclick= :: own='' all='4'
+      span.plan_day :: own='4' all='4'
+      td :: own='' all='5'
+      span :: own='5' all='5'
+
+[LIST] div.boarda > div.n_con.tc1.tabsel > ul  items=5
+   li: li -> 제46회 전국장애인체육대회 참가 경남선수단 피복 구매 업체 선정 제안서 평가위원회 결과 공… 26.08.05
+      span.txt :: own='' all='제46회 전국장애인체육대회 참가 경남선수단 피복 구매 업체 선정 제안서 평가위원회 결과 공'
+      a href=https://www.gnsad.or.kr/bbs/board.php?bo_table=05_01&wr_id=2614 onclick= :: own='제46회 전국장애인체육대회 참가 경남선수단 피복 구매 업체 선정 제안서 ' all='제46회 전국장애인체육대회 참가 경남선수단 피복 구매 업체 선정 제안서 평가위원회 결과 공'
+      span.date :: own='26.08.05' all='26.08.05'
+
+[LIST] div.boarda > div.n_con.tc2 > ul  items=5
+   li: li -> 합격자 공고 - 함안군장애인체육회 사무직원(일반직 9급) 채용 최종합격자 및 예비합격자 공… 26.12.01
+      span.txt :: own='' all='합격자 공고 - 함안군장애인체육회 사무직원(일반직 9급) 채용 최종합격자 및 예비합격자 공'
+      a href=https://www.gnsad.or.kr/bbs/board.php?bo_table=05_02&wr_id=486 onclick= :: own='합격자 공고 - 함안군장애인체육회 사무직원(일반직 9급) 채용 최종합격자' all='합격자 공고 - 함안군장애인체육회 사무직원(일반직 9급) 채용 최종합격자 및 예비합격자 공'
+      span.date :: own='26.12.01' all='26.12.01'
+
+[LIST] div.boarda > div.n_con.tc3 > ul  items=5
+   li: li -> [경남도민신문 12. 13.]경남 장애인체육, 한 해의 도전과 값진 성과 기리다 26.12.14
+      span.txt :: own='' all='[경남도민신문 12. 13.]경남 장애인체육, 한 해의 도전과 값진 성과 기리다'
+      a href=https://www.gnsad.or.kr/bbs/board.php?bo_table=06_03&wr_id=1529 onclick= :: own='[경남도민신문 12. 13.]경남 장애인체육, 한 해의 도전과 값진 성과' all='[경남도민신문 12. 13.]경남 장애인체육, 한 해의 도전과 값진 성과 기리다'
+      span.date :: own='26.12.14' all='26.12.14'
+
+[LIST] div.boarda > div.n_con.tc4 > ul  items=5
+   li: li -> 제46회 전국장애인체육대회 경남선수단 감독자회의 자료 26.07.30
+      span.txt :: own='' all='제46회 전국장애인체육대회 경남선수단 감독자회의 자료'
+      a href=https://www.gnsad.or.kr/bbs/board.php?bo_table=06_01&wr_id=370 onclick= :: own='제46회 전국장애인체육대회 경남선수단 감독자회의 자료' all='제46회 전국장애인체육대회 경남선수단 감독자회의 자료'
+      span.date :: own='26.07.30' all='26.07.30'
+
+[LIST] div.gallery > div.gall_wrap > ul  items=5
+   li: li -> 제19회 경상남도장애인체육상 시상식 26.12.14 / 관리자
+      div :: own='' all='제19회 경상남도장애인체육상 시상식 26.12.14 / 관리자'
+      p.gall_p01 :: own='' all='제19회 경상남도장애인체육상 시상식'
+      a href=https://www.gnsad.or.kr/bbs/board.php?bo_table=06_02&wr_id=1330 onclick= :: own='제19회 경상남도장애인체육상 시상식' all='제19회 경상남도장애인체육상 시상식'
+      p.gall_p02 :: own='/' all='26.12.14 / 관리자'
+      span.date :: own='26.12.14' all='26.12.14'
+      span.writer :: own='관리자' all='관리자'
+[DATES] sample: []
+
+[ANCHORS] most common link paths
+   x20 ul > li > span.txt > a  href=https://www.gnsad.or.kr/bbs/board.php?bo_table=05_01&wr_id=2614  text='제46회 전국장애인체육대회 참가 경남선수단 피복 구매 업체 선정 제안서 '
+      row? li :: '제46회 전국장애인체육대회 참가 경남선수단 피복 구매 업체 선정 제안서 평가위원회 결과 공… 26.08.05'
+   x5 li > div > p.gall_p01 > a  href=https://www.gnsad.or.kr/bbs/board.php?bo_table=06_02&wr_id=1330  text='제19회 경상남도장애인체육상 시상식'
+      row? div :: '제19회 경상남도장애인체육상 시상식 26.12.14 / 관리자'
+   x1 div.mcon_mid.mcmid2 > ul.list_init > li.shortcut06 > a  href=http://58.224.116.15/ {'target': '_blank', 'title': '새창으로', 'rel': "['noopener', 'noreferrer']"} text='경남장애인체육회 그룹웨어'
+      row? li.shortcut06 :: '경남장애인체육회 그룹웨어'
+
+[LINKS] board candidates (9)
+   '알림마당' -> https://www.gnsad.or.kr/bbs/board.php?bo_table=05_01
+   '채용정보' -> https://www.gnsad.or.kr/bbs/board.php?bo_table=05_02
+   '자유게시판' -> https://www.gnsad.or.kr/bbs/board.php?bo_table=06_04
+   '제5회 전국어울림생활체육대축전 자원봉사자 모집' -> https://www.gnsad.or.kr/bbs/board.php?bo_table=05_01&wr_id=2610
+   '합격자 공고 - 함안군장애인체육회 사무직원(일반직 9급' -> https://www.gnsad.or.kr/bbs/board.php?bo_table=05_02&wr_id=486
+   '채용공고- 창녕군장애인체육회 장애인생활체육지도자 채용 ' -> https://www.gnsad.or.kr/bbs/board.php?bo_table=05_02&wr_id=485
+   '채용공고- 함안군장애인체육회 사무직원(일반직 9급) 채' -> https://www.gnsad.or.kr/bbs/board.php?bo_table=05_02&wr_id=484
+   '채용공고취소 - 함안군장애인체육회 장애인생활체육지도자 ' -> https://www.gnsad.or.kr/bbs/board.php?bo_table=05_02&wr_id=483
+   '채용 공고 - 통영시장애인체육회 사무국장 채용 최종합격' -> https://www.gnsad.or.kr/bbs/board.php?bo_table=05_02&wr_id=482
+====================================================================================================
+URL: https://www.gnpaf.or.kr/
+  (connect failed, retrying once: HTTPSConnectionPool(host='www.gnpaf.or.kr', port=443): Max retries exceeded with)
+  FETCH ERROR: HTTPSConnectionPool(host='www.gnpaf.or.kr', port=443): Max retries exceeded with url: / (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 500 Unable to connect')))
