@@ -1,32 +1,58 @@
-24:  default_days: 365
-::group::probe gn_sad
-INFO gia.http: [http] 나가는 경로: 한국 사이트(.kr)는 국내 중계(KR_PROXY_URL), 나머지는 러너 IP 직접
-INFO httpx: HTTP Request: GET https://www.gnsad.or.kr/robots.txt "HTTP/1.1 200 OK"
-INFO httpx: HTTP Request: GET https://www.gnsad.or.kr/bbs/board.php?bo_table=05_02&page=1 "HTTP/1.1 200 OK"
-INFO httpx: HTTP Request: GET https://www.gnsad.or.kr/bbs/board.php?bo_table=05_02&wr_id=485&page=1 "HTTP/1.1 200 OK"
-INFO httpx: HTTP Request: GET https://www.gnsad.or.kr/bbs/download.php?bo_table=05_02&wr_id=485&no=0&page=1 "HTTP/1.1 200 OK"
-INFO httpx: HTTP Request: GET https://www.gnsad.or.kr/bbs/download.php?bo_table=05_02&wr_id=485&no=1&page=1 "HTTP/1.1 200 OK"
-[probe] 경상남도장애인체육회 채용정보: 목록 8건
-  - 2026-12-01 | 경상남도장애인체육회 채용정보 | 채용공고- 창녕군장애인체육회 장애인생활체육지도자 채용 재공고 | https://www.gnsad.or.kr/bbs/board.php?bo_table=05_02&wr_id=485&page=1
-  - 2026-11-20 | 경상남도장애인체육회 채용정보 | 채용공고취소 - 함안군장애인체육회 장애인생활체육지도자  공개 채용 공고 취소 | https://www.gnsad.or.kr/bbs/board.php?bo_table=05_02&wr_id=483&page=1
-  - 2026-11-02 | 경상남도장애인체육회 채용정보 | 채용공고 - 창녕군장애인체육회 생활체육지도자 채용 재공고 | https://www.gnsad.or.kr/bbs/board.php?bo_table=05_02&wr_id=478&page=1
-  - 2026-10-12 | 경상남도장애인체육회 채용정보 | 채용공고 - 창녕군장애인체육회 생활체육지도자 채용 공고 | https://www.gnsad.or.kr/bbs/board.php?bo_table=05_02&wr_id=475&page=1
-  - 2026-10-02 | 경상남도장애인체육회 채용정보 | 합격자 공고 - 통영시장애인체육회 장애인체육지도자 채용 최종합격자 공고 | https://www.gnsad.or.kr/bbs/board.php?bo_table=05_02&wr_id=474&page=1
-[detail] 본문 8798자 · 마감 2026-12-15 23:59:00+09:00 (fixed, '12. 15.(화)') · 점수 85 ['+50 제목 핵심어(지도자)', '+20 채용어(채용)', '+15 경남 지역'] · 분야 sports
-[posting] 포함: 채용공고- 창녕군장애인체육회 장애인생활체육지도자 채용
-::endgroup::
-::group::probe cw_sports
-INFO gia.http: [http] 나가는 경로: 한국 사이트(.kr)는 국내 중계(KR_PROXY_URL), 나머지는 러너 IP 직접
-INFO httpx: HTTP Request: GET https://www.cwsports.or.kr/robots.txt "HTTP/1.1 200 OK"
-INFO httpx: HTTP Request: GET https://www.cwsports.or.kr/sub02/sub01_01.php?code=sub0201&page=1 "HTTP/1.1 200 OK"
-INFO httpx: HTTP Request: GET https://www.cwsports.or.kr/sub02/sub01_01.php?code=sub0201&page=1&bbsData=bm89NDY2||&search=&searchstring=&gubunx=&mode=view&m2= "HTTP/1.1 200 OK"
-[probe] 창원시체육회 알림마당: 목록 5건
-  - 2026-09-10 | 창원시체육회 알림마당 | 274「창원시체육회」2027년 생활체육지도자 현장지도활동 배치사업 운영 안내 | https://www.cwsports.or.kr/sub02/sub01_01.php?code=sub0201&page=1&bbsData=bm89NDY2||&search=&searchstring=&gubunx=&mode=view&m2=
-  - 2026-03-16 | 창원시체육회 알림마당 | 2692026 야외생활체육교실 운영 강사 모집 최종합격자 공고 | https://www.cwsports.or.kr/sub02/sub01_01.php?code=sub0201&page=1&bbsData=bm89NDYw||&search=&searchstring=&gubunx=&mode=view&m2=
-  - 2026-03-12 | 창원시체육회 알림마당 | 2672026 생활체육 교실 및 프로그램 지도자 모집 최종 합격자 발표 | https://www.cwsports.or.kr/sub02/sub01_01.php?code=sub0201&page=1&bbsData=bm89NDU4||&search=&searchstring=&gubunx=&mode=view&m2=
-  - 2026-02-23 | 창원시체육회 알림마당 | 2612026 야외생활체육교실 운영 강사 모집 공고 | https://www.cwsports.or.kr/sub02/sub01_01.php?code=sub0201&page=1&bbsData=bm89NDUx||&search=&searchstring=&gubunx=&mode=view&m2=
-  - 2026-02-23 | 창원시체육회 알림마당 | 2602026 생활체육 교실 및 프로그램 지도자 모집 공고 | https://www.cwsports.or.kr/sub02/sub01_01.php?code=sub0201&page=1&bbsData=bm89NDUw||&search=&searchstring=&gubunx=&mode=view&m2=
-[detail] 본문 212자 · 마감 None (unknown, 'None') · 점수 65 ['+50 제목 핵심어(지도자)', '+15 경남 지역'] · 분야 sports
-  [date?] 작성일 : 2026-09-10 10:56:12
-[posting] 포함: 274「창원시체육회」2027년 생활체육지도자 현장지도활동 배치사업 운영 안내
-::endgroup::
+====================================================================================================
+URL: https://www.cwsports.or.kr/sub02/sub01_01.php?code=sub0201&page=1
+status=200 final=https://www.cwsports.or.kr/sub02/sub01_01.php?code=sub0201&page=1 encoding=utf-8 bytes=29643
+title: 창원시체육회
+
+[RAW HTML] ul.board_ul > li > h5
+<h5>
+<a href="/sub02/sub01_01.php?code=sub0201&amp;page=1&amp;bbsData=bm89NDYz||&amp;search=&amp;searchstring=&amp;gubunx=&amp;mode=view&amp;m2=">
+<span class="notice">공지</span> <span class="title">창원시체육회 직원사칭 주의 안내</span>
+</a>
+</h5>
+
+[RAW HTML] ul.board_ul > li > h5
+<h5>
+<a href="/sub02/sub01_01.php?code=sub0201&amp;page=1&amp;bbsData=bm89NDcw||&amp;search=&amp;searchstring=&amp;gubunx=&amp;mode=view&amp;m2=">
+<span class="num">277</span> <span class="title">과반수 노동조합에 대한 공고문</span>
+</a>
+</h5>
+
+[LIST] div.boardType01 > form#bbs_form > ul.board_ul  items=21
+   li: li.title_li -> 제목 작성자 날짜 조회수
+      div.board_h5 :: own='' all='제목'
+      span.title :: own='제목' all='제목'
+      div.boardInfo :: own='' all='작성자 날짜 조회수'
+      span.name :: own='작성자' all='작성자'
+      span.date :: own='날짜' all='날짜'
+      span.hit :: own='조회수' all='조회수'
+
+[PAGING] /sub02/sub01_01.php?code=sub0201&page=1&bbsData=bm89NDYz||&search=&searchstring=&gubunx=&mode=view&m2=
+[DATES] sample: ['2026-06-22', '2026-10-22', '2026-10-14', '2026-10-06', '2026-09-10']
+
+[ANCHORS] most common link paths
+   x20 ul.board_ul > li > h5 > a  href=/sub02/sub01_01.php?code=sub0201&page=1&bbsData=bm89NDYz||&search=&searchstring=&gubunx=&m  text='공지 창원시체육회 직원사칭 주의 안내'
+      row? li :: '공지 창원시체육회 직원사칭 주의 안내 창원시체육회 2026-06-22 479'
+   x2 li > ul.subD3 > li > a  href=/sub02/sub06_01.php  text='스포츠윤리센터 신고상담'
+      row? li :: '스포츠윤리센터 신고상담'
+
+[LINKS] board candidates (20)
+   '알림마당' -> https://www.cwsports.or.kr/sub02/sub01_01.php?code=sub0201&page=1
+   '공지사항' -> https://www.cwsports.or.kr/sub02/sub01_01.php
+   '자유게시판' -> https://www.cwsports.or.kr/sub02/sub05_01.php
+   '회원종목단체 공지' -> https://www.cwsports.or.kr/sub03/sub01_01.php
+   '선거운동 게시판' -> https://www.cwsports.or.kr/sub12/sub02_01.php
+   '공지 창원시체육회 직원사칭 주의 안내' -> https://www.cwsports.or.kr/sub02/sub01_01.php?code=sub0201&page=1&bbsData=bm89NDYz||&search=&searchstring=&gubunx=&mode=
+   '277 과반수 노동조합에 대한 공고문' -> https://www.cwsports.or.kr/sub02/sub01_01.php?code=sub0201&page=1&bbsData=bm89NDcw||&search=&searchstring=&gubunx=&mode=
+   '276 교섭요구 노동조합 확정 공고' -> https://www.cwsports.or.kr/sub02/sub01_01.php?code=sub0201&page=1&bbsData=bm89NDY5||&search=&searchstring=&gubunx=&mode=
+   '275 교섭요구 사실의 공고문' -> https://www.cwsports.or.kr/sub02/sub01_01.php?code=sub0201&page=1&bbsData=bm89NDY3||&search=&searchstring=&gubunx=&mode=
+   '273 제37회 경상남도생활체육대축전 창원특례시 선수단' -> https://www.cwsports.or.kr/sub02/sub01_01.php?code=sub0201&page=1&bbsData=bm89NDY1||&search=&searchstring=&gubunx=&mode=
+   '272 제37회 경상남도생활체육대축전 창원특례시 선수단' -> https://www.cwsports.or.kr/sub02/sub01_01.php?code=sub0201&page=1&bbsData=bm89NDY0||&search=&searchstring=&gubunx=&mode=
+   '269 2026 야외생활체육교실 운영 강사 모집 최종합' -> https://www.cwsports.or.kr/sub02/sub01_01.php?code=sub0201&page=1&bbsData=bm89NDYw||&search=&searchstring=&gubunx=&mode=
+   '268 2026 생활체육교실 및 프로그램 수업 참가자 ' -> https://www.cwsports.or.kr/sub02/sub01_01.php?code=sub0201&page=1&bbsData=bm89NDU5||&search=&searchstring=&gubunx=&mode=
+   '267 2026 생활체육 교실 및 프로그램 지도자 모집' -> https://www.cwsports.or.kr/sub02/sub01_01.php?code=sub0201&page=1&bbsData=bm89NDU4||&search=&searchstring=&gubunx=&mode=
+   '265 2026 창원특례시 시민화합 한마음 생활체육대축' -> https://www.cwsports.or.kr/sub02/sub01_01.php?code=sub0201&page=1&bbsData=bm89NDU1||&search=&searchstring=&gubunx=&mode=
+   '264 제65회 경상남도민체육대회 창원시 선수단 단복(' -> https://www.cwsports.or.kr/sub02/sub01_01.php?code=sub0201&page=1&bbsData=bm89NDU0||&search=&searchstring=&gubunx=&mode=
+   '263 제65회 경상남도민체육대회 창원시 선수단 단복(' -> https://www.cwsports.or.kr/sub02/sub01_01.php?code=sub0201&page=1&bbsData=bm89NDUz||&search=&searchstring=&gubunx=&mode=
+   '262 2026 전국생활체육대축전 자원봉사자 모집' -> https://www.cwsports.or.kr/sub02/sub01_01.php?code=sub0201&page=1&bbsData=bm89NDUy||&search=&searchstring=&gubunx=&mode=
+   '261 2026 야외생활체육교실 운영 강사 모집 공고' -> https://www.cwsports.or.kr/sub02/sub01_01.php?code=sub0201&page=1&bbsData=bm89NDUx||&search=&searchstring=&gubunx=&mode=
+   '260 2026 생활체육 교실 및 프로그램 지도자 모집' -> https://www.cwsports.or.kr/sub02/sub01_01.php?code=sub0201&page=1&bbsData=bm89NDUw||&search=&searchstring=&gubunx=&mode=
