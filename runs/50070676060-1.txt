@@ -1,0 +1,202 @@
+====================================================================================================
+URL: https://www.gnsports.or.kr/index.do
+status=200 final=https://www.gnsports.or.kr/index.do encoding=utf-8 bytes=117491
+title: 경상남도체육회
+
+[GREP] lfn_View|fileDown|download
+   ...  <a href="/home/010101/0000/main.do"><img src="/img/main/plus.jpg" alt="공지사항 더보기"></a> </p> <ul> <li class='bullet'> <dl> <dd><a href='#' onclick='javascript:lfn_View("3289" , "NOTICE")'>온스포츠포털 신규 오픈 안내</a></dd> <div class='date'>2026/10/12</div> </dl> </li> <li class='bullet'> <dl> <dd><a href='#' onclick='javascript:lfn_View("584" , "NOTICE")'>각종 증명서 신청 양식</a></dd> <div class='date'>2017/04/12</div> </dl> </li> <li class='bullet'> <dl> <dd><a href='#' onclick='javascript:lfn_View("3314" , "NOTICE")'>2027 경남경찰 치안정책 설문조사 안내</a></dd> <div class='d
+   ... <a href='#' onclick='javascript:lfn_View("3289" , "NOTICE")'>온스포츠포털 신규 오픈 안내</a></dd> <div class='date'>2026/10/12</div> </dl> </li> <li class='bullet'> <dl> <dd><a href='#' onclick='javascript:lfn_View("584" , "NOTICE")'>각종 증명서 신청 양식</a></dd> <div class='date'>2017/04/12</div> </dl> </li> <li class='bullet'> <dl> <dd><a href='#' onclick='javascript:lfn_View("3314" , "NOTICE")'>2027 경남경찰 치안정책 설문조사 안내</a></dd> <div class='date'>2026/12/01</div> </dl> </li> <li class='bullet'> <dl> <dd><a href='#' onclick='javascript:lfn_View("3311" , "NOTICE")'>2026 기프트카 PLAY ON 시즌2 유소년 스포츠지원(학교운동부 지원
+   ... <dd><a href='#' onclick='javascript:lfn_View("584" , "NOTICE")'>각종 증명서 신청 양식</a></dd> <div class='date'>2017/04/12</div> </dl> </li> <li class='bullet'> <dl> <dd><a href='#' onclick='javascript:lfn_View("3314" , "NOTICE")'>2027 경남경찰 치안정책 설문조사 안내</a></dd> <div class='date'>2026/12/01</div> </dl> </li> <li class='bullet'> <dl> <dd><a href='#' onclick='javascript:lfn_View("3311" , "NOTICE")'>2026 기프트카 PLAY ON 시즌2 유소년 스포츠지원(학교운동부 지원 캠페인) 사업 안내</a></dd> <div class='date'>2026/11/26</div> </dl> </li> <li class='bullet'> <dl> <dd><a href='#' onclick='javascript:lfn_View("3309" , "NOTICE")'>
+   ... ='#' onclick='javascript:lfn_View("3314" , "NOTICE")'>2027 경남경찰 치안정책 설문조사 안내</a></dd> <div class='date'>2026/12/01</div> </dl> </li> <li class='bullet'> <dl> <dd><a href='#' onclick='javascript:lfn_View("3311" , "NOTICE")'>2026 기프트카 PLAY ON 시즌2 유소년 스포츠지원(학교운동부 지원 캠페인) 사업 안내</a></dd> <div class='date'>2026/11/26</div> </dl> </li> <li class='bullet'> <dl> <dd><a href='#' onclick='javascript:lfn_View("3309" , "NOTICE")'>서울올림픽기념국민체육진흥공단 KSPO스포츠가치센터 채용 안내(스포츠지도사)</a></dd> <div class='date'>2026/11/23</div> </dl> </li> <li class='bullet'> <dl> <dd><a href='#' onclick='javascript:lfn_View("
+   ... View("3311" , "NOTICE")'>2026 기프트카 PLAY ON 시즌2 유소년 스포츠지원(학교운동부 지원 캠페인) 사업 안내</a></dd> <div class='date'>2026/11/26</div> </dl> </li> <li class='bullet'> <dl> <dd><a href='#' onclick='javascript:lfn_View("3309" , "NOTICE")'>서울올림픽기념국민체육진흥공단 KSPO스포츠가치센터 채용 안내(스포츠지도사)</a></dd> <div class='date'>2026/11/23</div> </dl> </li> <li class='bullet'> <dl> <dd><a href='#' onclick='javascript:lfn_View("3303" , "NOTICE")'>대한체육회 선수 동계종목 탐색 교육과정 안내</a></dd> <div class='date'>2026/11/12</div> </dl> </li> <li class='bullet'> <dl> <dd><a href='#' onclick='javascript:lfn_View("3294" , "NOTICE")'>2026 체육관
+   ... cript:lfn_View("3309" , "NOTICE")'>서울올림픽기념국민체육진흥공단 KSPO스포츠가치센터 채용 안내(스포츠지도사)</a></dd> <div class='date'>2026/11/23</div> </dl> </li> <li class='bullet'> <dl> <dd><a href='#' onclick='javascript:lfn_View("3303" , "NOTICE")'>대한체육회 선수 동계종목 탐색 교육과정 안내</a></dd> <div class='date'>2026/11/12</div> </dl> </li> <li class='bullet'> <dl> <dd><a href='#' onclick='javascript:lfn_View("3294" , "NOTICE")'>2026 체육관련 규제개선 아이디어 공모전 안내</a></dd> <div class='date'>2026/10/29</div> </dl> </li> </ul> </div> <div id="country2" class="tabcontent"> <p class="more"> <a href
+   [SCRIPT src] ['/js/common.js', '/js/basic.js', '/js/jquery/jquery-1.11.1.min.js', 'https://code.jquery.com/ui/1.11.4/jquery-ui.min.js', '/js/tabcontent.js', '/js/ddaccordion.js', '/js/jquery.sliderkit.1.9.2.pack.js', '/js/swissarmy.js', '/js/nav.js', '//wcs.pstatic.net/wcslog.js']
+
+[TABLE] div > div#notice1 > table  rows=2
+   row: tr#myModal1 -> td:오늘 하루 이 창을 열지 않음 X
+   row: tr -> td:
+
+[TABLE] ul.categoryitems > li > table.ko_table01  rows=3
+   row: tr -> th:대회규모 | td:시군대회 | th:세부내용 | td:바로가기
+   row: tr -> th:대회분류 | td:종합대회 | th:참가인원 | td.end:12,102명(18개 시군 선수단)
+      th :: own='대회분류' all='대회분류'
+      td :: own='종합대회' all='종합대회'
+      th :: own='참가인원' all='참가인원'
+      td.end :: own='12,102명(18개 시군 선수단)' all='12,102명(18개 시군 선수단)'
+
+[TABLE] ul.categoryitems > li > table.ko_table01  rows=3
+   row: tr -> th:대회규모 | td:시도대회 | th:세부내용 | td:바로가기
+   row: tr -> th:대회분류 | td:종합대회 | th:참가인원 | td.end:
+      th :: own='대회분류' all='대회분류'
+      td :: own='종합대회' all='종합대회'
+      th :: own='참가인원' all='참가인원'
+
+[TABLE] ul.categoryitems > li > table.ko_table01  rows=3
+   row: tr -> th:대회규모 | td:시군대회 | th:세부내용 | td:바로가기
+   row: tr -> th:대회분류 | td:종합대회 | th:참가인원 | td.end:1,000여명
+      th :: own='대회분류' all='대회분류'
+      td :: own='종합대회' all='종합대회'
+      th :: own='참가인원' all='참가인원'
+      td.end :: own='1,000여명' all='1,000여명'
+
+[TABLE] ul.categoryitems > li > table.ko_table01  rows=3
+   row: tr -> th:대회규모 | td:시도대회 | th:세부내용 | td:바로가기
+   row: tr -> th:대회분류 | td:종합대회 | th:참가인원 | td.end:10000
+      th :: own='대회분류' all='대회분류'
+      td :: own='종합대회' all='종합대회'
+      th :: own='참가인원' all='참가인원'
+      td.end :: own='10000' all='10000'
+
+[TABLE] ul.categoryitems > li > table.ko_table01  rows=3
+   row: tr -> th:대회규모 | td:시도대회 | th:세부내용 | td:바로가기
+   row: tr -> th:대회분류 | td:종합대회 | th:참가인원 | td.end:1268
+      th :: own='대회분류' all='대회분류'
+      td :: own='종합대회' all='종합대회'
+      th :: own='참가인원' all='참가인원'
+      td.end :: own='1268' all='1268'
+
+[TABLE] ul.categoryitems > li > table.ko_table01  rows=3
+   row: tr -> th:대회규모 | td:전국대회 | th:세부내용 | td:바로가기
+   row: tr -> th:대회분류 | td:종합대회 | th:참가인원 | td.end:20,000
+      th :: own='대회분류' all='대회분류'
+      td :: own='종합대회' all='종합대회'
+      th :: own='참가인원' all='참가인원'
+      td.end :: own='20,000' all='20,000'
+
+[TABLE] ul.categoryitems > li > table.ko_table01  rows=3
+   row: tr -> th:대회규모 | td:시군대회 | th:세부내용 | td:바로가기
+   row: tr -> th:대회분류 | td:종합대회 | th:참가인원 | td.end:20,000
+      th :: own='대회분류' all='대회분류'
+      td :: own='종합대회' all='종합대회'
+      th :: own='참가인원' all='참가인원'
+      td.end :: own='20,000' all='20,000'
+
+[TABLE] ul.categoryitems > li > table.ko_table01  rows=3
+   row: tr -> th:대회규모 | td:시도대회 | th:세부내용 | td:바로가기
+   row: tr -> th:대회분류 | td:종합대회 | th:참가인원 | td.end:98
+      th :: own='대회분류' all='대회분류'
+      td :: own='종합대회' all='종합대회'
+      th :: own='참가인원' all='참가인원'
+      td.end :: own='98' all='98'
+
+[LIST] div#tab_content > div#country1.tabcontent > ul  items=7
+   li: li.bullet -> 온스포츠포털 신규 오픈 안내 2026/10/12
+      dl :: own='' all='온스포츠포털 신규 오픈 안내 2026/10/12'
+      dd :: own='' all='온스포츠포털 신규 오픈 안내'
+      a href=# onclick=javascript:lfn_View("3289" , "NOTICE") :: own='온스포츠포털 신규 오픈 안내' all='온스포츠포털 신규 오픈 안내'
+      div.date :: own='2026/10/12' all='2026/10/12'
+
+[LIST] div#tab_content > div#country2.tabcontent > ul  items=7
+   li: li.ico_new -> 회장 당선인 공고 2026/12/16
+      dl :: own='' all='회장 당선인 공고 2026/12/16'
+      dd :: own='' all='회장 당선인 공고'
+      a href=# onclick=javascript:lfn_View("3320" , "PRESIDENT") :: own='회장 당선인 공고' all='회장 당선인 공고'
+      div.date :: own='2026/12/16' all='2026/12/16'
+
+[LIST] div#tab_content > div#country3.tabcontent > ul  items=7
+   li: li.bullet -> 제107회 전국체육대회 경남 선수단 단복 제작 우선협상대상자 선정 결과 발표 공고(평가결과 포함) 2026/07/09
+      dl :: own='' all='제107회 전국체육대회 경남 선수단 단복 제작 우선협상대상자 선정 결과 발표 공고(평가결과'
+      dd :: own='' all='제107회 전국체육대회 경남 선수단 단복 제작 우선협상대상자 선정 결과 발표 공고(평가결과'
+      a href=# onclick=javascript:lfn_View("3232" , "TENDER") :: own='제107회 전국체육대회 경남 선수단 단복 제작 우선협상대상자 선정 결과 ' all='제107회 전국체육대회 경남 선수단 단복 제작 우선협상대상자 선정 결과 발표 공고(평가결과'
+      div.date :: own='2026/07/09' all='2026/07/09'
+
+[LIST] div#tab_content > div#country4.tabcontent > ul  items=7
+   li: li.bullet -> 김해시스포츠클럽 회계 직원 채용공고 2026/12/04
+      dl :: own='' all='김해시스포츠클럽 회계 직원 채용공고 2026/12/04'
+      dd :: own='' all='김해시스포츠클럽 회계 직원 채용공고'
+      a href=# onclick=javascript:lfn_View("3317" , "RECRUIT") :: own='김해시스포츠클럽 회계 직원 채용공고' all='김해시스포츠클럽 회계 직원 채용공고'
+      div.date :: own='2026/12/04' all='2026/12/04'
+
+[LIST] div#tab_content > div#country5.tabcontent > ul  items=7
+   li: li.bullet -> ‘제37회 경남생활체육대축전’ 도민 화합 축제로 성황리 마무리! 2026/11/03
+      dl :: own='' all='‘제37회 경남생활체육대축전’ 도민 화합 축제로 성황리 마무리! 2026/11/03'
+      dd :: own='' all='‘제37회 경남생활체육대축전’ 도민 화합 축제로 성황리 마무리!'
+      a href=# onclick=javascript:lfn_View("3297" , "ARTICLE") :: own='‘제37회 경남생활체육대축전’ 도민 화합 축제로 성황리 마무리!' all='‘제37회 경남생활체육대축전’ 도민 화합 축제로 성황리 마무리!'
+      div.date :: own='2026/11/03' all='2026/11/03'
+[DATES] sample: ['2026/10/12', '2017/04/12', '2026/12/01', '2026/11/26', '2026/11/23']
+
+[ANCHORS] most common link paths
+   x33 li.bullet > dl > dd > a  href=# {'onclick': 'javascript:lfn_View("3289" , "NOTICE")'} text='온스포츠포털 신규 오픈 안내'
+      row? li.bullet :: '온스포츠포털 신규 오픈 안내 2026/10/12'
+   x1 div.report > div.list_area > div.book_img > a  href=/home/010108/0000/main.do  text='복잡한 상담번호, 하나로! 정부상담, 110 통합.확대'
+      row? div.book_img :: '복잡한 상담번호, 하나로! 정부상담, 110 통합.확대'
+   x1 div.list_area > p.subject > span > a  href=/home/010108/0000/main.do  text='복잡한 상담번호, 하나로! 정부상담, 110 통합.확대'
+      row? div.list_area :: '복잡한 상담번호, 하나로! 정부상담, 110 통합.확대 복잡한 상담번호, 하나로! 정부상담, 110 통합.확대'
+   x1 div#stab_content > div#tab7 > ul > a.twitter-timeline  href=https://twitter.com/Korea_Olympic {'`': '', 'width': '326', 'height': '215', 'data-chrome': 'noheader nofooter transparent', 'data-widget-id': '423378904754032640', 'lang': 'KO'} text='@Korea_Olympic\n\t\t\t\t\t\t\t\t\t\t님의 트윗'
+      row? div#tab7 :: '@Korea_Olympic\n\t\t\t\t\t\t\t\t\t\t님의 트윗'
+====================================================================================================
+URL: https://www.cwsports.or.kr/sub02/sub01_01.php?code=sub0201&page=1&bbsData=bm89NDU4||&search=&searchstring=&gubunx=&mode=view
+status=200 final=https://www.cwsports.or.kr/sub02/sub01_01.php?code=sub0201&page=1&bbsData=bm89NDU4%7C%7C&search=&searchstring=&gubunx=&mode=view encoding=utf-8 bytes=18666
+title: 창원시체육회
+
+[GREP] lfn_View|fileDown|download
+   ... "> <p class="tit">첨부파일</p> <div class="file_box"> <p class="file_each"> <input type="hidden" name="fileImageNo1" value=""> <a href="https://www.cwsports.or.kr/board/bbs_download.php?code=sub0201&no=458&sd=/bbsDown/sub0201&dn=1&amp;fn=1" title="파일 다운받기">교실_및_프로그램_최종합격자_명단.hwp</a> </p> <p class="file_each"> <input type="hidden" name="fileImageNo2" value=""> </p> <p class="file_each"> <input type="hidden" name="fileImageNo3" value=""> </p> <p class="file_each"> <input type="hidden" name="fileImageNo4" value=""> 
+   [SCRIPT src] ['../plugin/share/jquery-1.10.2.min.js', '../js/common.js', '../js/d_lnb.js', '../js/modernizr.js', '../js/tytabs.jquery.min.js', '../js/jquery.easing.min.js', '../js/slick.js', '../plugin/bxslider/jquery.bxslider.js', '../plugin/owl/owl.carousel.min.js', '/board/ajax.js', '/board/boardScript.js?v=202612172303', '/SmartEditor2/js/service/HuskyEZCreator.js']
+
+[PAGING] /sub02/sub01_01.php?code=&page=1&bbsData=bm89NDU5||&mode=view&459
+[DATES] sample: ['2026-03-12']
+
+[RETRY without noise filter]
+
+[LIST] div.d_container > div#d_lnb > ul#gnb_layout.d_lnb  items=7
+   li: li.m.d1 -> 창원시체육회 인사말 연혁 - 창원시체육회 연혁 - 역대 회장 - 역대 상임부회장 조직 및 기구표 주요사업 임·직원 현황 - 임원현황 - 직원현황 - 일반지도자현황 - 어르신지도자현
+      a href= onclick= :: own='창원시체육회' all='창원시체육회'
+      div.sub :: own='' all='인사말 연혁 - 창원시체육회 연혁 - 역대 회장 - 역대 상임부회장 조직 및 기구표 주요사'
+      dl :: own='<dd><a href="/sub01/sub06_01.php">부서업무소개' all='인사말 연혁 - 창원시체육회 연혁 - 역대 회장 - 역대 상임부회장 조직 및 기구표 주요사'
+      dd :: own='' all='인사말'
+      a href=/sub01/sub01_01.php onclick= :: own='인사말' all='인사말'
+      dd.deps3 :: own='' all='연혁 - 창원시체육회 연혁 - 역대 회장 - 역대 상임부회장'
+      a href=/sub01/sub02_01.php onclick= :: own='연혁' all='연혁'
+      ul.no-display :: own='' all='- 창원시체육회 연혁 - 역대 회장 - 역대 상임부회장'
+      li :: own='' all='- 창원시체육회 연혁'
+      a href=/sub01/sub02_01.php onclick= :: own='- 창원시체육회 연혁' all='- 창원시체육회 연혁'
+      li :: own='' all='- 역대 회장'
+      a href=/sub01/sub02_02.php onclick= :: own='- 역대 회장' all='- 역대 회장'
+      li :: own='' all='- 역대 상임부회장'
+      a href=/sub01/sub02_03.php onclick= :: own='- 역대 상임부회장' all='- 역대 상임부회장'
+
+[PAGING] /sub02/sub01_01.php?code=&page=1&bbsData=bm89NDU5||&mode=view&459
+[DATES] sample: ['2026-03-12']
+
+[ANCHORS] most common link paths
+   x2 li > ul.subD3 > li > a  href=/sub02/sub06_01.php  text='스포츠윤리센터 신고상담'
+      row? li :: '스포츠윤리센터 신고상담'
+   x1 div.board_view_file > div.file_box > p.file_each > a  href=https://www.cwsports.or.kr/board/bbs_download.php?code=sub0201&no=458&sd=/bbsDown/sub0201& {'title': '파일 다운받기'} text='교실_및_프로그램_최종합격자_명단.hwp'
+      row? div.file_box :: '교실_및_프로그램_최종합격자_명단.hwp'
+   x1 div.board_view.bmb > div.board_view_bottom > div.link > a  href=/sub02/sub01_01.php?code=&page=1&bbsData=bm89NDU5||&mode=view&459  text='2026 생활체육교실 및 프로그램 수업 참가자 모집'
+      row? div.link :: '2026 생활체육교실 및 프로그램 수업 참가자 모집'
+   x1 div.board_view.bmb > div.board_view_bottom.right > div.link > a  href=/sub02/sub01_01.php?code=&page=1&bbsData=bm89NDU2||&mode=view&456  text='2026년 생활체육동호회 리그지원 사업 공모 안내'
+      row? div.link :: '2026년 생활체육동호회 리그지원 사업 공모 안내'
+
+[LINKS] board candidates (6)
+   '알림마당' -> https://www.cwsports.or.kr/sub02/sub01_01.php?code=sub0201&page=1&bbsData=bm89NDU4%7C%7C&search=&searchstring=&gubunx=&m
+   '공지사항' -> https://www.cwsports.or.kr/sub02/sub01_01.php
+   '자유게시판' -> https://www.cwsports.or.kr/sub02/sub05_01.php
+   '회원종목단체 공지' -> https://www.cwsports.or.kr/sub03/sub01_01.php
+   '선거운동 게시판' -> https://www.cwsports.or.kr/sub12/sub02_01.php
+   '2026 생활체육교실 및 프로그램 수업 참가자 모집' -> https://www.cwsports.or.kr/sub02/sub01_01.php?code=&page=1&bbsData=bm89NDU5||&mode=view&459
+====================================================================================================
+URL: https://www.gnsad.or.kr/bbs/board.php?bo_table=05_02&wr_id=485
+status=200 final=https://www.gnsad.or.kr/bbs/board.php?bo_table=05_02&wr_id=485 encoding=utf-8 bytes=33753
+title: 채용공고- 창녕군장애인체육회 장애인생활체육지도자 채용 재공고
+
+[GREP] lfn_View|fileDown|download
+   ...  id="bo_v_share"> </div> <!-- 첨부파일 시작 { --> <section id="bo_v_file"> <h2>첨부파일</h2> <ul> <li> <i class="fa fa-download" aria-hidden="true"></i> <a href="https://www.gnsad.or.kr/bbs/download.php?bo_table=05_02&amp;wr_id=485&amp;no=0" class="view_file_download"> <strong>장애인생활체육지도자 채용공고3차.hwp</strong> </a> (124.0K) <span class="bo_v_file_cnt">57회 다운로드 | DATE : 2026-12-01 09:00:16</span> </li> <li> 
+   ... tion id="bo_v_file"> <h2>첨부파일</h2> <ul> <li> <i class="fa fa-download" aria-hidden="true"></i> <a href="https://www.gnsad.or.kr/bbs/download.php?bo_table=05_02&amp;wr_id=485&amp;no=0" class="view_file_download"> <strong>장애인생활체육지도자 채용공고3차.hwp</strong> </a> (124.0K) <span class="bo_v_file_cnt">57회 다운로드 | DATE : 2026-12-01 09:00:16</span> </li> <li> <i class="fa fa-download" aria-hidden="true"></i> <a href=
+   ...  <li> <i class="fa fa-download" aria-hidden="true"></i> <a href="https://www.gnsad.or.kr/bbs/download.php?bo_table=05_02&amp;wr_id=485&amp;no=0" class="view_file_download"> <strong>장애인생활체육지도자 채용공고3차.hwp</strong> </a> (124.0K) <span class="bo_v_file_cnt">57회 다운로드 | DATE : 2026-12-01 09:00:16</span> </li> <li> <i class="fa fa-download" aria-hidden="true"></i> <a href="https://www.gnsad.or.kr/bbs/download.php?bo_table=05_02&amp;wr_id=48
+   ...  </a> (124.0K) <span class="bo_v_file_cnt">57회 다운로드 | DATE : 2026-12-01 09:00:16</span> </li> <li> <i class="fa fa-download" aria-hidden="true"></i> <a href="https://www.gnsad.or.kr/bbs/download.php?bo_table=05_02&amp;wr_id=485&amp;no=1" class="view_file_download"> <strong>응시원서양식.hwp</strong> </a> (76.5K) <span class="bo_v_file_cnt">8회 다운로드 | DATE : 2026-12-01 09:00:16</span> </li> </ul> </section> 
+   ... 드 | DATE : 2026-12-01 09:00:16</span> </li> <li> <i class="fa fa-download" aria-hidden="true"></i> <a href="https://www.gnsad.or.kr/bbs/download.php?bo_table=05_02&amp;wr_id=485&amp;no=1" class="view_file_download"> <strong>응시원서양식.hwp</strong> </a> (76.5K) <span class="bo_v_file_cnt">8회 다운로드 | DATE : 2026-12-01 09:00:16</span> </li> </ul> </section> <!-- } 첨부파일 끝 --> <!-- 게시물 상단 버튼 시작 { --> <div id="bo_v_top"> 
+   ...  <li> <i class="fa fa-download" aria-hidden="true"></i> <a href="https://www.gnsad.or.kr/bbs/download.php?bo_table=05_02&amp;wr_id=485&amp;no=1" class="view_file_download"> <strong>응시원서양식.hwp</strong> </a> (76.5K) <span class="bo_v_file_cnt">8회 다운로드 | DATE : 2026-12-01 09:00:16</span> </li> </ul> </section> <!-- } 첨부파일 끝 --> <!-- 게시물 상단 버튼 시작 { --> <div id="bo_v_top"> <ul class="bo_v_left"> 
+   [SCRIPT src] ['https://www.gnsad.or.kr/js/jquery-1.12.4.min.js', 'https://www.gnsad.or.kr/js/jquery.menu.js?ver=36', 'https://www.gnsad.or.kr/js/common.js?ver=36', 'https://www.gnsad.or.kr/js/wrest.js?ver=36', 'https://www.gnsad.or.kr/js/placeholders.min.js', 'https://www.gnsad.or.kr/theme/basic/js/global.js?ver=36', 'https://www.gnsad.or.kr/theme/basic/js/aos.js', 'https://www.gnsad.or.kr/js/viewimageresize.js', 'https://www.gnsad.or.kr/js/md5.js']
+
+[BODY candidates]
+   div.sub_contents > div#subpage.page > article#bo_v  textlen=515 :: '채용공고- 창녕군장애인체육회 장애인생활체육지도자 채용 재공고 페이지 정보 작성자 관리자 댓글 0건 조회 400회 작성일 26-12-01 09:0'
+   div#bo_v_con > div > div  textlen=158 :: '<공고 창녕장체 제 2026 - 3호> 창녕군장애인체육회 장애인생활체육지도자를 채용하고자 다음과 같이 공고합니다. 2026. 12. 1. 창녕군'
+   div#subpage.page > article#bo_v > div#bo_v_top  textlen=141 :: '전체목록 이전글 합격자 공고 - 함안군장애인체육회 사무직원(일반직 9급) 채용 최종합격자 및 예비합격자 공고 26.12.01 다음글 채용공고- '
+   div#subpage.page > article#bo_v > section#bo_v_file  textlen=129 :: '첨부파일 장애인생활체육지도자 채용공고3차.hwp (124.0K) 57회 다운로드 | DATE : 2026-12-01 09:00:16 응시원서양식'
+   div#wrap_content.wrap_sub > div#container_vis.sub_visual  textlen=172 :: '첫번째 비주얼 두번째 비주얼 세번째 비주얼 네번째 비주얼 다섯번째 비주얼 여섯번째 비주얼 비주얼 멈추기 비주얼 움직이기 메인으로 알림마당 체육회'
+
+[ATTACH candidates]
+   ul > li > a.view_file_download href=https://www.gnsad.or.kr/bbs/download.php?bo_table=05_02&wr_id=485&no=0 onclick= text='장애인생활체육지도자 채용공고3차.hwp'
+   ul > li > a.view_file_download href=https://www.gnsad.or.kr/bbs/download.php?bo_table=05_02&wr_id=485&no=1 onclick= text='응시원서양식.hwp'
+[DATES] sample: ['2026. 12. 1', '2026-12-01', '2026-12-01']
