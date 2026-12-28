@@ -99,8 +99,11 @@ class SchoolRegions:
         self.path.write_text(json.dumps(self.cache, ensure_ascii=False, indent=1, sort_keys=True) + "\n", encoding="utf-8")
 
 
-def infer_sigun(p: Posting, source_name: str, schools: SchoolRegions) -> str | None:
-    """시군을 모르는 공고의 시군. 수집처 이름 → (학교면) 나이스 → 학교 이름 앞부분 순으로 본다."""
+def infer_sigun(p: Posting, source_name: str, schools: SchoolRegions, hint: list[str] | None = None) -> str | None:
+    """시군을 모르는 공고의 시군. 수집처 region_hint → 수집처 이름 → (학교면) 나이스 → 학교 이름 앞부분 순으로 본다."""
+    from_hint = [r for r in hint or [] if r in SIGUN]
+    if len(from_hint) == 1:
+        return from_hint[0]
     from_source = [r for r in extract_regions(source_name) if r in SIGUN]
     if len(from_source) == 1:
         return from_source[0]
@@ -111,13 +114,15 @@ def infer_sigun(p: Posting, source_name: str, schools: SchoolRegions) -> str | N
     return None
 
 
-def fill_siguns(postings, source_names: dict[str, str], schools: SchoolRegions) -> int:
+def fill_siguns(postings, source_names: dict[str, str], schools: SchoolRegions,
+                source_hints: dict[str, list[str]] | None = None) -> int:
     """시군이 없는 공고에 시군을 더한다 ('경남' 뒤에). 채운 공고 수."""
     filled = 0
     for p in postings:
         if has_sigun(p) or not p.sources:
             continue
-        sigun = infer_sigun(p, source_names.get(p.sources[0].source_id, ""), schools)
+        sid = p.sources[0].source_id
+        sigun = infer_sigun(p, source_names.get(sid, ""), schools, (source_hints or {}).get(sid))
         if sigun:
             p.region = [*p.region, sigun] if p.region else ["경남", sigun]
             filled += 1

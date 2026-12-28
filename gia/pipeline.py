@@ -24,7 +24,7 @@ from .extract.attachments import extract_text, file_extension, filename_from_url
 from .extract.deadline import KST, DeadlineType, parse_deadline, parse_known_format
 from .models import Posting, RawListing, RawPosting, RunLog, SourceRef, SourceRunResult, Status
 from .models import FIELD_NAMES
-from .normalize import (clean_url, nfkc, extract_regions, mask_pii, normalize_title, regions_from_field, standardize_org,
+from .normalize import (SIGUN_SUFFIX, clean_url, nfkc, extract_regions, mask_pii, normalize_title, regions_from_field, standardize_org,
                         strip_surrogates, tidy_body)
 from .school_region import SchoolRegions, fill_siguns
 from .store import Store
@@ -104,7 +104,9 @@ def build_posting(raw: RawPosting, cfg: SourceConfig, bundle: ConfigBundle, now:
     field = regions_from_field(raw.region_text)
     regions = field + [r for r in regions if r not in field]
     if not regions and cfg.region_hint and cfg.org_type.value != "portal":
-        regions = [r if r != "경상남도" else "경남" for r in cfg.region_hint][:1]
+        # 시군이 적혀 있으면(예: [경남, 김해]) 그 시군을 쓴다 — 강사잇다 지역이 '경남 김해시'가 된다
+        sigun = [r for r in cfg.region_hint if r in SIGUN_SUFFIX]
+        regions = sigun[:1] or [r if r != "경상남도" else "경남" for r in cfg.region_hint][:1]
 
     key = canonical_key(org, title)
     content_hash = hashlib.sha1(f"{title}|{deadline_dt.isoformat() if deadline_dt else ''}|{body[:5000]}".encode()).hexdigest()
@@ -541,7 +543,8 @@ def collect(bundle: ConfigBundle, store: Store, http: HttpClient, only: list[str
     with httpx.Client(timeout=20, transport=getattr(http, "_transport", None)) as neis:
         schools = SchoolRegions(store.index_dir / "school_regions.json", neis)
         counts["sigun_filled"] = fill_siguns([p for p in store.values() if p.status != Status.expired],
-                                             {s.id: s.name for s in bundle.sources}, schools)
+                                             {s.id: s.name for s in bundle.sources}, schools,
+                                             {s.id: s.region_hint for s in bundle.sources})
     counts["finished"] = close_finished(store, outcomes, now)
     store.refresh_statuses(now, bundle.settings.report.closing_soon_days)
     counts["removed"] = sum(r.removed for r in run.sources) + counts["finished"]
