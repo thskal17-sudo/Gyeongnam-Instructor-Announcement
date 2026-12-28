@@ -1455,6 +1455,7 @@ sources:
     org_type: local_public
     tier: 3
     homepage: https://timf.org/kr/
+    region_hint: [경남, 통영]  # 이름에 '통영시'가 없어 시군을 못 찾는다 ('2027 꿈의 오케스트라 통영 교육 강사 모집')
     verified: true
     adapter:
       type: html_list
