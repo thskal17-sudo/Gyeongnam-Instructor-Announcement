@@ -190,3 +190,15 @@ def test_vendor_contract_vs_individual_entrustment():
     assert not vendor_contract("광려중 방과후학교 개인 위탁 외부 강사 모집 공고")
     assert not vendor_contract("하일초 겨울방학중 단체프로그램 외부 위탁 강사 채용 공고")
     assert not vendor_contract("2027학년도 방과후학교 프로그램 강사 모집")
+
+
+def test_title_veto_funeral_vet_meal_vendor_learners():
+    """강사 공고가 아닌데 보류 줄로 남던 글 (2026-12-28 주간 점검)."""
+    from gia.classify.rules import title_veto
+    assert title_veto("2027년 고전장례식장 단시간 근로자 채용재공고")
+    assert title_veto("2027년 공수의사 위촉을 위한 지원 공고")
+    assert title_veto("2027년 아주청소년문화의집 방과후아카데미 급식업체 공개모집")
+    assert title_veto("함양국민체육센터 겨울방학 수영특강반 모집 공고")
+    # 강사 핵심어가 있으면 수강생 문구가 있어도 남긴다. 체육센터 기간제 근로자는 수영강사 자리가 많다
+    assert title_veto("2027년 수강생 모집 강사 채용") is None
+    assert title_veto("2027년 진동종합복지관 수영장 기간제 근로자 모집 공고") is None
