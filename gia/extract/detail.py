@@ -21,6 +21,10 @@ _SEP = r"\s*[:：]\s*"
 # 다음 항목의 시작으로 보는 줄: 번호·가나다 머리
 _NEXT_ITEM = re.compile(r"^\s*(?:\d{1,2}[.)]|[가-하][.)]|\(\d{1,2}\)|[①-⑳])\s*\S")
 _BULLET = re.compile(r"^\s*[" + _BULLET_CHARS + r"]\s*")
+# 점·괄호 없이 번호만 붙은 절 머리. 한글 공고문(hwp)을 글로 풀면 '3 선정 방법' 또는 '3선정방법' 처럼 나온다 —
+# 여기서 멈추지 않으면 앞 항목(지원 자격) 값에 다음 절 제목이 섞인다 (김해 북부동, 2026-12-31).
+# 표 칸의 '1'·'1명'·'12월' 같은 줄은 절 머리가 아니므로, 번호 뒤 빈칸이 있거나 한글이 세 글자 이상일 때만 본다
+_BARE_HEADING = re.compile(r"^\s*\d{1,2}(?:\s+[가-힣][가-힣\s·및/]{1,20}|[가-힣]{3}[가-힣\s·및/]{0,18})\s*$")
 
 _SCHEDULE_PERIOD = [
     r"계약\s*기간", r"임용\s*기간", r"근무\s*기간", r"운영\s*기간", r"수업\s*기간", r"강의\s*기간",
@@ -77,7 +81,7 @@ def _labeled(text: str, labels: list[str], follow: int = 6, want: re.Pattern[str
                 if out:
                     break
                 continue
-            if _NEXT_ITEM.match(nxt) and not _BULLET.match(nxt):
+            if (_NEXT_ITEM.match(nxt) or _BARE_HEADING.match(nxt)) and not _BULLET.match(nxt):
                 break
             if want is not None and not want.search(nxt):
                 continue

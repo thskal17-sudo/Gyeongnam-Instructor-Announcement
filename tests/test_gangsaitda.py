@@ -477,3 +477,16 @@ def test_held_by_old_rules_is_released_when_rules_now_agree():
                          region=["창원"], flags=["판별유보"], relevance_score=60, status=Status.active,
                          body_excerpt="1. 모집인원: 2명")
     assert "판별 유보" in hold_reason(still, to_row(still))
+
+
+def test_qualifications_stop_at_bare_number_heading():
+    """hwp 공고문의 '3 선정 방법'·'3'·'선정 방법' 줄이 지원 자격에 섞이지 않는다 (김해 북부동, 2026-12-31)."""
+    from gia.extract.detail import extract_documents, extract_qualifications
+    body = ("2 응모 자격\n2\n응모 자격\n\uf06d 해당 분야 자격증 소지자\n\uf06d 해당 분야 교육 및 지도 실무경력이 있는 자\n"
+            "3 선정 방법\n3\n선정 방법\n\uf06d 선정기준: 자체 선정기준에 의함\n"
+            "5 제출 서류\n5\n제출 서류\n- 강사지원서 1부\n- 강의계획서 1부\n6 기타사항\n6\n기타사항\n- 제출된 서류는 반환하지 않음\n")
+    assert extract_qualifications(body) == ["해당 분야 자격증 소지자", "해당 분야 교육 및 지도 실무경력이 있는 자"]
+    assert extract_documents(body) == "강사지원서 1부, 강의계획서 1부"
+    # 표 칸의 숫자('1')·'1명'은 절 머리가 아니다
+    table = "자격\n수영\n1\n1명\n생활스포츠지도사 2급 이상\n"
+    assert extract_qualifications(table)[-1] == "생활스포츠지도사 2급 이상"
